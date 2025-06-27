@@ -1,0 +1,50 @@
+doctype html
+html(lang='ru')
+  head
+    block meta
+      - var seotitle = '11tyPugScssEsbuild';
+      - var seodescription = '🚀 Quick start for landings on Eleventy(v3.x) with stack: Pug, SCSS, ESBuild and convenient assembly.';
+      - var seokeywords = '11ty';
+
+    meta(charset='UTF-8')
+    title= seotitle
+    meta(name='description', content=seodescription)
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    meta(name="format-detection" content="telephone=no")
+    link(rel="icon" href="assets/images/icons/favicon.ico" sizes="32x32")
+    link(rel="icon" href="assets/images/icons/favicon-icon.svg" type="image/svg+xml")
+    link(rel="apple-touch-icon" href="assets/images/icons/apple-touch-icon.png")
+    link(rel='preload', href='assets/styles/styles.css', as='style', fetchpriority='high')
+    link(rel='preload', href='assets/js/index.js', as='script', fetchpriority='high')
+    link(rel='stylesheet', href='assets/styles/styles.css')
+    block head
+
+    script(defer, src='assets/js/index.js')
+    //script(defer, src='assets/js/gsap.js')
+    //script(defer, src='assets/js/scrollTrigger.js')
+    //script(defer, src='assets/js/scrollSmoother.js')
+    style(type="text/css").
+      @view-transition {
+        navigation: auto;
+      }
+    block scripts
+
+  body
+    include ../components/img
+    include ../components/sprite
+    a.visually-hidden(href="#main") Перейти к контенту
+
+    block header
+
+    #smooth-wrapper
+      #smooth-content
+        main#main
+          block main
+
+        block footer
+
+        block modals
+
+    block fixed
+    //include ../widgets/dialogs/dialog
+    //include ../widgets/dialogs/dialogThanks

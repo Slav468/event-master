@@ -1,0 +1,31 @@
+---
+permalink: price.html
+---
+extends ./modules/layouts/base
+
+block meta
+  - var seotitle = 'Цены';
+  - var seodescription = 'Описание';
+  - var seokeywords = '';
+
+block head
+  //link(rel='stylesheet', href='assets/styles/slim-select.min.css')
+
+block scripts
+  //script(defer, src='assets/js/slim-select.js')
+  //script(defer, src='assets/js/filter.js')
+
+block header
+  include ./modules/widgets/header/header
+  //include ./modules/widgets/header-mobile/header-mobile
+  //include ./modules/widgets/header-menu/header-menu
+  //include ./modules/widgets/search/search
+
+block main
+  //include ./modules/widgets/catalog/catalogList/catalogList
+
+block footer
+  //include ./modules/widgets/footer/footer
+
+block fixed
+  //include ./modules/widgets/catalog/filter/filter

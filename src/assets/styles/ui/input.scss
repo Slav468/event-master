@@ -1,0 +1,113 @@
+.input {
+  position: relative;
+  display: flex;
+  padding: 2.5rem;
+  align-items: center;
+  color: var(--Primary, #b06a02);
+  border-bottom: 1px solid var(--Surface, #969188);
+  background: transparent;
+  cursor: text;
+  @include font-primary-1;
+  @include breakpoint($sm-bp) {
+    padding: 1.4rem 1.6rem;
+  }
+
+  & input::placeholder {
+    color: var(--Primary, #b06a02);
+    @include font-primary-1;
+  }
+
+  &:has(input.valid:not(:placeholder-shown)) {
+    border-color: green;
+  }
+
+  &:has(input.invalid:not(:placeholder-shown)) {
+    border-color: red;
+  }
+
+  & + .error {
+    display: none;
+    margin-top: 0.4rem;
+    color: red;
+    padding: 0 2.4rem;
+    @include font-primary-3;
+  }
+
+  &:has(input.invalid) + .error {
+    display: block;
+  }
+
+  &:has(input:focus-visible) {
+    border-color: var(--Surface, #969188);
+  }
+
+  &:has(input:focus-visible) > .label {
+    opacity: 1;
+  }
+
+  & input:placeholder-shown + .clear {
+    display: none;
+  }
+
+  &:has(input:placeholder-shown) + .error {
+    display: none;
+  }
+
+  & .label {
+    position: absolute;
+    left: 1.6rem;
+    top: -0.8rem;
+    padding: 0rem 0.8rem;
+    background: transparent;
+    color: var(--onBack, #3d3d3d);
+    text-align: center;
+    opacity: 0;
+    transition: opacity 300ms ease-in-out;
+    @include font-primary-3;
+  }
+
+  & input {
+    width: calc(100% - 2.4rem);
+    background: transparent;
+    border: none;
+    outline: none;
+    @include font-primary-1;
+  }
+
+  & .clear {
+    display: flex;
+    background: transparent;
+    border: none;
+    color: var(--onBack);
+    cursor: pointer;
+    pointer-events: all;
+
+    & svg {
+      width: 2.8rem;
+      height: 2.8rem;
+    }
+  }
+}
+
+.textarea {
+  width: 100%;
+  display: flex;
+  padding: 2.5rem;
+  height: 15.4rem;
+  color: var(--Primary, #b06a02);
+  border: none;
+  border-bottom: 1px solid var(--Surface, #969188);
+  background: transparent;
+  resize: none;
+  outline: none;
+  @include font-primary-1;
+
+  @include breakpoint($sm-bp) {
+    padding: 1.6rem;
+    height: 12.5rem;
+  }
+
+  &::placeholder {
+    color: var(--Primary, #b06a02);
+  }
+}

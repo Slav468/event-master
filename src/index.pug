@@ -1,0 +1,41 @@
+---
+permalink: index.html
+---
+extends ./modules/layouts/base
+
+block meta
+  - var seotitle = 'Главная';
+  - var seodescription = 'Описание';
+  - var seokeywords = '';
+
+block head
+  //link(rel='stylesheet', href='assets/styles/swiper.min.css')
+
+block scripts
+  //script(defer, src='assets/js/swiper.js')
+  //script(defer, src='assets/js/sliders.js')
+  //script(defer, src='assets/js/scrollAnimations.js')
+
+block header
+  include ./modules/widgets/header/header
+  //include ./modules/widgets/header-mobile/header-mobile
+  //include ./modules/widgets/header-menu/header-menu
+  //include ./modules/widgets/search/search
+
+block main
+  include ./modules/widgets/home/promo/promo
+  //include ./modules/widgets/home/wow/wow
+  //include ./modules/widgets/home/types/types
+  //include ./modules/widgets/home/inclusive/inclusive
+  //include ./modules/widgets/home/imagine/imagine
+  //include ./modules/widgets/home/locations/locations
+  //include ./modules/widgets/home/example/examplev
+  //include ./modules/widgets/home/scenarios/scenarios
+  //include ./modules/widgets/home/quiz/quiz
+  //include ./modules/widgets/home/team/team
+  //include ./modules/widgets/home/homeReviews/homeReviews
+  //include ./modules/widgets/home/faq/faq
+  //include ./modules/widgets/home/form/form
+
+block footer
+  //include ./modules/widgets/footer/footer

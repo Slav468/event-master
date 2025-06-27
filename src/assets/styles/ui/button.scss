@@ -1,0 +1,81 @@
+.btn {
+  position: relative;
+  --bg: var(--Cta, linear-gradient(88deg, #a598ea 0%, #7560df 43.07%));
+  height: fit-content;
+  width: fit-content;
+  padding: 1.6rem 2.4rem;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  color: var(--Surface, #ffffff);
+  background: var(--bg);
+  border: none;
+  border-radius: 3.2rem;
+  transition: 300ms;
+  transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  backdrop-filter: blur(2px);
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  text-decoration: none;
+  @include font-btn-secondary;
+
+  & span {
+    /* @include font-btn-secondary; */
+    /* font-size: 1rem; */
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: -0.4rem;
+    left: -0.4rem;
+    width: calc(100% + 0.8rem);
+    height: calc(100% + 0.8rem);
+    background: rgba(165 152 234 / 0.24);
+    border-radius: 3.2rem;
+    z-index: -1;
+    transition: 300ms;
+    transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+
+  &:hover {
+    background: var(--Cta, linear-gradient(88deg, #a598ea 0%, #7560df 43%));
+
+    &::after {
+      background: var(--Primary, #7560df);
+    }
+  }
+
+  &:focus-visible {
+    outline-offset: 2px;
+    outline: var(--onBack, #1f140e) solid 2px;
+  }
+
+  &:active {
+  }
+
+  & svg {
+    min-width: 2.4rem;
+    max-width: 2.4rem;
+    height: 2.4rem;
+
+    @include breakpoint($sm-bp) {
+      min-width: 1.6rem;
+      max-width: 1.6rem;
+      height: 1.6rem;
+    }
+  }
+
+  &.secondary {
+    color: var(--Primary, #b06a02);
+    &:hover {
+      color: var(--onBack, #1f140e);
+    }
+  }
+
+  &.small {
+    padding: 0.8rem 1.2rem;
+  }
+}

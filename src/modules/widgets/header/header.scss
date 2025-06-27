@@ -1,0 +1,125 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+
+  &__wrap {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 160rem;
+    padding: 1.6rem 2.4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0rem 0rem 1.6rem 1.6rem;
+    background: rgba(255, 255, 255, 0.15);
+    @include breakpoint($md-bp) {
+      margin: 0.8rem 1.6rem;
+      padding: 0.8rem 1.2rem;
+      width: calc(100% - 3.2rem);
+      border-radius: 1.2rem;
+      justify-content: flex-start;
+      gap: 1.6rem;
+    }
+
+    @include breakpoint($sm-bp) {
+      background: var(--Surface, #fff);
+      border: 1px solid rgba(117, 96, 223, 0.18);
+    }
+
+    /* Header-menu */
+    box-shadow: 0px 4px 32px 0px rgba(163, 163, 163, 0.11);
+    backdrop-filter: blur(4px);
+  }
+
+  &__logo {
+    display: flex;
+    min-width: 6.4rem;
+    max-width: 6.4rem;
+    height: 6.4rem;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    aspect-ratio: 1/1;
+
+    @include breakpoint($sm-bp) {
+      min-width: 4rem;
+      max-width: 4rem;
+      height: 4rem;
+    }
+  }
+
+  &__nav {
+    @include breakpoint($md-bp) {
+      display: none;
+    }
+  }
+
+  &__menu {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    &_item {
+    }
+
+    &_link {
+      display: flex;
+      padding: 0.8rem;
+      align-items: center;
+      gap: 0.8rem;
+      background: transparent;
+      border: none;
+      color: var(--Surface, #fff);
+      @include font-btn-primary;
+
+      &[aria-expanded='true'] {
+        & .header__menu_link_icon {
+          transform: scale(1, -1);
+        }
+      }
+
+      &_icon {
+        min-width: 2.4rem;
+        max-width: 2.4rem;
+        height: 2.4rem;
+      }
+    }
+  }
+
+  &__connect {
+    @include breakpoint($md-bp) {
+      margin-left: auto;
+    }
+    @include breakpoint($sm-bp) {
+      display: none;
+    }
+    &.mob {
+      display: none;
+      @include breakpoint($sm-bp) {
+        display: flex;
+      }
+    }
+  }
+}
+
+.burger {
+  min-width: 4.8rem;
+  max-width: 4.8rem;
+  height: 4.8rem;
+  display: none;
+  @include breakpoint($md-bp) {
+    display: flex;
+  }
+
+  @include breakpoint($sm-bp) {
+    min-width: 3.2rem;
+    max-width: 3.2rem;
+    height: 3.2rem;
+  }
+}

@@ -1,0 +1,146 @@
+$xl-bp: 1920px;
+$lp-bp: 1440px;
+$tb-bp: 1280px;
+$md-bp: 1024px;
+$sm-bp: 768px;
+
+@mixin breakpoint($bp) {
+  @media (max-width: $bp) {
+    @content;
+  }
+}
+
+@mixin font-h1 {
+  font: normal 500 6.8rem/117.647% 'Rubik';
+  @media (max-width: $sm-bp) {
+    font: normal 500 3.8rem/110.526% 'Rubik';
+  }
+}
+
+@mixin font-h2 {
+  font: normal 400 4.6rem/117.391% 'Rubik';
+  @media (max-width: $sm-bp) {
+    font: normal 400 3rem/113.333% 'Rubik';
+  }
+}
+
+@mixin font-h3 {
+  font: normal 500 3.2rem/121.875% 'Montserrat Alternates';
+  @media (max-width: $sm-bp) {
+    font: normal 500 2.8rem/114.286% 'Montserrat Alternates';
+  }
+}
+
+@mixin font-h4 {
+  font: normal 600 2.8rem/121.429% 'Montserrat Alternates';
+  @media (max-width: $sm-bp) {
+    font: normal 600 2.6rem/123.077% 'Montserrat Alternates';
+  }
+}
+
+@mixin font-h5 {
+  font: normal 500 2.4rem/116.667% 'Montserrat Alternates';
+  @media (max-width: $sm-bp) {
+    font: normal 500 2.2rem/118.182% 'Montserrat Alternates';
+  }
+}
+
+@mixin font-h6 {
+  font: normal 500 2rem/120% 'Montserrat Alternates';
+  @media (max-width: $sm-bp) {
+    font: normal 500 1.8rem/122.222% 'Montserrat Alternates';
+  }
+}
+
+@mixin font-primary-1 {
+  font: normal 500 1.8rem/116.667% 'Montserrat Alternates';
+  @media (max-width: $sm-bp) {
+    font: normal 500 1.6rem/112.5% 'Montserrat Alternates';
+  }
+}
+
+@mixin font-secondary-1 {
+  font: normal 400 1.8rem/116.667% 'Montserrat Alternates';
+  @media (max-width: $sm-bp) {
+    font: normal 400 1.6rem/112.5% 'Montserrat Alternates';
+  }
+}
+
+@mixin font-link-1 {
+  font: normal 500 1.8rem/116.667% 'Montserrat Alternates';
+  text-decoration: underline solid;
+  text-decoration-skip-ink: auto;
+  @media (max-width: $sm-bp) {
+    font: normal 500 1.6rem/112.5% 'Montserrat Alternates';
+  }
+}
+
+@mixin font-primary-2 {
+  font: normal 500 1.4rem/114.286% 'Roboto';
+  @media (max-width: $sm-bp) {
+    font: normal 500 1.2rem/116.667% 'Roboto';
+  }
+}
+
+@mixin font-secondary-2 {
+  font: normal 400 1.4rem/114.286% 'Roboto';
+  @media (max-width: $sm-bp) {
+    font: normal 400 1.2rem/116.667% 'Roboto';
+  }
+}
+
+@mixin font-link-2 {
+  font: normal 500 1.4rem/114.286% 'Roboto';
+  text-decoration: underline solid;
+  text-decoration-skip-ink: auto;
+  @media (max-width: $sm-bp) {
+    font: normal 500 1.2rem/116.667% 'Roboto';
+  }
+}
+
+@mixin font-primary-3 {
+  font: normal 300 1.2rem/116.667% 'Roboto';
+  @media (max-width: $sm-bp) {
+    font: normal 300 1rem/120% 'Roboto';
+  }
+}
+
+@mixin font-secondary-3 {
+  font: normal 400 1.2rem/116.667% 'Roboto';
+  font-variant-numeric: lining-nums tabular-nums;
+  @media (max-width: $sm-bp) {
+    font: normal 400 1rem/120% 'Roboto';
+  }
+}
+
+@mixin font-link-3 {
+  font: normal 500 1.4rem/142.857% 'Roboto';
+  text-decoration: underline solid;
+  text-decoration-skip-ink: none;
+  @media (max-width: $sm-bp) {
+    font: normal 300 1rem/120% 'Roboto';
+  }
+}
+
+@mixin font-btn-primary {
+  font: normal 400 1.6rem/112.5% 'Roboto';
+  @media (max-width: $sm-bp) {
+    font: normal 400 1.4rem/114.286% 'Roboto';
+  }
+}
+
+@mixin font-btn-secondary {
+  font: normal 500 1.6rem/112.5% Roboto;
+  @media (max-width: $sm-bp) {
+    font: normal 500 1.4rem/114.286% Roboto;
+  }
+}
+
+@mixin font-btn-link {
+  font: normal 400 1.6rem/112.5% 'Roboto';
+  text-decoration: underline solid;
+  text-decoration-skip-ink: auto;
+  @media (max-width: $sm-bp) {
+    font: normal 400 1.4rem/114.286% 'Roboto';
+  }
+}

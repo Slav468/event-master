@@ -1,0 +1,22 @@
+.expand-wrapper {
+  display: grid;
+  grid-template-rows: 0fr;
+  pointer-events: none;
+  visibility: hidden;
+  transition:
+    visibility 500ms ease-out 500ms,
+    grid-template-rows 500ms ease-out;
+}
+
+.expand-wrapper:has(.expand.open) {
+  grid-template-rows: 1fr;
+  pointer-events: auto;
+  visibility: visible;
+  transition:
+    visibility 500ms ease-out,
+    grid-template-rows 500ms ease-out;
+}
+
+.expand {
+  overflow: hidden;
+}

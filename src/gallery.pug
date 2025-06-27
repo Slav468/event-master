@@ -1,0 +1,30 @@
+---
+permalink: gallery.html
+---
+extends ./modules/layouts/base
+
+block meta
+  - var seotitle = 'Галлерея';
+  - var seodescription = 'Описание';
+  - var seokeywords = '';
+
+block head
+  //link(rel='stylesheet', href='assets/styles/swiper.min.css')
+
+block scripts
+  //script(defer, src='assets/js/swiper.js')
+  //script(defer, src='assets/js/sliders.js')
+  //script(defer, src='assets/js/scrollAnimations.js')
+
+block header
+  include ./modules/widgets/header/header
+  //include ./modules/widgets/header-mobile/header-mobile
+  //include ./modules/widgets/header-menu/header-menu
+  //include ./modules/widgets/search/bottom
+
+block main
+  //include ./modules/widgets/home/promo/promo
+
+
+block footer
+  //include ./modules/widgets/footer/footer
