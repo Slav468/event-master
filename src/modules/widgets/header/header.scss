@@ -17,7 +17,7 @@
     background: rgba(255, 255, 255, 0.15);
     @include breakpoint($md-bp) {
       margin: 0.8rem 1.6rem;
-      padding: 0.8rem 1.2rem;
+      padding: 0.7rem 0.8rem 0.7rem 1.2rem;
       width: calc(100% - 3.2rem);
       border-radius: 1.2rem;
       justify-content: flex-start;
@@ -113,13 +113,93 @@
   max-width: 4.8rem;
   height: 4.8rem;
   display: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: 300ms ease-in-out;
+
   @include breakpoint($md-bp) {
     display: flex;
+    color: var(--Back, #efefef);
+    &[aria-expanded='true'] {
+      color: var(--onBack, #2a2a2a);
+    }
   }
 
   @include breakpoint($sm-bp) {
     min-width: 3.2rem;
     max-width: 3.2rem;
     height: 3.2rem;
+    color: var(--onBack, #2a2a2a);
+  }
+}
+
+.burger.triggered .top,
+.burger.triggered .bottom {
+  animation: to-open-icon 500ms forwards;
+}
+
+.burger[aria-expanded='true'] .top,
+.burger[aria-expanded='true'] .bottom {
+  animation: to-close-icon 500ms forwards;
+}
+
+.burger svg {
+  transition: rotate 500ms 100ms;
+}
+
+.burger[aria-expanded='true'] svg {
+  rotate: 0.5turn;
+}
+
+.burger .line.middle {
+  transition: opacity 350ms ease-in 100ms;
+}
+
+.burger[aria-expanded='true'] .line.middle {
+  opacity: 0;
+  transition: opacity 300ms ease-in;
+}
+
+.burger .line.top {
+  --rotation: -45deg;
+  transform-origin: 80px 40px;
+}
+
+.burger .line.bottom {
+  --rotation: 45deg;
+  transform-origin: 80px 65px;
+}
+
+@keyframes to-close-icon {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  40% {
+    stroke-dashoffset: 79.9;
+  }
+  60% {
+    stroke-dashoffset: 79.9;
+    rotate: calc(var(--rotation));
+  }
+  100% {
+    stroke-dashoffset: 0;
+    rotate: var(--rotation);
+  }
+}
+@keyframes to-open-icon {
+  0% {
+    stroke-dashoffset: 0;
+    rotate: var(--rotation);
+  }
+  40% {
+    stroke-dashoffset: 79.9;
+    rotate: var(--rotation);
+  }
+  60% {
+    stroke-dashoffset: 79.9;
+  }
+  100% {
+    stroke-dashoffset: 0;
   }
 }

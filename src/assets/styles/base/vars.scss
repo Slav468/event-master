@@ -17,7 +17,7 @@ $sm-bp: 768px;
   --Secondary: #e8ff40;
   --onSecondary: #bce503;
   --Tertiary: #dedbee;
-  --onTertiary: #7560df; //18%
+  --onTertiary: #7560df2e; //18%
 
   --Cta: linear-gradient(88deg, #a598ea 0%, #7560df 43.07%);
   /* --Cta-light:; */
@@ -28,8 +28,8 @@ $sm-bp: 768px;
   --shadow: 0px 1px 4px 0px rgba(12, 12, 13, 0.1), 1px 0px 4px 0px rgba(12, 12, 13, 0.05);
 
   // Paddings
-  --main-pd-top: 12rem;
-  --wrapper-pd-inl: 240px;
+  --main-pd-top: 9.6rem;
+  --wrapper-pd-inl: 16rem;
   --section-pd: 160px;
   --section-pd-sm: 98px;
 
@@ -38,12 +38,12 @@ $sm-bp: 768px;
 
   @include breakpoint($md-bp) {
     --main-pd-top: 7.5rem;
+    --wrapper-pd-inl: 1.6rem;
   }
 
   @include breakpoint($sm-bp) {
     // Paddings
     --main-pd-top: 6.4rem;
-    --wrapper-pd-inl: 4.267vw;
     --section-pd: 49px;
     --section-pd-sm: 49px;
   }

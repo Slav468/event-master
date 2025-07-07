@@ -58,9 +58,16 @@ p {
   font: inherit;
 }
 
+a {
+  cursor: pointer;
+}
+
+button {
+  cursor: pointer;
+}
+
 main {
-  /* padding-top: var(--main-pd-top); */
-  overflow-x: hidden;
+  /* overflow-x: hidden; */
 
   /* Имя для View Transition */
   view-transition-name: main-content;
@@ -123,6 +130,24 @@ svg {
   display: inline-block;
 }
 
+.arrow.observe {
+  &.triggered path {
+    animation: dash 4s ease-out forwards;
+  }
+
+  & path {
+    stroke-dasharray: 1000;
+    stroke-dashoffset: 1000;
+  }
+}
+
+.emoji.observe {
+  opacity: 0;
+  &.triggered {
+    animation: bounce-in 800ms ease 1 both;
+  }
+}
+
 /* Анимации для View Transition */
 ::view-transition-old(main-content) {
   animation: fade-out 0.5s ease-in-out;
@@ -130,6 +155,33 @@ svg {
 
 ::view-transition-new(main-content) {
   animation: fade-in 0.5s ease-in-out;
+}
+
+@keyframes dash {
+  from {
+    stroke-dashoffset: 1000;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes bounce-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 
 @keyframes fade-in {

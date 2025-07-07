@@ -45,6 +45,10 @@ $sm-bp: 768px;
   }
 }
 
+@mixin font-h5-desk {
+  font: normal 500 2.4rem/116.667% 'Montserrat Alternates';
+}
+
 @mixin font-h6 {
   font: normal 500 2rem/120% 'Montserrat Alternates';
   @media (max-width: $sm-bp) {
@@ -134,6 +138,10 @@ $sm-bp: 768px;
   @media (max-width: $sm-bp) {
     font: normal 500 1.4rem/114.286% Roboto;
   }
+}
+
+@mixin font-btn-secondary-desk {
+  font: normal 500 1.6rem/112.5% Roboto;
 }
 
 @mixin font-btn-link {

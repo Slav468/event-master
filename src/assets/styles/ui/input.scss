@@ -1,20 +1,23 @@
 .input {
   position: relative;
   display: flex;
-  padding: 2.5rem;
-  align-items: center;
-  color: var(--Primary, #b06a02);
-  border-bottom: 1px solid var(--Surface, #969188);
-  background: transparent;
+  height: 6.4rem;
+  padding: 1.6rem 1.6rem 1.6rem 2.4rem;
+  border-radius: 2.4rem;
+  border: 0.1rem solid var(--onSurface, #221080);
+  background: var(--Surface, #fff);
+  color: var(--onBack, #000);
   cursor: text;
-  @include font-primary-1;
+  @include font-btn-primary;
   @include breakpoint($sm-bp) {
-    padding: 1.4rem 1.6rem;
+    padding: 1.2rem 0.8rem 1.2rem 1.6rem;
+    border-radius: 1.6rem;
+    height: 4.8rem;
   }
 
   & input::placeholder {
-    color: var(--Primary, #b06a02);
-    @include font-primary-1;
+    color: var(--onBack-dark, #727272);
+    @include font-btn-primary;
   }
 
   &:has(input.valid:not(:placeholder-shown)) {
@@ -38,7 +41,7 @@
   }
 
   &:has(input:focus-visible) {
-    border-color: var(--Surface, #969188);
+    /* border-color: var(--Surface, #969188); */
   }
 
   &:has(input:focus-visible) > .label {
@@ -67,25 +70,11 @@
   }
 
   & input {
-    width: calc(100% - 2.4rem);
+    width: 100%;
     background: transparent;
     border: none;
     outline: none;
-    @include font-primary-1;
-  }
-
-  & .clear {
-    display: flex;
-    background: transparent;
-    border: none;
-    color: var(--onBack);
-    cursor: pointer;
-    pointer-events: all;
-
-    & svg {
-      width: 2.8rem;
-      height: 2.8rem;
-    }
+    @include font-btn-primary;
   }
 }
 

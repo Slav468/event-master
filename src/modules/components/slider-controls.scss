@@ -1,0 +1,52 @@
+.slider-controls {
+  display: flex;
+  padding: 0.8rem;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.6rem;
+  border-radius: 2.4rem;
+  background: var(--onTertiary, rgba(117, 96, 223, 0.18));
+  backdrop-filter: blur(9px);
+  z-index: 1;
+
+  & .slider-btn {
+    min-width: 3.2rem;
+    max-width: 3.2rem;
+    height: 3.2rem;
+    border: none;
+    background-color: var(--Back, #efefef);
+    border-radius: 2rem;
+
+    & .icon-wrap {
+      color: #221080;
+      height: 100%;
+    }
+
+    &.prev svg {
+      transform: scale(-1, 1);
+    }
+  }
+
+  & .slider-pagination {
+    &.slider-pagination.slider-pagination {
+      max-width: fit-content;
+      position: relative;
+      display: flex;
+      align-self: center;
+      top: auto;
+      bottom: auto;
+    }
+
+    & .swiper-pagination-bullet {
+      width: 0.5rem;
+      height: 0.4rem;
+      background: #221080;
+      border-radius: 0.4rem;
+      opacity: 1;
+
+      &.swiper-pagination-bullet-active {
+        width: 2.5rem;
+      }
+    }
+  }
+}

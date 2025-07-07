@@ -3,7 +3,7 @@
   --bg: var(--Cta, linear-gradient(88deg, #a598ea 0%, #7560df 43.07%));
   height: fit-content;
   width: fit-content;
-  padding: 1.6rem 2.4rem;
+  padding: 1.2rem 1.6rem;
   display: inline-flex;
   justify-content: center;
   align-items: center;
@@ -19,32 +19,24 @@
   -webkit-user-select: none;
   user-select: none;
   text-decoration: none;
+  z-index: 1;
   @include font-btn-secondary;
 
-  & span {
-    /* @include font-btn-secondary; */
-    /* font-size: 1rem; */
-  }
-
-  &::after {
-    content: '';
-    position: absolute;
-    top: -0.4rem;
-    left: -0.4rem;
-    width: calc(100% + 0.8rem);
-    height: calc(100% + 0.8rem);
-    background: rgba(165 152 234 / 0.24);
-    border-radius: 3.2rem;
-    z-index: -1;
-    transition: 300ms;
-    transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
-  }
-
   &:hover {
-    background: var(--Cta, linear-gradient(88deg, #a598ea 0%, #7560df 43%));
+    & > .btn {
+      background: var(--Cta, linear-gradient(88deg, #a598ea 0%, #7560df 43%));
+    }
 
-    &::after {
+    &::before {
       background: var(--Primary, #7560df);
+    }
+
+    &:hover .chip,
+    &:hover .chip.active-2 {
+      color: var(--Primary, #7560df);
+      background: var(--Surface, #fff);
+      background: transparent;
+      border: 1px solid var(--Cta, #a598ea);
     }
   }
 
@@ -54,6 +46,25 @@
   }
 
   &:active {
+  }
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: -0.4rem;
+    left: -0.4rem;
+    width: calc(100% + 0.8rem);
+    height: calc(100% + 0.8rem);
+    z-index: -1;
+    border-radius: 3.2rem;
+    padding: 0.4rem;
+    background: rgba(165 152 234 / 0.24);
+    transition: 500ms cubic-bezier(0, 0, 0.2, 1);
+    -webkit-mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
   }
 
   & svg {
@@ -69,13 +80,109 @@
   }
 
   &.secondary {
-    color: var(--Primary, #b06a02);
+    color: var(--onBack, #2a2a2a);
+    background: var(--onCta, linear-gradient(88deg, #e8ff40 0%, #bce503 43.07%));
+
+    &::before {
+      background: var(--button-Secondary, rgba(232, 255, 64, 0.24));
+    }
+
     &:hover {
       color: var(--onBack, #1f140e);
     }
   }
 
+  &.big {
+    padding: 1.6rem 2.4rem;
+    @include font-btn-secondary-desk;
+
+    & svg {
+      min-width: 2.4rem;
+      max-width: 2.4rem;
+      height: 2.4rem;
+    }
+  }
+  &.big-md {
+    padding: 1.6rem 2.4rem;
+    @include font-btn-secondary;
+    @include breakpoint($sm-bp) {
+      padding: 1.2rem 1.6rem;
+    }
+    & svg {
+      min-width: 2.4rem;
+      max-width: 2.4rem;
+      height: 2.4rem;
+      @include breakpoint($sm-bp) {
+        min-width: 1.6rem;
+        max-width: 1.6rem;
+        height: 1.6rem;
+      }
+    }
+  }
+
   &.small {
     padding: 0.8rem 1.2rem;
+  }
+
+  &.chip {
+    padding: 1.2rem 1.6rem;
+    color: var(--Surface, #fff);
+
+    &::before {
+      top: -0.1rem;
+      left: -0.1rem;
+      width: calc(100% + 0.1rem);
+      height: calc(100% + 0.1rem);
+      padding: 0.1rem;
+      background: var(--Surface, #fff);
+    }
+
+    &.active-2 {
+      background: transparent;
+      color: var(--Surface, #fff);
+    }
+
+    &:hover,
+    &:hover.active-2 {
+      color: var(--onPrimary, #a598ea);
+      &::before {
+        background: var(--onPrimary, #a598ea);
+      }
+    }
+
+    &:active,
+    &.active-2:active {
+      color: var(--Surface, #fff);
+      background: var(--onPrimary, #a598ea);
+
+      &::before {
+        background: var(--onPrimary, #a598ea);
+      }
+    }
+
+    &.small {
+      padding: 0.8rem 1.2rem;
+    }
+  }
+  &.arrow {
+    position: relative;
+    & .arrow {
+      position: absolute;
+      right: -2.5rem;
+      top: -1rem;
+      width: 4.5rem;
+      height: 4.5rem;
+      background-color: var(--Surface, #fff);
+      color: var(--onSecondary, #bce503);
+      border: 1px solid var(--onSecondary, #bce503);
+      border-radius: 3rem;
+
+      & svg {
+        min-width: 100%;
+        max-width: 100%;
+        min-height: 100%;
+        max-height: 100%;
+      }
+    }
   }
 }

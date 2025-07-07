@@ -1,2 +1,331 @@
 .example {
+  padding-bottom: 6.2rem;
+  border-radius: 3.2rem 3.2rem 0rem 0rem;
+  overflow-x: hidden;
+
+  @include breakpoint($md-bp) {
+    padding-bottom: 6.4rem;
+  }
+
+  @include breakpoint($sm-bp) {
+    padding-bottom: 3.2rem;
+  }
+
+  &__title {
+    &.example__title {
+      position: relative;
+      overflow: visible;
+      @include breakpoint($sm-bp) {
+        padding: 9.6rem 0 3.2rem;
+        gap: 2.4rem;
+      }
+    }
+    &_accent {
+      position: relative;
+      color: var(--Back, #efefef);
+      z-index: 1;
+      &_icon {
+        position: absolute;
+        top: -23%;
+        left: -10%;
+        width: 121%;
+        height: 150%;
+        z-index: -1;
+        color: var(--Primary, #7560df);
+
+        @include breakpoint($sm-bp) {
+          display: none;
+        }
+
+        &.mob {
+          display: none;
+          @include breakpoint($sm-bp) {
+            display: inline-block;
+            top: -16%;
+            left: -32%;
+            width: 166%;
+            height: 300%;
+          }
+        }
+      }
+    }
+  }
+
+  &__wrap {
+    position: relative;
+    overflow: hidden;
+  }
+
+  &__content {
+  }
+
+  &__inst {
+    width: 83%;
+    display: flex;
+
+    @include breakpoint($sm-bp) {
+      width: 100%;
+      height: 70rem;
+    }
+
+    &.example__inst {
+      overflow: visible;
+    }
+
+    &_slider {
+      position: relative;
+      border-radius: 1.6rem;
+      height: 100%;
+      overflow: hidden;
+
+      &_pagination {
+        &.example__inst_slider_pagination.example__inst_slider_pagination {
+          position: absolute;
+          top: 1rem;
+          left: 1.6rem;
+          bottom: auto;
+          width: calc(100% - 3.2rem);
+          height: 1rem;
+          display: flex;
+          gap: 0.5rem;
+          z-index: 1;
+
+          @include breakpoint($sm-bp) {
+            top: 4rem;
+            left: 1.2rem;
+            width: calc(100% - 2.8rem);
+            gap: 0.8rem;
+          }
+
+          & .swiper-pagination-bullet {
+            position: relative;
+            width: 100%;
+            height: 0.4rem;
+            border-radius: 0.8rem;
+            opacity: 1;
+            background: #ffffff33;
+
+            &.swiper-pagination-bullet-active {
+              background-color: #ffffff33;
+              overflow: hidden;
+              &::after {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                opacity: 1;
+                background-color: white;
+                animation: pagination-slides 1s linear both;
+              }
+            }
+          }
+        }
+      }
+
+      &_name {
+        position: absolute;
+        top: 3.6rem;
+        left: 1.6rem;
+        width: 80%;
+        color: white;
+        z-index: 1;
+        @include font-h6;
+
+        @include breakpoint($sm-bp) {
+          top: 5.6rem;
+        }
+      }
+
+      &_icon {
+        position: absolute;
+        top: 3.6rem;
+        right: 1.6rem;
+        width: 2.4rem;
+        height: 2.4rem;
+        color: white;
+        z-index: 1;
+        @include breakpoint($sm-bp) {
+          top: 5.6rem;
+        }
+      }
+    }
+    &_filter {
+      position: absolute;
+      right: 0;
+      bottom: 10rem;
+      width: 60%;
+      height: 100%;
+      max-height: 70rem;
+      background: linear-gradient(270deg, #efefef 0.72%, rgba(255, 255, 255, 0) 61.75%);
+      z-index: 2;
+      pointer-events: none;
+      @include breakpoint($md-bp) {
+        height: 54%;
+      }
+      @include breakpoint($sm-bp) {
+        display: none;
+      }
+    }
+  }
+
+  &__dialog {
+    position: absolute;
+    top: 41rem;
+    left: 16rem;
+    z-index: 2;
+    pointer-events: none;
+
+    @include breakpoint($md-bp) {
+      top: 28rem;
+      left: 3rem;
+    }
+
+    @include breakpoint($sm-bp) {
+      top: 98.5rem;
+      left: 1rem;
+    }
+
+    &_wrap {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 1.6rem;
+      @include breakpoint($sm-bp) {
+        gap: 1rem;
+      }
+    }
+  }
+
+  &__msg {
+    display: flex;
+    max-width: 38.8rem;
+    padding: 1.6rem;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 1.6rem 1.6rem 0rem 1.6rem;
+    background: var(--Surface, #fff);
+    box-shadow: 0px 4px 32px 0px rgba(163, 163, 163, 0.24);
+    @include font-btn-primary;
+    &:nth-of-type(2n) {
+      margin-left: 19.8rem;
+      border-radius: 1.6rem 1.6rem 1.6rem 0rem;
+      @include breakpoint($md-bp) {
+        margin-left: 11rem;
+      }
+    }
+
+    &:nth-of-type(n + 3) {
+      @include breakpoint($sm-bp) {
+        display: none;
+      }
+    }
+
+    @include breakpoint($md-bp) {
+      max-width: 30rem;
+    }
+
+    @include breakpoint($sm-bp) {
+      padding: 0.8rem;
+      max-width: 23.2rem;
+      width: 100%;
+    }
+  }
+
+  &__cta {
+    margin-top: 2.4rem;
+    padding-bottom: 3rem;
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+    @include breakpoint($sm-bp) {
+      margin-top: 0.9rem;
+      justify-content: flex-start;
+    }
+
+    &_arrow {
+      position: absolute;
+      top: -1.5rem;
+      left: 57rem;
+      display: inline-block;
+      width: 11rem;
+      height: 8.4rem;
+      stroke-width: 2px;
+      color: var(--onPrimary, #a598ea);
+
+      @include breakpoint($md-bp) {
+        left: 65rem;
+        transform: scale(-1, 1);
+      }
+
+      @include breakpoint($sm-bp) {
+        top: -0.5rem;
+        width: 8rem;
+        left: 23rem;
+      }
+    }
+
+    &_btn {
+      position: relative;
+    }
+  }
+
+  &__emoji {
+    position: absolute;
+    width: 8rem;
+    height: 8rem;
+    @include breakpoint($md-bp) {
+      width: 6rem;
+      height: 6rem;
+    }
+
+    @include breakpoint($sm-bp) {
+      display: none;
+    }
+
+    &.emoji-1 {
+      top: -4rem;
+      right: 17rem;
+      @include breakpoint($sm-bp) {
+        display: inline-block;
+        top: 0rem;
+        right: 6rem;
+        width: 5rem;
+        height: 5rem;
+      }
+    }
+    &.emoji-2 {
+      top: 10rem;
+      left: -4rem;
+      @include breakpoint($md-bp) {
+        left: 0;
+      }
+    }
+    &.emoji-3 {
+      top: 19rem;
+      right: 3rem;
+      @include breakpoint($md-bp) {
+        top: 23rem;
+      }
+    }
+    &.emoji-4 {
+      top: 36rem;
+      right: 17rem;
+      @include breakpoint($md-bp) {
+        top: 40rem;
+      }
+    }
+  }
+}
+
+@keyframes pagination-slides {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0%);
+  }
 }

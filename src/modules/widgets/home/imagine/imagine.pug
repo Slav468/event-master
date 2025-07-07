@@ -1,0 +1,63 @@
+section.imagine
+  .imagine__wrap.wrapper
+    .imagine__title.section-title
+      h2 Давайте представим праздник вашей мечты!
+      .section-title__subtitle
+        +img-lazy("section-title__subtitle_icon", "assets/images/icons/borders/border-img-green.svg", "")
+        +img-lazy("section-title__subtitle_icon mob", "assets/images/icons/borders/border-green-mob.svg", "")
+        | Что для вас было бы идеальным финалом праздника?
+        br
+        | Выберите — и
+        br.mob
+        b  мы подскажем,
+        br.mob
+        | как это реализовать!
+    .imagine__content
+      .imagine__card
+        .imagine__preview.swiper
+          .swiper-wrapper
+            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine1.webp", "")
+            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine2.webp", "")
+            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine3.webp", "")
+          .swiper-scrollbar
+        .imagine__idea
+          +icon("imagine__idea_icon", "assets/images/icons/imagine_card.svg#icon")
+          +icon("imagine__idea_icon mob", "assets/images/icons/imagine_card_mob.svg#icon")
+          .imagine__idea_chips Детские программы
+          .imagine__idea_text Ребёнок, обнимающий вас со словами “это был лучший день”
+          button.imagine__idea_btn.btn.big-md.secondary Посмотреть идеи
+          +icon("imagine__idea_arrow", "assets/images/icons/arrows/arrow-imagine.svg#icon")
+      .imagine__card.reverse
+        .imagine__preview.swiper
+          .swiper-wrapper
+            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine4.webp", "")
+            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine5.webp", "")
+            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine6.webp", "")
+            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine4.webp", "")
+            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine4.webp", "")
+          .swiper-scrollbar
+        .imagine__idea
+          +icon("imagine__idea_icon", "assets/images/icons/imagine_card.svg#icon")
+          +icon("imagine__idea_icon mob", "assets/images/icons/imagine_card_mob.svg#icon")
+          .imagine__idea_chips Детские программы
+          .imagine__idea_text Аплодисменты гостей, улыбки и смех, брызги шампанского
+          button.imagine__idea_btn.btn.big-md.secondary Посмотреть идеи
+          +icon("imagine__idea_arrow", "assets/images/icons/arrows/arrow-imagine.svg#icon")
+      .imagine__card
+        .imagine__preview.swiper
+          .swiper-wrapper
+            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine7.webp", "")
+            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine8.webp", "")
+            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine9.webp", "")
+          .swiper-scrollbar
+        .imagine__idea
+          +icon("imagine__idea_icon", "assets/images/icons/imagine_card.svg#icon")
+          +icon("imagine__idea_icon mob", "assets/images/icons/imagine_card_mob.svg#icon")
+          .imagine__idea_chips Детские программы
+          .imagine__idea_text Коллеги, которые перестали быть просто коллегами
+          button.imagine__idea_btn.btn.big-md.secondary Посмотреть идеи
+          +icon("imagine__idea_arrow", "assets/images/icons/arrows/arrow-imagine.svg#icon")
+      +img-lazy("imagine__emoji emoji-1", "assets/images/icons/emoji/100.svg", "")
+      +img-lazy("imagine__emoji emoji-2", "assets/images/icons/emoji/stars.svg", "")
+      +img-lazy("imagine__emoji emoji-3", "assets/images/icons/emoji/confeti-ball.svg", "")
+      +img-lazy("imagine__emoji emoji-4", "assets/images/icons/emoji/gift.svg", "")

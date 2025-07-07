@@ -1,0 +1,80 @@
+.header-m.expand(id="mobile-navigation")
+  .header-m__wrap
+    nav.header-m__nav
+      ul.header-m__menu
+        li.header-m__menu_item
+          .header-m__menu_link.expand-opener(aria-controls="header-m-nav-children", aria-expanded="false")
+            | Праздники для детей
+            +icon('header-m__menu_link_icon', 'assets/images/icons/arrow-small.svg#icon')
+          .expand-wrapper
+            .header-m__menu_item_content.expand(id="header-m-nav-children")
+              ul
+                li
+                  a(href="/") День рождения
+                li
+                  a(href="/") Выпускной
+                li
+                  a(href="/") Новый год
+                li
+                  a(href="/") Квест для школьного класса
+                li
+                  a(href="/") Все сценарии
+                li
+                  a(href="/") Места для праздников
+        li.header-m__menu_item
+          .header-m__menu_link.expand-opener(aria-controls="header-m-nav-adults", aria-expanded="false")
+            | Праздники для взрослых
+            +icon('header-m__menu_link_icon', 'assets/images/icons/arrow-small.svg#icon')
+          .expand-wrapper
+            .header-m__menu_item_content.expand(id="header-m-nav-adults")
+              ul
+                li
+                  a(href="/") День рождения
+                li
+                  a(href="/") Корпоротив
+                li
+                  a(href="/") Тимбилдинг
+                li
+                  a(href="/") Все сценарии
+                li
+                  a(href="/") Места для праздников
+        li.header-m__menu_item
+          .header-m__menu_link.expand-opener(aria-controls="header-m-nav-price", aria-expanded="false")
+            | Сценарии и шоу
+            +icon('header-m__menu_link_icon', 'assets/images/icons/arrow-small.svg#icon')
+          .expand-wrapper
+            .header-m__menu_item_content.expand(id="header-m-nav-price")
+              ul
+                li
+                  a(href="/") Форт Боярд
+                li
+                  a(href="/") Я первый
+                li
+                  a(href="/") Мафия Форта
+                li
+                  a(href="/") Казино. Город грехов
+                li
+                  a(href="/") На ножах
+                li
+                  a(href="/") Игра в кальмара
+        li.header-m__menu_item
+          a.header-m__menu_link.link(href="/")
+            | Где можно провести праздник
+            +icon('header-m__menu_link_icon', 'assets/images/icons/arrow-small.svg#icon')
+        li.header-m__menu_item
+          a.header-m__menu_link.link(href="/")
+            | Цены
+            +icon('header-m__menu_link_icon', 'assets/images/icons/arrow-small.svg#icon')
+        li.header-m__menu_item
+          .header-m__menu_link.expand-opener(aria-controls="header-m-nav-about", aria-expanded="false")
+            | О нас
+            +icon('header-m__menu_link_icon', 'assets/images/icons/arrow-small.svg#icon')
+          .expand-wrapper
+            .header-m__menu_item_content.expand(id="header-m-nav-about")
+              ul
+                li
+                  a(href="/") Отзывы
+                li
+                  a(href="/") Сотрудничество
+                li
+                  a(href="/") Контакты

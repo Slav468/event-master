@@ -1,0 +1,273 @@
+.locations {
+  border-radius: 3.2rem;
+  background: var(--onBack-light, #3d3d3d);
+  color: var(--Back, #efefef);
+  overflow: hidden;
+
+  &__title {
+    padding-block: 9.2rem 4.8rem;
+
+    &.locations__title.locations__title {
+      @include breakpoint($sm-bp) {
+        padding-block: 3.2rem;
+      }
+
+      & h2,
+      & .section-title__subtitle {
+        color: var(--Back, #efefef);
+        text-align: center;
+      }
+    }
+
+    & .section-title__subtitle {
+      @include font-h5;
+      & b {
+        color: var(--Back, #efefef);
+        @include font-h4;
+      }
+
+      &_icon {
+        left: -4%;
+        width: 110%;
+        height: 200%;
+      }
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    padding-block: 2.4rem 9.6rem;
+    gap: 2.4rem;
+
+    @include breakpoint($sm-bp) {
+      padding-block: 0 2.4rem;
+      gap: 1.6rem;
+    }
+  }
+
+  &__card {
+    position: relative;
+    gap: 1.6rem;
+    display: flex;
+
+    @include breakpoint($sm-bp) {
+      flex-direction: column-reverse;
+      gap: 2.4rem;
+    }
+
+    &_title.mob {
+      display: none;
+      @include breakpoint($sm-bp) {
+        display: inline-block;
+        padding: 1.6rem 1.6rem 0;
+        color: var(--Surface, #fff);
+        @include font-h5;
+        z-index: 1;
+      }
+    }
+
+    &.reverse {
+      flex-direction: row-reverse;
+
+      @include breakpoint($sm-bp) {
+        flex-direction: column-reverse;
+      }
+      & .locations__card_preview {
+        padding: 1.6rem 0 1.6rem 1.6rem;
+        @include breakpoint($sm-bp) {
+          padding: 0 1.6rem 1.6rem;
+        }
+      }
+    }
+
+    &_back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      border-radius: 2.4rem;
+      opacity: 0.8;
+      filter: blur(1px);
+      overflow: hidden;
+
+      & img {
+        border-radius: 2.4rem;
+      }
+    }
+
+    &_text {
+      padding: 3.2rem 0 3.2rem 3.2rem;
+      display: flex;
+      min-width: 65.7rem;
+      max-width: 65.7rem;
+      min-height: 46rem;
+      flex-direction: column;
+      gap: 1.6rem;
+      z-index: 1;
+
+      @include breakpoint($md-bp) {
+        min-width: 55rem;
+        max-width: 55rem;
+      }
+
+      @include breakpoint($sm-bp) {
+        min-width: 100%;
+        max-width: 100%;
+        min-height: fit-content;
+        padding: 0 1.6rem 1.6rem;
+        margin-top: -0.8rem;
+      }
+
+      & h3 {
+        color: var(--Surface, #fff);
+        @include font-h5;
+        @include breakpoint($sm-bp) {
+          display: none;
+        }
+      }
+
+      & p {
+        color: var(--Surface, #fff);
+        @include font-btn-primary;
+      }
+
+      & ul {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        margin: 0;
+        padding: 0;
+
+        @include breakpoint($sm-bp) {
+          gap: 0.8rem;
+        }
+      }
+
+      & li {
+        display: flex;
+        align-items: center;
+        gap: 0.8rem;
+        color: var(--Surface, #fff);
+        @include font-secondary-2;
+
+        & .icon-wrap {
+          min-width: 2.4rem;
+          max-width: 2.4rem;
+          height: 2.4rem;
+          color: var(--onPrimary, #a598ea);
+        }
+      }
+
+      &_btn {
+        margin-top: auto;
+        @include breakpoint($sm-bp) {
+          margin-top: 0.8rem;
+        }
+      }
+
+      &_small {
+        color: var(--Surface, #fff);
+        @include font-primary-3;
+        @include breakpoint($sm-bp) {
+          margin-top: -0.8rem;
+        }
+      }
+    }
+
+    &_preview {
+      &.locations__card_preview {
+        margin-top: auto;
+        padding: 1.6rem 1.6rem 1.6rem 0;
+        width: 94.3rem;
+        height: 25rem;
+        z-index: 1;
+
+        @include breakpoint($sm-bp) {
+          width: 100%;
+          height: 23rem;
+          padding: 0 1.6rem 1.6rem;
+        }
+      }
+
+      &_img {
+        position: relative;
+        border-radius: 1.6rem;
+        box-shadow: 0px 4px 32px 0px rgba(163, 163, 163, 0.24);
+        & img {
+          border-radius: 1.6rem;
+        }
+
+        &_link {
+          position: absolute;
+          top: 1rem;
+          right: 1rem;
+          z-index: 2;
+          display: flex;
+          padding: 0.4rem 1.6rem;
+          justify-content: center;
+          align-items: center;
+          gap: 0.8rem;
+          border-radius: 3.2rem;
+          background: var(--Tertiary, #dedbee);
+          color: var(--onSurface, #221080);
+          text-decoration: none;
+          @include font-secondary-2;
+
+          &:hover {
+            & .locations__card_preview_img_link_icon {
+              transform: scale(1.2);
+            }
+          }
+          &_icon {
+            min-width: 2.4rem;
+            max-width: 2.4rem;
+            height: 2.4rem;
+            transition: transform 300ms ease-in-out;
+          }
+        }
+      }
+    }
+  }
+
+  &__bottom {
+    position: relative;
+    display: flex;
+    padding: 4.8rem 0 9.2rem;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.6rem;
+    align-self: stretch;
+
+    @include breakpoint($sm-bp) {
+      padding: 0 0 3.4rem;
+    }
+
+    & p {
+      color: var(--Surface, #fff);
+      text-align: center;
+
+      & b {
+        color: var(--onSecondary, #bce503);
+        @include font-h5;
+      }
+    }
+
+    &_arrow {
+      position: absolute;
+      bottom: 9rem;
+      right: 34rem;
+      width: 22rem;
+      height: 8rem;
+
+      @include breakpoint($sm-bp) {
+        bottom: -2rem;
+        right: -4rem;
+        width: 9rem;
+        height: 7rem;
+        transform: rotate(25deg);
+      }
+    }
+  }
+}

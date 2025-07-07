@@ -1,0 +1,53 @@
+.quiz {
+  border-radius: 0rem 0rem 3.2rem 3.2rem;
+  background: var(--Surface, #fff);
+  &__title {
+    display: flex;
+    flex-direction: column;
+    padding: 9.2rem 0 4.8rem 0;
+    color: var(--onBack-light, #3d3d3d);
+    text-align: center;
+
+    @include breakpoint($sm-bp) {
+      padding: 4.8rem 0;
+    }
+
+    & h2 {
+      margin-bottom: 3.2rem;
+      @include breakpoint($sm-bp) {
+        margin-bottom: 2.4rem;
+      }
+    }
+
+    & p {
+      @include font-h5;
+      & b {
+        position: relative;
+        color: var(--onSurface, #221080);
+        @include font-h4;
+      }
+    }
+  }
+
+  &__underline {
+    position: absolute;
+    bottom: -3rem;
+    left: -2rem;
+    width: 128%;
+    height: 2.8rem;
+    @include breakpoint($sm-bp) {
+      height: 1.8rem;
+      bottom: -1rem;
+      width: 110%;
+      left: -1rem;
+    }
+  }
+
+  &__content {
+    height: 84rem;
+    @include breakpoint($sm-bp) {
+      height: 63.5rem;
+      /* height: 75.8rem; */
+    }
+  }
+}
