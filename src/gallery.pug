@@ -1,5 +1,7 @@
 ---
 permalink: gallery.html
+title: Галлерея
+order: 7
 ---
 extends ./modules/layouts/base
 
@@ -23,6 +25,8 @@ block header
   include ./modules/widgets/bottom/bottom
 
 block main
+  include ./modules/widgets/price/promo/promo
+  include ./modules/widgets/price/services/services
   include ./modules/widgets/home/quiz/quiz
   include ./modules/widgets/home/homeReviews/homeReviews
   include ./modules/widgets/home/faq/faq

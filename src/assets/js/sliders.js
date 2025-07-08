@@ -1,25 +1,37 @@
-const typesSlider = new Swiper(".types__card_slider", {
-  slidesPerView: 1,
-  loop: true,
-  speed: 500,
-  navigation: {
-    nextEl: '.types__card_slider_btn.next',
-    prevEl: '.types__card_slider_btn.prev',
-  },
-  pagination: {
-    el: ".types__card_slider_pagination",
-  },
-});
+const typesSliders = document.querySelectorAll('.types__card_slider');
+let typesSliderInstances = []; // Массив для хранения экземпляров Swiper
 
-typesSlider.forEach(slider => {
-  slider?.el?.addEventListener('mouseenter', () => {
-    slider.slideNext();
-    slider.autoplay.start();
-  })
-  slider?.el?.addEventListener('mouseleave', () => {
-    slider.autoplay.stop();
-  })
-})
+if (typesSliders.length > 0) { // Если слайдеры есть на странице
+  typesSliders.forEach((sliderEl) => {
+    const swiper = new Swiper(sliderEl, {
+      slidesPerView: 1,
+      loop: true,
+      speed: 500,
+      navigation: {
+        nextEl: sliderEl.querySelector('.types__card_slider_btn.next'),
+        prevEl: sliderEl.querySelector('.types__card_slider_btn.prev'),
+      },
+      pagination: {
+        el: sliderEl.querySelector('.types__card_slider_pagination'),
+      },
+      autoplay: { // Добавляем autoplay, если нужен
+        delay: 3000,
+        disableOnInteraction: false,
+      },
+    });
+
+    // Добавляем обработчики событий для автопрокрутки при наведении
+    sliderEl.addEventListener('mouseenter', () => {
+      swiper.autoplay?.start(); // ?. на случай, если autoplay не включен
+    });
+
+    sliderEl.addEventListener('mouseleave', () => {
+      swiper.autoplay?.stop();
+    });
+
+    swiperInstances.push(swiper); // Сохраняем экземпляр (если понадобится доступ к нему)
+  });
+}
 
 const imagineSlider = new Swiper(".imagine__preview", {
   slidesPerView: 1.25,

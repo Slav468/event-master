@@ -1,5 +1,7 @@
 ---
 permalink: about.html
+title: О Бренде
+order: 5
 ---
 extends ./modules/layouts/base
 
@@ -19,6 +21,7 @@ block header
   include ./modules/widgets/bottom/bottom
 
 block main
+  include ./modules/widgets/price/promo/promo
   include ./modules/widgets/home/types/types
   include ./modules/widgets/home/example/example
   include ./modules/widgets/home/quiz/quiz

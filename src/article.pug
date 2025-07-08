@@ -1,5 +1,7 @@
 ---
 permalink: article.html
+title: Статья
+order: 4
 ---
 extends ./modules/layouts/base
 
@@ -19,6 +21,8 @@ block header
   include ./modules/widgets/bottom/bottom
 
 block main
+  include ./modules/widgets/price/promo/promo
+  include ./modules/widgets/price/price/price
   include ./modules/widgets/home/form/form
 
 block footer

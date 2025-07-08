@@ -170,6 +170,10 @@ export default async function (eleventyConfig) {
     });
   });
 
+  eleventyConfig.addFilter("sortByOrder", (pages) => {
+    return pages.sort((a, b) => a.data.order - b.data.order);
+  });
+
   eleventyConfig.addGlobalData('siteDomain', "https://example.com");
 };
 

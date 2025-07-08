@@ -17,7 +17,7 @@ eleventyExcludeFromCollections: true
 }
 
 .wrap__list {
-  font-size: 1.2rem;
+  font-size: 1.6rem;
 }
 
 .wrap__list li:not(:last-child) {
@@ -31,9 +31,13 @@ eleventyExcludeFromCollections: true
 </style>
 
 <div class="wrap">
-  <ol>{% for page in collections.filteredForSitemap %}
+  <ol class="wrap__list">
+  {% for page in collections.filteredForSitemap | sortByOrder %}
     <li>
-      <a href="{{ siteDomain }}{{ page.url | url }}">{{ page.url | url }}</span>
-    </li>{% endfor %}
+      <a href="{{ siteDomain }}{{ page.url | url }}">
+        {% if page.data.title %}{{ page.data.title }}{% else %}{{ page.url | url }}{% endif %}
+      </a>
+    </li>
+  {% endfor %}
   </ol>
 </div>
