@@ -2,6 +2,7 @@ $xl-bp: 1920px;
 $lp-bp: 1440px;
 $tb-bp: 1280px;
 $md-bp: 1024px;
+$tmd-bp: 991px;
 $sm-bp: 768px;
 
 @mixin breakpoint($bp) {
