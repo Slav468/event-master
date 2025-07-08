@@ -1,26 +1,34 @@
 .bottom {
+  --bg: rgba(255, 255, 255, 0.15);
   position: fixed;
   width: 100%;
-  top: 82%;
+  top: 75vh;
+  top: 75dvh;
   left: 0;
   display: flex;
   justify-content: center;
+  color: var(--Surface, #fff);
   z-index: 98;
+  will-change: scroll-position;
 
   @include breakpoint($md-bp) {
     bottom: 4.8rem;
   }
 
   &__menu {
+    height: fit-content;
     width: fit-content;
     display: inline-flex;
     padding: 1.2rem 1.6rem;
     align-items: center;
     gap: 1.8rem;
     border-radius: 3.2rem;
+    color: inherit;
     border: 0.1rem solid var(--Surface, #fff);
-    background: var(--shadow-Secondary, rgba(255, 255, 255, 0.15));
+    background: var(--bg);
     backdrop-filter: blur(9px);
+    border-color: currentColor;
+    will-change: scroll-position;
 
     @include breakpoint($sm-bp) {
       display: none;
@@ -39,8 +47,11 @@
     }
   }
 
-  &__item {
-    color: var(--Surface, #fff);
+  &__item.bottom__item.bottom__item {
+    color: inherit;
+    &:before {
+      background-color: currentColor;
+    }
   }
 
   &__menu.mob > .bottom__item {

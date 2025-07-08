@@ -1,5 +1,6 @@
 const typesSlider = new Swiper(".types__card_slider", {
   slidesPerView: 1,
+  loop: true,
   speed: 500,
   navigation: {
     nextEl: '.types__card_slider_btn.next',
@@ -9,6 +10,16 @@ const typesSlider = new Swiper(".types__card_slider", {
     el: ".types__card_slider_pagination",
   },
 });
+
+typesSlider.forEach(slider => {
+  slider?.el?.addEventListener('mouseenter', () => {
+    slider.slideNext();
+    slider.autoplay.start();
+  })
+  slider?.el?.addEventListener('mouseleave', () => {
+    slider.autoplay.stop();
+  })
+})
 
 const imagineSlider = new Swiper(".imagine__preview", {
   slidesPerView: 1.25,
@@ -82,12 +93,13 @@ const instSlider = new Swiper(".example__inst", {
 
 const exampleSliders = new Swiper(".example__inst_slider", {
   slidesPerView: 1,
-  speed: 500,
+  speed: 800,
+  loop: true,
   allowTouchMove: false, // запретить свайп (только клики)
-  // autoplay: {
-  //   delay: 1000,
-  //   disableOnInteraction: true, // остановка при клике
-  // },
+  autoplay: {
+    delay: 2000,
+    disableOnInteraction: true, // остановка при клике
+  },
   mousewheel: {
     enabled: false,
   },
@@ -113,22 +125,26 @@ instSlider.on("slideChange", function () {
   activeExampleSliders.autoplay.start();
 });
 
-exampleSliders.forEach((slider) => {
+exampleSliders.forEach((slider, index) => {
   slider.autoplay.stop();
-  slider.on("reachEnd", function () {
-    setTimeout(() => {
-      instSlider.slideNext();
-      slider.slideTo(0, 0);
-    }, 1000); // небольшая задержка перед переходом
+  console.log('12345', index, exampleSliders.length)
+  if (index + 1 < exampleSliders.length) {
+    slider.on("reachEnd", function () {
+      setTimeout(() => {
+        instSlider.slideNext();
+        slider.slideTo(0, 0);
+      }, 2000); // небольшая задержка перед переходом
+    });
+  }
+
+  // При взаимодействии (зажатии) останавливаем автопрокрутку
+  slider.on("touchStart", function () {
+    this.autoplay.stop();
   });
-  // // При взаимодействии (зажатии) останавливаем автопрокрутку
-  // slider.on("touchStart", function () {
-  //   this.autoplay.stop();
-  // });
-  // // При отпускании возобновляем
-  // slider.on("touchEnd", function () {
-  //   this.autoplay.start();
-  // });
+  // При отпускании возобновляем
+  slider.on("touchEnd", function () {
+    this.autoplay.start();
+  });
 });
 
 // Обработка кликов по левой/правой части экрана
@@ -158,7 +174,7 @@ const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
       // Запускаем автопрокрутку только у первого внутреннего Swiper
-      // exampleSliders[0].autoplay.start();
+      exampleSliders[0].autoplay.start();
 
       // 2. Отключаем наблюдение (если больше не нужно)
       observer.unobserve(entry.target);

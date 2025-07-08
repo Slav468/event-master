@@ -1,6 +1,8 @@
 .wow {
+  position: relative;
   padding-bottom: 9.2rem;
   overflow: hidden;
+  /* overflow-y: visible; */
   &__content {
     margin-top: 2.4rem;
     display: flex;
@@ -219,6 +221,98 @@
         right: -30%;
         top: 115%;
         transform: rotate(15deg);
+      }
+    }
+  }
+
+  &__emoji {
+    position: absolute;
+    width: 10rem;
+    height: 10rem;
+
+    @include breakpoint($md-bp) {
+      width: 6rem;
+      height: 6rem;
+    }
+
+    &.emoji-1 {
+      top: -6rem;
+      left: 24rem;
+      width: 26rem;
+      height: 26rem;
+
+      @include breakpoint($md-bp) {
+        top: -2rem;
+        right: -6rem;
+        left: auto;
+        width: 15rem;
+        height: 15rem;
+      }
+    }
+
+    &.emoji-2 {
+      top: 4rem;
+      right: 14rem;
+      width: 28rem;
+      height: 28rem;
+
+      @include breakpoint($md-bp) {
+        display: none;
+      }
+    }
+
+    &.emoji-3 {
+      top: 82rem;
+      left: 17rem;
+      @include breakpoint($md-bp) {
+        top: 100rem;
+        left: -1rem;
+      }
+    }
+
+    &.emoji-4 {
+      top: 73rem;
+      left: 69rem;
+
+      @include breakpoint($md-bp) {
+        top: 105rem;
+        right: -1rem;
+        left: auto;
+      }
+    }
+
+    &.emoji-5 {
+      top: 80rem;
+      right: 11rem;
+
+      @include breakpoint($md-bp) {
+        top: 118rem;
+        left: 0rem;
+        right: auto;
+      }
+    }
+
+    &.emoji-6 {
+      top: 124rem;
+      left: 85rem;
+      @include breakpoint($md-bp) {
+        top: 177rem;
+        left: auto;
+        right: 0;
+      }
+    }
+
+    &.emoji-7 {
+      top: 129rem;
+      right: 12rem;
+      width: 8rem;
+      height: 8rem;
+      @include breakpoint($md-bp) {
+        top: 190rem;
+        left: 1rem;
+        right: auto;
+        width: 5rem;
+        height: 5rem;
       }
     }
   }

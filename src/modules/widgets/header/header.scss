@@ -14,7 +14,10 @@
     justify-content: space-between;
     align-items: center;
     border-radius: 0rem 0rem 1.6rem 1.6rem;
+    color: var(--Surface, #fff);
     background: rgba(255, 255, 255, 0.15);
+    transition: background-color 0.3s ease;
+    will-change: scroll-position;
     @include breakpoint($md-bp) {
       margin: 0.8rem 1.6rem;
       padding: 0.7rem 0.8rem 0.7rem 1.2rem;
@@ -75,8 +78,12 @@
       gap: 0.8rem;
       background: transparent;
       border: none;
-      color: var(--Surface, #fff);
+      color: inherit;
       @include font-btn-primary;
+
+      &:hover {
+        color: var(--Primary, #7560df);
+      }
 
       &[aria-expanded='true'] {
         & .header__menu_link_icon {
@@ -120,7 +127,8 @@
 
   @include breakpoint($md-bp) {
     display: flex;
-    color: var(--Back, #efefef);
+    /* color: var(--Back, #efefef); */
+    color: inherit;
     &[aria-expanded='true'] {
       color: var(--onBack, #2a2a2a);
     }
@@ -134,13 +142,13 @@
   }
 }
 
-.burger.triggered .top,
-.burger.triggered .bottom {
+.burger.triggered .line-top,
+.burger.triggered .line-bottom {
   animation: to-open-icon 500ms forwards;
 }
 
-.burger[aria-expanded='true'] .top,
-.burger[aria-expanded='true'] .bottom {
+.burger[aria-expanded='true'] .line-top,
+.burger[aria-expanded='true'] .line-bottom {
   animation: to-close-icon 500ms forwards;
 }
 
@@ -152,21 +160,21 @@
   rotate: 0.5turn;
 }
 
-.burger .line.middle {
+.burger .line.line-middle {
   transition: opacity 350ms ease-in 100ms;
 }
 
-.burger[aria-expanded='true'] .line.middle {
+.burger[aria-expanded='true'] .line.line-middle {
   opacity: 0;
   transition: opacity 300ms ease-in;
 }
 
-.burger .line.top {
+.burger .line.line-top {
   --rotation: -45deg;
   transform-origin: 80px 40px;
 }
 
-.burger .line.bottom {
+.burger .line.line-bottom {
   --rotation: 45deg;
   transform-origin: 80px 65px;
 }
@@ -202,4 +210,9 @@
   100% {
     stroke-dashoffset: 0;
   }
+}
+
+body:has(.header-menu[open]) .header__wrap {
+  color: #3d3d3d !important;
+  background-color: var(--Surface, #fff) !important;
 }

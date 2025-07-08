@@ -1,0 +1,31 @@
+---
+permalink: reviews.html
+---
+extends ./modules/layouts/base
+
+block meta
+  - var seotitle = 'Отзывы';
+  - var seodescription = 'Описание';
+  - var seokeywords = '';
+
+block head
+
+block scripts
+
+block header
+  include ./modules/widgets/header/header
+  include ./modules/widgets/header-mobile/header-mobile
+  include ./modules/widgets/header-menu/header-menu
+  include ./modules/widgets/bottom/bottom
+
+block main
+  include ./modules/widgets/home/promo/promo
+  include ./modules/widgets/home/wow/wow
+  include ./modules/widgets/home/quiz/quiz
+  include ./modules/widgets/home/homeReviews/homeReviews
+  include ./modules/widgets/home/example/example
+  include ./modules/widgets/home/faq/faq
+  include ./modules/widgets/home/form/form
+
+block footer
+  include ./modules/widgets/footer/footer

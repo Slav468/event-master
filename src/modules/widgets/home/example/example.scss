@@ -207,10 +207,15 @@
     border-radius: 1.6rem 1.6rem 0rem 1.6rem;
     background: var(--Surface, #fff);
     box-shadow: 0px 4px 32px 0px rgba(163, 163, 163, 0.24);
+    opacity: 0;
+    transform: scale(0.5) translateY(20px);
+    transform-origin: left bottom;
+    will-change: scroll-position;
     @include font-btn-primary;
     &:nth-of-type(2n) {
       margin-left: 19.8rem;
       border-radius: 1.6rem 1.6rem 1.6rem 0rem;
+      transform-origin: right bottom;
       @include breakpoint($md-bp) {
         margin-left: 11rem;
       }

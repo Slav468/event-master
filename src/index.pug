@@ -10,20 +10,20 @@ block meta
 
 block head
   link(rel='stylesheet', href='assets/styles/swiper.min.css')
-  //link(rel='stylesheet', href='assets/styles/simplebar.min.css')
 
 block scripts
   script(defer, src="https://api-maps.yandex.ru/2.1/?apikey=вашAPI-ключ&lang=ru_RU" type="text/javascript")
   script(defer, src='assets/js/swiper.js')
   script(defer, src='assets/js/sliders.js')
-  //script(defer, src='assets/js/simplebar.js')
-  //script(defer, src='assets/js/scrollAnimations.js')
+  script(defer, src='assets/js/gsap.js')
+  script(defer, src='assets/js/scrollTrigger.js')
+  script(defer, src='assets/js/scrollAnimations.js')
 
 block header
   include ./modules/widgets/header/header
   include ./modules/widgets/header-mobile/header-mobile
-  //include ./modules/widgets/header-menu/header-menu
-  //include ./modules/widgets/bottom/bottom
+  include ./modules/widgets/header-menu/header-menu
+  include ./modules/widgets/bottom/bottom
 
 block main
   include ./modules/widgets/home/promo/promo

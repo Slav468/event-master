@@ -1,37 +1,89 @@
-let mm = gsap.matchMedia();
+gsap.registerPlugin(ScrollTrigger)
 
-mm.add("(min-width: 1025px)", () => {
-  const tl = gsap.timeline({
-    scrollTrigger: {
-      trigger: '.advantages__content',
-      start: 'bottom bottom',
-      end: 'top-=40% top',
-      scrub: 1,
-      markers: false,
-    }
-  });
+gsap.to('.header__wrap', {
+  backgroundColor: '#fff',
+  color: '#3d3d3d',
+  duration: 0.5,
+  scrollTrigger: {
+    trigger: 'body', // элемент, который запускает анимацию
+    start: 'top top', // когда верх viewport достигнет верха триггера
+    end: '+=400', // через 100px прокрутки
+    scrub: true, // плавное следование за скроллом
+    markers: false // отладка (можно включить для тестирования)
+  }
+})
 
-  tl.to('.advantages__card', {
-    x: (i) => `${i * -30}%`,
-    filter: (i) => `brightness(${Math.min(0.85 + i * 0.05, 1)})`,
-  });
+gsap.to('.bottom', {
+  '--bg': "#fff",
+  color: '#3d3d3d',
+  top: '85vh',
+  duration: 1,
+  scrollTrigger: {
+    trigger: "body", // элемент, который запускает анимацию
+    start: 'top top', // когда верх viewport достигнет верха триггера
+    end: '+=500', // через 100px прокрутки
+    scrub: true, // плавное следование за скроллом
+    markers: false // отладка (можно включить для тестирования)
+  }
+})
+
+const inclusiveMsgs = gsap.utils.toArray('.inclusive__msg');
+// Создаем timeline с привязкой к скроллу
+const tlIphone = gsap.timeline({
+  scrollTrigger: {
+    trigger: ".inclusive__dialog",
+    start: "top 30%",
+    end: "bottom -20%",
+    scrub: 1, // Плавное следование за скроллом
+    markers: false,
+    pin: false // Фиксируем контейнер во время анимации
+  }
 });
 
-mm.add("(max-width: 1024px)", () => {
-  const tl = gsap.timeline({
-    scrollTrigger: {
-      trigger: '.advantages',
-      start: 'top top',
-      end: 'bottom top',
-      // pin: true,
-      scrub: 0.5,
-      // pinSpacing: true,
-      markers: false,
-    }
-  });
-  tl.to('.advantages__card', {
-    marginTop: (i) => `${i + 1 && -10}rem`,
-    filter: (i) => `brightness(${Math.min(0.85 + (i + 1) * 0.05, 1)})`,
-    stagger: 0.05,
-  })
+// Добавляем анимации в timeline
+inclusiveMsgs.forEach((block, index) => {
+  tlIphone.to(block, {
+    duration: 1,
+    ease: "elastic.out(1.5, 2)", // Bounce-эффект
+    y: 0,
+    opacity: 1,
+    scale: 1
+  }, index * 0.1); // Задержка между анимациями
 });
+
+const instMsgs = gsap.utils.toArray('.example__msg');
+// Создаем timeline с привязкой к скроллу
+const tlInst = gsap.timeline({
+  scrollTrigger: {
+    trigger: ".example__dialog",
+    start: "top 60%",
+    end: "bottom -20%",
+    scrub: 1, // Плавное следование за скроллом
+    markers: false,
+    pin: false // Фиксируем контейнер во время анимации
+  }
+});
+
+// Добавляем анимации в timeline
+instMsgs.forEach((block, index) => {
+  tlInst.to(block, {
+    duration: 1,
+    ease: "elastic.out(1.5, 2)", // Bounce-эффект
+    y: 0,
+    opacity: 1,
+    scale: 1
+  }, index * 0.1); // Задержка между анимациями
+});
+
+
+function debounce(func, timeout = 100) {
+  let timer;
+  return (...args) => {
+    clearTimeout(timer);
+    timer = setTimeout(() => { func.apply(this, args); }, timeout);
+  };
+}
+
+window.addEventListener("resize", debounce(() => {
+  ScrollTrigger.refresh();
+}));

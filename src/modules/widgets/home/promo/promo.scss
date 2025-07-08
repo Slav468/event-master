@@ -2,9 +2,14 @@
   padding-top: var(--main-pd-top, 12rem);
   position: relative;
   width: 100%;
-  min-height: 100vh;
-  min-height: 100dvh;
+  min-height: 85vh;
+  min-height: 85dvh;
   border-radius: 0 0 3.2rem 3.2rem;
+
+  @include breakpoint($sm-bp) {
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
 
   &__back {
     position: absolute;

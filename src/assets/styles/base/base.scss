@@ -136,6 +136,7 @@ svg {
   }
 
   & path {
+    will-change: scroll-position;
     stroke-dasharray: 1000;
     stroke-dashoffset: 1000;
   }
@@ -143,6 +144,7 @@ svg {
 
 .emoji.observe {
   opacity: 0;
+  will-change: scroll-position;
   &.triggered {
     animation: bounce-in 800ms ease 1 both;
   }
