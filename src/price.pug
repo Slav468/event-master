@@ -9,11 +9,14 @@ block meta
   - var seokeywords = '';
 
 block head
+  link(rel='stylesheet', href='assets/styles/swiper.min.css')
   //link(rel='stylesheet', href='assets/styles/slim-select.min.css')
 
-block scripts
-  //script(defer, src='assets/js/slim-select.js')
-  //script(defer, src='assets/js/filter.js')
+block scripts  script(defer, src="https://api-maps.yandex.ru/2.1/?apikey=вашAPI-ключ&lang=ru_RU" type="text/javascript")
+  script(defer, src='assets/js/swiper.js')
+  script(defer, src='assets/js/sliders.js')
+  //script(defer, src='assets/js/simplebar.js')
+  //script(defer, src='assets/js/scrollAnimations.js')
 
 block header
   include ./modules/widgets/header/header
@@ -22,9 +25,19 @@ block header
   include ./modules/widgets/bottom/bottom
 
 block main
-  include ./modules/widgets/home/homeReviews/homeReviews
-  include ./modules/widgets/home/faq/faq
-  include ./modules/widgets/home/form/form
+
+    include ./modules/widgets/price/promo/promo
+    include ./modules/widgets/price/services/services
+    include ./modules/widgets/price/price/price
+    include ./modules/widgets/home/quiz/quiz
+    include ./modules/widgets/price/example/example
+    include ./modules/widgets/home/homeReviews/homeReviews
+    include ./modules/widgets/price/faq/faq
+    include ./modules/widgets/home/form/form
 
 block footer
   include ./modules/widgets/footer/footer
+
+block fixed
+  //include ./modules/widgets/catalog/filter/filter
+>>>>>>> sergeysBranch
