@@ -11,8 +11,15 @@ block meta
   - var seokeywords = '';
 
 block head
+  link(rel='stylesheet', href='assets/styles/swiper.min.css')
 
 block scripts
+  script(defer, src="https://api-maps.yandex.ru/2.1/?apikey=вашAPI-ключ&lang=ru_RU" type="text/javascript")
+  script(defer, src='assets/js/swiper.js')
+  script(defer, src='assets/js/sliders.js')
+  script(defer, src='assets/js/gsap.js')
+  script(defer, src='assets/js/scrollTrigger.js')
+  script(defer, src='assets/js/scrollAnimations.js')
 
 block header
   include ./modules/widgets/header/header
@@ -21,8 +28,8 @@ block header
   include ./modules/widgets/bottom/bottom
 
 block main
-  include ./modules/widgets/price/promo/promo
-  include ./modules/widgets/price/price/price
+  include ./modules/widgets/blog/promo/promo
+  include ./modules/widgets/blog/price/price
   include ./modules/widgets/home/form/form
 
 block footer
