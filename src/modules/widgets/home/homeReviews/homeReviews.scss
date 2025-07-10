@@ -129,6 +129,10 @@
       max-width: 65.7rem;
       flex-direction: column;
       gap: 1.6rem;
+      @include breakpoint($md-bp) {
+        width: 100%;
+        max-width: none;
+      }
       @include breakpoint($sm-bp) {
         gap: 1.6rem;
       }
@@ -166,6 +170,10 @@
       max-width: 77.1rem;
       height: 71.5rem;
       overflow: hidden;
+
+      @include breakpoint($md-bp) {
+        max-width: none;
+      }
 
       @include breakpoint($sm-bp) {
         max-height: 29.6rem;
