@@ -2,8 +2,8 @@
   --bg: rgba(255, 255, 255, 0.15);
   position: fixed;
   width: 100%;
-  top: 68vh;
-  top: 68dvh;
+  top: min(68vh, 61.7rem);
+  top: min(68dvh, 61.7rem);
   left: 0;
   display: flex;
   justify-content: center;
