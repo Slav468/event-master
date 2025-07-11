@@ -97,6 +97,7 @@ nameInputs.forEach((inputName) => {
 
 
 const phoneInputs = document.querySelectorAll('input[type="tel"]');
+console.log(phoneInputs)
 const phoneRegex = /(\+7) \(\d{3}\) \d{3}-\d{2}-\d{2}/;
 const phoneRegex2 = /(8) \(\d{3}\) \d{3}-\d{2}-\d{2}/;
 
@@ -164,14 +165,27 @@ function handleInputEmail(e) {
 }
 
 
+const clearBtns = document.querySelectorAll('.input__clear[aria-label="Отчистить поле"]');
+
+clearBtns?.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    btn.previousSibling.value = "";
+  })
+
+  btn.addEventListener('keypress', function (event) {
+    if (event.key === 'Enter' || event.keyCode === 13) {
+      btn.previousSibling.value = "";
+      btn.previousSibling.focus();
+    }
+  });
+});
+
 
 const dialogs = document.querySelectorAll('.dialog');
-const form = document.querySelectorAll('.form');
+const form = document.querySelectorAll('.form__form');
 const thanksDialog = document.getElementById('thanks');
-console.log(form);
 function handleSubmitContactForm(e) {
   e.preventDefault();
-  console.log('test124')
   const data = Object.fromEntries(new FormData(e.target));
   let validation = true;
   Object.keys(data).forEach((key, idx) => {
@@ -183,7 +197,6 @@ function handleSubmitContactForm(e) {
     }
   });
   if (validation) {
-    console.log(data, 'test321');
     dialogs?.forEach((dialog) => {
       dialog.close();
     });

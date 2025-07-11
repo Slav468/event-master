@@ -1,6 +1,7 @@
 .input {
   position: relative;
   display: flex;
+  align-items: center;
   height: 6.4rem;
   padding: 1.6rem 1.6rem 1.6rem 2.4rem;
   border-radius: 2.4rem;
@@ -25,15 +26,15 @@
   }
 
   &:has(input.invalid:not(:placeholder-shown)) {
-    border-color: red;
+    border-color: var(--Error, #e40404);
   }
 
   & + .error {
     display: none;
     margin-top: 0.4rem;
-    color: red;
+    color: var(--Error, #e40404);
     padding: 0 2.4rem;
-    @include font-primary-3;
+    @include font-secondary-2;
   }
 
   &:has(input.invalid) + .error {
@@ -41,15 +42,29 @@
   }
 
   &:has(input:focus-visible) {
-    /* border-color: var(--Surface, #969188); */
+    border-color: var(--onPrimary, #a598ea);
   }
 
   &:has(input:focus-visible) > .label {
     opacity: 1;
   }
 
-  & input:placeholder-shown + .clear {
+  & input:placeholder-shown + .input__clear {
     display: none;
+  }
+
+  &:not(:has(input:placeholder-shown)) {
+    pointer-events: none;
+
+    & > input {
+      pointer-events: auto;
+    }
+
+    & > .input__clear {
+      pointer-events: auto;
+      cursor: pointer;
+      z-index: 2;
+    }
   }
 
   &:has(input:placeholder-shown) + .error {
@@ -75,6 +90,13 @@
     border: none;
     outline: none;
     @include font-btn-primary;
+  }
+
+  &__clear {
+    min-width: 2.4rem;
+    max-width: 2.4rem;
+    height: 2.4rem;
+    color: var(--onBack, #2a2a2a);
   }
 }
 

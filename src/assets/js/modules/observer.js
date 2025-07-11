@@ -3,17 +3,17 @@ const observer = new IntersectionObserver((entries) => {
     if (entry.isIntersecting) {
       // 1. Активируем анимацию
       entry.target.classList.add('triggered');
-      console.log('test')
 
       // 2. Отключаем наблюдение (если больше не нужно)
       observer.unobserve(entry.target);
     }
   });
 }, {
-  threshold: 1
+  root: null, // наблюдает за viewport
+  rootMargin: '100px', // расширяет область наблюдения на 1000px во всех направлениях
+  threshold: 0.7
 });
 
 document.querySelectorAll('.observe').forEach(el => {
-  console.log(el);
   observer.observe(el);
 });

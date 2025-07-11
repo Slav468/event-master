@@ -46,6 +46,9 @@
     @include breakpoint($md-bp) {
       max-width: calc(33% - 1.1rem);
     }
+    @include breakpoint($sm-bp) {
+      max-width: fit-content;
+    }
 
     &.empty {
       @include breakpoint($md-bp) {
@@ -144,10 +147,16 @@
       gap: 1.6rem;
       width: 100%;
       max-width: 100%;
+
+      @media (min-width: 769px) {
+        transform: translate3d(0, 0, 0) !important;
+      }
+
       @include breakpoint($sm-bp) {
         flex-wrap: nowrap;
         width: fit-content;
         max-width: fit-content;
+        gap: 0;
       }
     }
 

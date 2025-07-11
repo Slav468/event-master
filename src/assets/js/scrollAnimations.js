@@ -5,7 +5,7 @@ gsap.to('.header__wrap', {
   color: '#3d3d3d',
   duration: 0.5,
   scrollTrigger: {
-    trigger: 'body', // элемент, который запускает анимацию
+    trigger: '.main', // элемент, который запускает анимацию
     start: 'top top', // когда верх viewport достигнет верха триггера
     end: '+=400', // через 100px прокрутки
     scrub: true, // плавное следование за скроллом

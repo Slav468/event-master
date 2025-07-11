@@ -15,6 +15,7 @@ if (typesSliders.length > 0) { // Если слайдеры есть на стр
         el: sliderEl.querySelector('.types__card_slider_pagination'),
       },
       autoplay: { // Добавляем autoplay, если нужен
+        enabled: false,
         delay: 3000,
         disableOnInteraction: false,
       },
@@ -29,7 +30,7 @@ if (typesSliders.length > 0) { // Если слайдеры есть на стр
       swiper.autoplay?.stop();
     });
 
-    swiperInstances.push(swiper); // Сохраняем экземпляр (если понадобится доступ к нему)
+    typesSliderInstances.push(swiper); // Сохраняем экземпляр (если понадобится доступ к нему)
   });
 }
 
@@ -139,7 +140,6 @@ instSlider.on("slideChange", function () {
 
 exampleSliders.forEach((slider, index) => {
   slider.autoplay.stop();
-  console.log('12345', index, exampleSliders.length)
   if (index + 1 < exampleSliders.length) {
     slider.on("reachEnd", function () {
       setTimeout(() => {
@@ -259,6 +259,7 @@ const homeReviewsCardSlider = new Swiper(".homeReviews__card_slider", {
 
 const faqSlider = new Swiper(".faq__slider", {
   slidesPerView: 1,
+  spaceBetween: 8,
   speed: 500,
   navigation: {
     nextEl: '.faq__slider_btn.next',
@@ -269,14 +270,20 @@ const faqSlider = new Swiper(".faq__slider", {
   },
   breakpoints: {
     769: {
+      spaceBetween: 0,
+      noSwiping: true,
       slidesPerView: 1,
       mousewheel: false,
       allowTouchMove: false,
+      simulateTouch: false,
     },
     1025: {
+      spaceBetween: 0,
+      noSwiping: true,
       slidesPerView: 1,
       mousewheel: false,
       allowTouchMove: false,
+      simulateTouch: false,
     },
   }
 });

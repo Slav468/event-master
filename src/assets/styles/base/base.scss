@@ -147,6 +147,9 @@ svg {
   will-change: scroll-position;
   &.triggered {
     animation: bounce-in 800ms ease 1 both;
+    @include breakpoint($sm-bp) {
+      animation: bounce-in 800ms ease 1 both 300ms;
+    }
   }
 }
 

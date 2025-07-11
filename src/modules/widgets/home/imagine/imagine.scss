@@ -208,7 +208,6 @@
 
   &__emoji {
     position: absolute;
-    z-index: -2;
     @include breakpoint($sm-bp) {
       width: 14rem;
       height: 14rem;

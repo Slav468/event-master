@@ -3,7 +3,7 @@
   background: var(--Surface, #fff);
   overflow: hidden;
   @include breakpoint($sm-bp) {
-    padding-bottom: 4.8rem;
+    padding-bottom: 3rem;
   }
 
   & .section-title__subtitle {
@@ -117,7 +117,7 @@
     gap: 0.4rem;
     background: var(--Surface, #fff);
     @include breakpoint($sm-bp) {
-      display: none;
+      padding: 4.8rem 0 0 0;
     }
 
     & p {

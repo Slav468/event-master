@@ -174,7 +174,11 @@ export default async function (eleventyConfig) {
     return pages.sort((a, b) => a.data.order - b.data.order);
   });
 
-  eleventyConfig.addGlobalData('siteDomain', "https://example.com");
+  if (!isDev) {
+    eleventyConfig.addGlobalData('siteDomain', "https://миха.кактусякус.рф");
+  } else {
+    eleventyConfig.addGlobalData('siteDomain', "http://localhost:8080");
+  }
 };
 
 export const config = {

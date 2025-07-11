@@ -4,6 +4,9 @@
   flex-direction: column;
   align-items: flex-start;
   align-self: stretch;
+  @include breakpoint($sm-bp) {
+    padding: 4.8rem 0 0rem 0;
+  }
   &__wrap {
     width: 100%;
     max-width: 159.8rem;
@@ -18,13 +21,17 @@
     backdrop-filter: blur(4px);
 
     @include breakpoint($sm-bp) {
-      padding: 1.6rem;
+      padding: 3.2rem 1.6rem 1.6rem;
     }
   }
 
   &__logo {
     width: 8.4rem;
     height: 8.4rem;
+    @include breakpoint($sm-bp) {
+      width: 6.4rem;
+      height: 6.4rem;
+    }
   }
 
   &__contacts {
@@ -39,10 +46,11 @@
     min-width: 24rem;
     display: flex;
     flex-direction: column;
-    justify-content: center;
     gap: 2.4rem;
     @include breakpoint($sm-bp) {
       align-items: center;
+      padding-top: 2.4rem;
+      gap: 1.6rem;
     }
   }
 
@@ -50,11 +58,18 @@
     display: flex;
     align-items: center;
     gap: 1.6rem;
+    @include breakpoint($sm-bp) {
+      margin-top: 1.6rem;
+    }
   }
 
   &__whatsapp {
     width: 5rem;
     height: 4.8rem;
+    @include breakpoint($sm-bp) {
+      width: 4rem;
+      height: 4rem;
+    }
     & span {
       height: 100%;
     }
@@ -63,6 +78,10 @@
   &__telegram {
     width: 4.8rem;
     height: 4.8rem;
+    @include breakpoint($sm-bp) {
+      width: 4rem;
+      height: 4rem;
+    }
     & span {
       height: 100%;
     }
@@ -78,6 +97,9 @@
     color: var(--onBack-light, #3d3d3d);
     text-decoration: none;
     @include font-h4;
+    @include breakpoint($sm-bp) {
+      margin-top: -0.8rem;
+    }
   }
 
   &__map {
@@ -143,6 +165,9 @@
     row-gap: 6.4rem;
     align-self: stretch;
     flex-wrap: wrap;
+    @include breakpoint($sm-bp) {
+      row-gap: 2rem;
+    }
 
     &_title {
       display: flex;
@@ -157,6 +182,33 @@
       display: flex;
       flex-direction: column;
       gap: 0.8rem;
+
+      &.child {
+        @include breakpoint($sm-bp) {
+          order: 1;
+        }
+      }
+      &.adult {
+        @include breakpoint($sm-bp) {
+          order: 3;
+        }
+      }
+      &.footer-scenarios {
+        @include breakpoint($sm-bp) {
+          order: 2;
+        }
+      }
+      &.about {
+        @include breakpoint($sm-bp) {
+          order: 4;
+        }
+      }
+      &.other {
+        @include breakpoint($sm-bp) {
+          width: 100%;
+          order: 5;
+        }
+      }
 
       @include breakpoint($sm-bp) {
         width: calc(50% - 0.4rem);

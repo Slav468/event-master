@@ -1,0 +1,32 @@
+dialog.dialog.dialog-form(id="dialog5", aria-labelledby="dialog5-title")
+  .dialog__wrap
+    button.dialog__close(data-dialog-close="dialog5")
+      +icon('dialog__close_icon', 'assets/images/icons/close.svg#icon')
+    .dialog__title
+      h2(id="dialog5-title")
+        | Глянем в календарь, чтобы найти
+        br
+        b идеальное время для вас
+      p Готовы сделать кого-то счастливым на 100%? Начнём
+    .dialog__content
+      form.form__form
+        label.input.form__input
+          input(type="text" name="name" placeholder="Ваше имя" autocomplete="given-name" inputmode="text" autocapitalize="words" aria-label="Ваше имя" enterkeyhint="далее" aria-describedby="name-hint")
+          span.input__clear(role="button", tabindex="0", aria-label="Отчистить поле")
+            svg(aria-hidden="true")
+              use(href="assets/images/icons/close.svg#icon")
+        span.error(id="name-hint") Обязательное поле для заполнения
+        label.input.form__input
+          input(type="tel" name="phone" placeholder="Ваш номер телефона" autocomplete="tel" inputmode="tel" enterkeyhint="отправить" aria-describedby="name-hint")
+          span.input__clear(role="button", tabindex="0", aria-label="Отчистить поле")
+            svg(aria-hidden="true")
+              use(href="assets/images/icons/close.svg#icon")
+        span.error(id="name-hint") Обязательное поле для заполнения
+        button.form__submit.btn.big-md.secondary(type="submit")
+          +icon("form__submit_icon", "assets/images/icons/prize.svg#icon")
+          span Получить предложение
+        span.form__policy
+          | Нажимая кнопку «Получить предложение», вы подтверждаете свое согласие
+          br
+          | на обработку
+          a(href="/")  Персональных данных
