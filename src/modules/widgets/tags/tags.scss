@@ -1,0 +1,35 @@
+.tags {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  overflow: auto;
+  @include font-btn-secondary;
+
+  &__link {
+    display: flex;
+    padding: 1.2rem 1.6rem;
+    margin-block-end: 0.8rem;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 3.2rem;
+    border: 1px solid var(--Primary, #7560df);
+    text-decoration: none;
+    text-wrap: nowrap;
+
+    @media (any-hover: hover) {
+      &:hover {
+        border: 1px solid var(--Surface, #fff);
+        background: var(--onPrimary, #a598ea);
+        color: var(--Surface, #fff);
+      }
+    }
+
+    &.active {
+      border: 1px solid var(--Surface, #fff);
+      background: var(--onPrimary, #a598ea);
+      color: var(--Surface, #fff);
+    }
+  }
+}

@@ -1,0 +1,29 @@
+.title-mob {
+  display: none;
+  position: absolute;
+  width: 130%;
+  height: 200%;
+  top: 50%;
+  left: 50%;
+  z-index: -1;
+  transform: translate(-50%, -50%);
+  color: var(--Primary, #7560df);
+  @include breakpoint($sm-bp) {
+    display: flex;
+  }
+}
+
+.title-icon {
+  position: absolute;
+  display: flex;
+  width: 120%;
+  height: 200%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  color: var(--Primary, #7560df);
+  @include breakpoint($sm-bp) {
+    display: none;
+  }
+}

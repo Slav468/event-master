@@ -1,7 +1,8 @@
 const typesSliders = document.querySelectorAll('.types__card_slider');
 let typesSliderInstances = []; // Массив для хранения экземпляров Swiper
 
-if (typesSliders.length > 0) { // Если слайдеры есть на странице
+if (typesSliders.length > 0) {
+  // Если слайдеры есть на странице
   typesSliders.forEach((sliderEl) => {
     const swiper = new Swiper(sliderEl, {
       slidesPerView: 1,
@@ -9,16 +10,16 @@ if (typesSliders.length > 0) { // Если слайдеры есть на стр
       speed: 500,
       navigation: {
         nextEl: sliderEl.querySelector('.types__card_slider_btn.next'),
-        prevEl: sliderEl.querySelector('.types__card_slider_btn.prev'),
+        prevEl: sliderEl.querySelector('.types__card_slider_btn.prev')
       },
       pagination: {
-        el: sliderEl.querySelector('.types__card_slider_pagination'),
+        el: sliderEl.querySelector('.types__card_slider_pagination')
       },
       autoplay: { // Добавляем autoplay, если нужен
         enabled: false,
         delay: 3000,
-        disableOnInteraction: false,
-      },
+        disableOnInteraction: false
+      }
     });
 
     // Добавляем обработчики событий для автопрокрутки при наведении
@@ -34,14 +35,14 @@ if (typesSliders.length > 0) { // Если слайдеры есть на стр
   });
 }
 
-const imagineSlider = new Swiper(".imagine__preview", {
+const imagineSlider = new Swiper('.imagine__preview', {
   slidesPerView: 1.25,
   spaceBetween: 8,
   freeMode: true,
   simulateTouch: true,
   mousewheel: {
     enabled: true,
-    forceToAxis: true,
+    forceToAxis: true
   },
   scrollbar: {
     enabled: true,
@@ -49,26 +50,26 @@ const imagineSlider = new Swiper(".imagine__preview", {
     hide: false,
     draggable: true,
     lockClass: 'swiper-scrollbar-lock',
-    scrollbarDisabledClass: 'swiper-scrollbar-disabled',
+    scrollbarDisabledClass: 'swiper-scrollbar-disabled'
   },
   breakpoints: {
     768: {
-      slidesPerView: 1.65,
+      slidesPerView: 1.65
     },
     1025: {
-      slidesPerView: 3,
+      slidesPerView: 3
     }
   }
 });
 
-const locationsSlider = new Swiper(".locations__card_preview", {
+const locationsSlider = new Swiper('.locations__card_preview', {
   slidesPerView: 1,
   spaceBetween: 8,
   freeMode: true,
   simulateTouch: true,
   mousewheel: {
     enabled: true,
-    forceToAxis: true,
+    forceToAxis: true
   },
   scrollbar: {
     enabled: true,
@@ -76,151 +77,160 @@ const locationsSlider = new Swiper(".locations__card_preview", {
     hide: false,
     draggable: true,
     lockClass: 'swiper-scrollbar-lock',
-    scrollbarDisabledClass: 'swiper-scrollbar-disabled',
+    scrollbarDisabledClass: 'swiper-scrollbar-disabled'
   },
   breakpoints: {
     1025: {
-      slidesPerView: 2,
+      slidesPerView: 2
     }
   }
 });
 
-const instSlider = new Swiper(".example__inst", {
+const instSlider = new Swiper('.example__inst', {
   slidesPerView: 1,
   spaceBetween: 16,
   centeredSlides: false,
   speed: 500,
   direction: 'horizontal',
-  allowTouchMove: true,  // разрешить свайп
+  allowTouchMove: true, // разрешить свайп
   mousewheel: {
-    enabled: true,      // разрешить колесо мыши
-    forceToAxis: true,
+    enabled: true, // разрешить колесо мыши
+    forceToAxis: true
   },
   breakpoints: {
     768: {
       slidesPerView: 2.5,
-      centeredSlides: true,
+      centeredSlides: true
     }
   }
 });
 
-const exampleSliders = new Swiper(".example__inst_slider", {
-  slidesPerView: 1,
-  speed: 800,
-  loop: true,
-  allowTouchMove: false, // запретить свайп (только клики)
-  autoplay: {
-    delay: 2000,
-    disableOnInteraction: true, // остановка при клике
-  },
-  mousewheel: {
-    enabled: false,
-  },
-  navigation: {
-    nextEl: '.example__inst_slider_btn.next',
-    prevEl: '.example__inst_slider_btn.prev',
-  },
-  pagination: {
-    el: ".example__inst_slider_pagination",
-  },
-});
-
-// При смене слайда внешнего Swiper
-instSlider.on("slideChange", function () {
-  // Останавливаем все внутренние Swiper
-  exampleSliders.forEach(swiper => {
-    swiper.autoplay.stop();
-    // swiper.allowTouchMove = false;
+if (document.querySelector('.example__inst_slider')) {
+  const exampleSliders = new Swiper('.example__inst_slider', {
+    slidesPerView: 1,
+    speed: 800,
+    loop: true,
+    allowTouchMove: false, // запретить свайп (только клики)
+    autoplay: {
+      delay: 2000,
+      disableOnInteraction: true // остановка при клике
+    },
+    mousewheel: {
+      enabled: false
+    },
+    navigation: {
+      nextEl: '.example__inst_slider_btn.next',
+      prevEl: '.example__inst_slider_btn.prev'
+    },
+    pagination: {
+      el: '.example__inst_slider_pagination'
+    }
   });
 
-  // Запускаем автопрокрутку активного внутреннего Swiper
-  const activeExampleSliders = exampleSliders[this.activeIndex];
-  activeExampleSliders.autoplay.start();
-});
 
-exampleSliders.forEach((slider, index) => {
-  slider.autoplay.stop();
-  if (index + 1 < exampleSliders.length) {
-    slider.on("reachEnd", function () {
-      setTimeout(() => {
-        instSlider.slideNext();
-        slider.slideTo(0, 0);
-      }, 2000); // небольшая задержка перед переходом
+  // При смене слайда внешнего Swiper
+  instSlider.on('slideChange', function () {
+    // Останавливаем все внутренние Swiper
+    exampleSliders?.forEach((swiper) => {
+      swiper.autoplay.stop();
+      // swiper.allowTouchMove = false;
     });
-  }
 
-  // При взаимодействии (зажатии) останавливаем автопрокрутку
-  slider.on("touchStart", function () {
-    this.autoplay.stop();
+    // Запускаем автопрокрутку активного внутреннего Swiper
+    const activeExampleSliders = exampleSliders[this.activeIndex];
+    activeExampleSliders.autoplay.start();
   });
-  // При отпускании возобновляем
-  slider.on("touchEnd", function () {
-    this.autoplay.start();
+
+  exampleSliders.forEach((slider, index) => {
+    slider.autoplay.stop();
+    console.log('12345', index, exampleSliders.length);
+    if (index + 1 < exampleSliders.length) {
+      slider.on('reachEnd', function () {
+        setTimeout(() => {
+          instSlider.slideNext();
+          slider.slideTo(0, 0);
+        }, 2000); // небольшая задержка перед переходом
+      });
+    }
+
+    // При взаимодействии (зажатии) останавливаем автопрокрутку
+    slider.on('touchStart', function () {
+      this.autoplay.stop();
+    });
+    // При отпускании возобновляем
+    slider.on('touchEnd', function () {
+      this.autoplay.start();
+    });
   });
-});
 
-// Обработка кликов по левой/правой части экрана
-instSlider.el.addEventListener('click', (e) => {
-  const rect = instSlider.el.getBoundingClientRect();
-  const clickPosition = e.clientX - rect.left;
-  const halfWidth = rect.width / 2;
+  // Обработка кликов по левой/правой части экрана
+  instSlider.el.addEventListener('click', (e) => {
+    const rect = instSlider.el.getBoundingClientRect();
+    const clickPosition = e.clientX - rect.left;
+    const halfWidth = rect.width / 2;
 
-  if (clickPosition < halfWidth) {
-    if (exampleSliders[instSlider.activeIndex].activeIndex === 0) {
-      instSlider.slidePrev();
+    if (clickPosition < halfWidth) {
+      if (exampleSliders[instSlider.activeIndex].activeIndex === 0) {
+        instSlider.slidePrev();
+      } else {
+        const activeExampleSliders = exampleSliders[instSlider.activeIndex];
+        activeExampleSliders.slidePrev(); // переключаем внутренний слайдер назад
+      }
     } else {
-      const activeExampleSliders = exampleSliders[instSlider.activeIndex];
-      activeExampleSliders.slidePrev(); // переключаем внутренний слайдер назад
-    }
-  } else {
-    if (exampleSliders[instSlider.activeIndex].activeIndex === exampleSliders[instSlider.activeIndex].slides.length - 1) {
-      instSlider.slideNext();
-    } else {
-      const activeExampleSliders = exampleSliders[instSlider.activeIndex];
-      activeExampleSliders.slideNext(); // переключаем внутренний слайдер вперёд
-    }
-  }
-});
-
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      // Запускаем автопрокрутку только у первого внутреннего Swiper
-      exampleSliders[0].autoplay.start();
-
-      // 2. Отключаем наблюдение (если больше не нужно)
-      observer.unobserve(entry.target);
+      if (
+        exampleSliders[instSlider.activeIndex].activeIndex ===
+        exampleSliders[instSlider.activeIndex].slides.length - 1
+      ) {
+        instSlider.slideNext();
+      } else {
+        const activeExampleSliders = exampleSliders[instSlider.activeIndex];
+        activeExampleSliders.slideNext(); // переключаем внутренний слайдер вперёд
+      }
     }
   });
-}, {
-  threshold: 0.1
-});
 
-observer.observe(exampleSliders[0].el);
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          // Запускаем автопрокрутку только у первого внутреннего Swiper
+          exampleSliders[0].autoplay.start();
 
+          // 2. Отключаем наблюдение (если больше не нужно)
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    {
+      threshold: 0.1
+    }
+  );
 
-const teamSlider = new Swiper(".team__slider", {
+  observer.observe(exampleSliders[0].el);
+}
+
+const teamSlider = new Swiper('.team__slider', {
   slidesPerView: 1,
   spaceBetween: 16,
   speed: 500,
   navigation: {
     nextEl: '.team__slider_btn.next',
-    prevEl: '.team__slider_btn.prev',
+    prevEl: '.team__slider_btn.prev'
   },
   pagination: {
-    el: ".team__slider_pagination",
+    el: '.team__slider_pagination'
   },
   breakpoints: {
     768: {
-      slidesPerView: 3,
+      slidesPerView: 3
     },
     1025: {
-      slidesPerView: 4,
+      slidesPerView: 4
     }
   }
 });
 
-const homeReviewsSlider = new Swiper(".homeReviews__slider", {
+const homeReviewsSlider = new Swiper('.homeReviews__slider', {
   slidesPerView: 1,
   spaceBetween: 16,
   speed: 500,
@@ -228,45 +238,45 @@ const homeReviewsSlider = new Swiper(".homeReviews__slider", {
   allowTouchMove: false,
   navigation: {
     nextEl: '.homeReviews__slider_btn.next',
-    prevEl: '.homeReviews__slider_btn.prev',
+    prevEl: '.homeReviews__slider_btn.prev'
   },
   pagination: {
-    el: ".homeReviews__slider_pagination",
+    el: '.homeReviews__slider_pagination'
   },
   breakpoints: {
     769: {
-      slidesPerView: 2,
+      slidesPerView: 2
     },
     1025: {
       slidesPerView: 3,
-      mousewheel: true,
-    },
+      mousewheel: true
+    }
   }
 });
 
-const homeReviewsCardSlider = new Swiper(".homeReviews__card_slider", {
+const homeReviewsCardSlider = new Swiper('.homeReviews__card_slider', {
   slidesPerView: 1,
   spaceBetween: 16,
   speed: 500,
   navigation: {
     nextEl: '.homeReviews__card_slider_btn.next',
-    prevEl: '.homeReviews__card_slider_btn.prev',
+    prevEl: '.homeReviews__card_slider_btn.prev'
   },
   pagination: {
-    el: ".homeReviews__card_slider_pagination",
-  },
+    el: '.homeReviews__card_slider_pagination'
+  }
 });
 
-const faqSlider = new Swiper(".faq__slider", {
+const faqSlider = new Swiper('.faq__slider', {
   slidesPerView: 1,
   spaceBetween: 8,
   speed: 500,
   navigation: {
     nextEl: '.faq__slider_btn.next',
-    prevEl: '.faq__slider_btn.prev',
+    prevEl: '.faq__slider_btn.prev'
   },
   pagination: {
-    el: ".faq__slider_pagination",
+    el: '.faq__slider_pagination'
   },
   breakpoints: {
     769: {
@@ -274,16 +284,38 @@ const faqSlider = new Swiper(".faq__slider", {
       noSwiping: true,
       slidesPerView: 1,
       mousewheel: false,
-      allowTouchMove: false,
-      simulateTouch: false,
+      allowTouchMove: false
     },
     1025: {
       spaceBetween: 0,
       noSwiping: true,
       slidesPerView: 1,
       mousewheel: false,
-      allowTouchMove: false,
-      simulateTouch: false,
-    },
+      allowTouchMove: false
+    }
   }
 });
+
+if (document.querySelector('#media-slider-1')) {
+  // Initialize categories swiper
+  const categoriesSwiper = new Swiper('#media-categories', {
+    slidesPerView: 'auto',
+    spaceBetween: 10,
+    navigation: {
+      nextEl: '.media-categories__next',
+      prevEl: '.media-categories__prev'
+    }
+  });
+
+  // Initialize gallery swiper 1
+  const gallerySwiper1 = new Swiper('#media-slider-1', {
+    slidesPerView: 'auto',
+    spaceBetween: 10
+  });
+
+  // Initialize gallery swiper 2
+  const gallerySwiper2 = new Swiper('#media-slider-2', {
+    slidesPerView: 'auto',
+    spaceBetween: 10
+  });
+}

@@ -1,0 +1,23 @@
+section.form
+  +img-lazy("form__back", "assets/images/form/form_back.webp", "")
+  .form__wrap.wrapper
+    .form__title
+      h2 Закажите организацию праздника под ключ — просто оставьте заявку
+      p.subtitle Готовы сделать кого-то счастливым на 100%? Начнём
+      p
+        | Оставьте заявку — и мы предложим идею и цену уже через 15 минут.
+        br
+        | Вы просто выберете, что подходит, а мы сделаем всё остальное.
+    form.form__form
+      label.input.form__input
+        input(type="text" placeholder="Ваше имя")
+      label.input.form__input
+        input(type="text" placeholder="Ваш номер телефона")
+      button.form__submit.btn.big-md.secondary(type="submit")
+        +icon("form__submit_icon", "assets/images/icons/prize.svg#icon")
+        span Получить предложение
+      span.form__policy
+        | Нажимая кнопку «Получить предложение», вы подтверждаете свое согласие
+        br
+        | на обработку
+        a(href="/")  Персональных данных

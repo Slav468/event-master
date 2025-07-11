@@ -135,9 +135,9 @@ $sm-bp: 768px;
 }
 
 @mixin font-btn-secondary {
-  font: normal 500 1.6rem/112.5% Roboto;
+  font: normal 500 1.6rem/112.5% 'Roboto';
   @media (max-width: $sm-bp) {
-    font: normal 500 1.4rem/114.286% Roboto;
+    font: normal 500 1.4rem/114.286% 'Roboto';
   }
 }
 
@@ -152,4 +152,17 @@ $sm-bp: 768px;
   @media (max-width: $sm-bp) {
     font: normal 400 1.4rem/114.286% 'Roboto';
   }
+}
+
+@mixin anyHover($property, $value) {
+  @media (any-hover: hover) {
+    &:hover {
+      $property: $value;
+    }
+  }
+}
+
+// Transition
+@mixin transition($property, $duration: 0.3s, $timing: ease, $delay: 0s) {
+  transition: #{$property} #{$duration} #{$timing} #{$delay};
 }
