@@ -14,9 +14,13 @@ block head
   link(rel='stylesheet', href='assets/styles/swiper.min.css')
 
 block scripts
+  script(defer, src="https://api-maps.yandex.ru/2.1/?apikey=вашAPI-ключ&lang=ru_RU" type="text/javascript")
   script(defer, src='assets/js/swiper.js')
   script(defer, src='assets/js/sliders.js')
-  //script(defer, src='assets/js/scrollAnimations.js')
+  script(defer, src='assets/js/gsap.js')
+  script(defer, src='assets/js/scrollTrigger.js')
+  script(defer, src='assets/js/scrollAnimations.js')
+  script(defer, src='assets/js/fancybox.js')
 
 block header
   include ./modules/widgets/header/header
@@ -25,12 +29,13 @@ block header
   include ./modules/widgets/bottom/bottom
 
 block main
-  include ./modules/widgets/price/promo/promo
-  include ./modules/widgets/price/services/services
+  include ./modules/widgets/gallery/promo/promo
+  include ./modules/widgets/gallery/services/services
+  include ./modules/widgets/gallery/media/media
   include ./modules/widgets/home/quiz/quiz
-  include ./modules/widgets/home/homeReviews/homeReviews
+  include ./modules/widgets/gallery/homeReviews/homeReviews
   include ./modules/widgets/home/faq/faq
-  include ./modules/widgets/home/form/form
+  include ./modules/widgets/gallery/form/form
 
 block footer
   include ./modules/widgets/footer/footer

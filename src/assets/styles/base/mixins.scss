@@ -161,3 +161,8 @@ $sm-bp: 768px;
     }
   }
 }
+
+// Transition
+@mixin transition($property, $duration: 0.3s, $timing: ease, $delay: 0s) {
+  transition: #{$property} #{$duration} #{$timing} #{$delay};
+}
