@@ -2,7 +2,7 @@
   &__content {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 1.6rem;
   }
 
   &__section {
@@ -11,7 +11,7 @@
   }
 
   &-slider {
-    max-height: 480px;
+    max-height: 48rem;
   }
 
   &-slide {
@@ -23,12 +23,14 @@
 
     &__item {
       width: fit-content !important;
+      border-radius: 1.6rem;
+      overflow: hidden;
       position: relative;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 20px;
+      gap: 2rem;
       aspect-ratio: 488 / 340;
       & > * {
         width: 100%;
@@ -39,10 +41,11 @@
   }
 
   &__categories {
+    position: relative;
     display: flex;
-
     align-items: center;
     gap: 3.2rem;
+    padding-block: 0.5rem;
     & .tags__link {
       margin: 0;
     }
@@ -51,8 +54,8 @@
 
 .video {
   &__button {
-    width: 50px;
-    height: 50px;
+    width: 5rem;
+    height: 5rem;
     position: absolute;
     top: 50%;
     left: 50%;
@@ -78,9 +81,9 @@
     }
 
     & svg {
-      margin-inline-start: 5px;
-      width: 20px;
-      height: 20px;
+      margin-inline-start: 0.5rem;
+      width: 2rem;
+      height: 2rem;
       fill: var(--font-inverse);
     }
   }
@@ -103,14 +106,17 @@
 
 .media-categories {
   position: relative;
-  max-width: 105rem;
+  margin: 0;
+  padding-left: 16rem !important;
 
   &__blur {
     width: 36.3rem;
     height: 4.8rem;
     position: absolute;
-    right: 0rem;
+    right: 10rem;
+    z-index: 2;
     background: linear-gradient(270deg, #efefef 0.03%, rgba(239, 239, 239, 0) 135.71%);
+    pointer-events: none;
   }
 
   &__control {
@@ -123,10 +129,37 @@
     border-radius: 2.4rem;
     background: var(--onTertiary, rgba(117, 96, 223, 0.18));
     backdrop-filter: blur(4px);
+
+    button:has(.swiper-button-lock) {
+      .media-categories__control {
+        background-color: red;
+      }
+    }
   }
 
   & .swiper-slide {
     width: fit-content !important;
+
+    & .tags {
+      &__link {
+        @include font-btn-secondary;
+        border-radius: 3.2rem;
+        border: 1px solid var(--Primary, #7560df);
+        color: var(--Primary, #7560df);
+        &.active {
+          color: var(--Surface, #fff);
+        }
+      }
+    }
+    @media (any-hover: hover) {
+      & .tags {
+        &__link {
+          &:hover {
+            color: var(--Surface, #fff);
+          }
+        }
+      }
+    }
   }
 
   &__prev,
