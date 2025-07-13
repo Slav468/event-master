@@ -24,7 +24,9 @@ section.services.wrapper
             .swiper-slide
               button.tags__link Игра в кальмара
             .swiper-slide
-              button.tags__link На полях
+              button.tags__link На ножах
+            .swiper-slide
+              button.tags__link Вид сверху
         .media-categories__control
           button.media-categories__prev(aria-label='Предыдущий слайд')
             +icon('', 'assets/images/icons/arrow.svg#icon')
@@ -33,25 +35,23 @@ section.services.wrapper
       .media__section
         #media-slider-1.swiper.media-slider
           .swiper-wrapper.media-slider__wrapper
-            .swiper-slide.media-slide__item
-              a(
-                href='assets/images/gallery/slider1-0.png',
-                data-fancybox='gallery',
-                data-caption='Single image'
-              )
-                img(src='/assets/images/gallery/slider1-0.png', alt='image')
             .swiper-slide.media-slide__item.video
               a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
-                +img-lazy('video__media', 'assets/images/gallery/slider1-1.png', 'image')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-0.png', 'image')
               button.video__button(aria-label='button play')
                 img(src='/assets/images/icons/play.svg', alt='image')
             .swiper-slide.media-slide__item
               a(
-                href='assets/images/gallery/slider1-2.png',
+                href='assets/images/gallery/slider1-1.png',
                 data-fancybox='gallery',
                 data-caption='Single image'
               )
-                img(src='/assets/images/gallery/slider1-2.png', alt='image')
+                img(src='/assets/images/gallery/slider1-1.png', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-2.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
             .swiper-slide.media-slide__item.video
               a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
                 +img-lazy('video__media', 'assets/images/gallery/slider1-3.png', 'image')
@@ -60,18 +60,18 @@ section.services.wrapper
       .media__section
         #media-slider-2.swiper.media-slider
           .swiper-wrapper.media-slider__wrapper
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider2-0.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
             .swiper-slide.media-slide__item
               a(
-                href='assets/images/gallery/slider2-0.png',
+                href='assets/images/gallery/slider2-1.png',
                 data-fancybox='gallery',
                 data-caption='Single image'
               )
-                img(src='/assets/images/gallery/slider2-0.png', alt='image')
-            .swiper-slide.media-slide__item.video
-              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
-                +img-lazy('video__media', 'assets/images/gallery/slider2-1.png', 'image')
-              button.video__button(aria-label='button play')
-                img(src='/assets/images/icons/play.svg', alt='image')
+                img(src='/assets/images/gallery/slider2-1.png', alt='image')
             .swiper-slide.media-slide__item
               a(
                 href='assets/images/gallery/slider2-2.png',
@@ -79,8 +79,10 @@ section.services.wrapper
                 data-caption='Single image'
               )
                 img(src='/assets/images/gallery/slider2-2.png', alt='image')
-            .swiper-slide.media-slide__item.video
-              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
-                +img-lazy('video__media', 'assets/images/gallery/slider2-3.png', 'image')
-              button.video__button(aria-label='button play')
-                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item
+              a(
+                href='assets/images/gallery/slider2-3.png',
+                data-fancybox='gallery',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-3.png', alt='image')
