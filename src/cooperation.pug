@@ -1,0 +1,41 @@
+---
+permalink: cooperation.html
+title: Контакты
+order: 7
+---
+extends ./modules/layouts/base
+
+block meta
+  - var seotitle = 'Сотрудничество ';
+  - var seodescription = 'Описание';
+  - var seokeywords = '';
+
+block head
+  link(rel='stylesheet', href='assets/styles/swiper.min.css')
+
+block scripts
+  script(defer, src="https://api-maps.yandex.ru/2.1/?apikey=вашAPI-ключ&lang=ru_RU" type="text/javascript")
+  script(defer, src='assets/js/swiper.js')
+  script(defer, src='assets/js/sliders.js')
+  script(defer, src='assets/js/gsap.js')
+  script(defer, src='assets/js/scrollTrigger.js')
+  script(defer, src='assets/js/scrollAnimations.js')
+  script(defer, src='assets/js/fancybox.js')
+
+block header
+  include ./modules/widgets/header/header
+  include ./modules/widgets/header-mobile/header-mobile
+  include ./modules/widgets/header-menu/header-menu
+  include ./modules/widgets/bottom/bottom
+
+block main
+  include ./modules/widgets/cooperation/promo/promo
+  include ./modules/widgets/contacts/contacts/contacts
+  include ./modules/widgets/gallery/media/media
+  include ./modules/widgets/gallery/homeReviews/homeReviews
+  include ./modules/widgets/contacts/scenarios/scenarios
+  include ./modules/widgets/home/faq/faq
+  include ./modules/widgets/contacts/form/form
+
+block footer
+  include ./modules/widgets/footer/footer

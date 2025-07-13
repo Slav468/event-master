@@ -92,7 +92,8 @@
     @include font-primary-3;
   }
 
-  &__phone {
+  &__phone,
+  &__email {
     margin-top: -1.6rem;
     color: var(--onBack-light, #3d3d3d);
     text-decoration: none;
