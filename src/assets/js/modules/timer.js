@@ -43,7 +43,7 @@ function startCountdown(element, seconds, storageKey) {
                 <span class="timer__countdown_time_digit">0</span>
                 <span class="timer__countdown_time_digit">0</span>
             `;
-      sessionStorage.removeItem(storageKey);
+      // sessionStorage.removeItem(storageKey);
 
       // Добавляем класс по завершении
       element.classList.add('timer-expired');
