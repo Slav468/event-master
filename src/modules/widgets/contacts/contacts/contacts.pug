@@ -1,0 +1,28 @@
+section#contacts.scenarios
+  .scenarios__wrap.wrapper
+    .scenarios__title.section-title
+      h2 Наш адрес и контакты
+      .section-title__subtitle
+        +img-lazy('section-title__subtitle_icon', 'assets/images/icons/borders/border-img.svg', '')
+        +img-lazy('section-title__subtitle_icon mob', 'assets/images/icons/borders/border-mob.svg', '')
+        p Все предложения о сотрудничестве
+          br
+          | принимаем на
+          b отдельные контакты!
+    .footer__contacts
+      .footer__info
+        a.footer__logo(href='/')
+          +img-lazy('footer__logo_img', 'assets/images/logo.webp', '')
+        .footer__social
+          a.footer__whatsapp(href='/')
+            +icon('footer__whatsapp_icon', 'assets/images/icons/socials/whatsapp.svg#icon')
+          a.footer__telegram(href='/')
+            +icon('footer__telegram_icon', 'assets/images/icons/socials/telegram.svg#icon')
+        .footer__worktime пн-пт: 09:00-18:00
+        a.footer__phone(href='tel:+79993454455') +7 999 345 44 55
+        a.footer__email(href='mailto:corp@eventmaster.pro') corp@eventmaster.pro
+        button.footer__btn.btn.big-md.secondary
+          +icon('footer__btn_icon', 'assets/images/icons/prize.svg#icon')
+          span Написать нам
+      .footer__map
+        #map.footer__ymap(data-coordx='55.752004', data-coordy='37.617734')
