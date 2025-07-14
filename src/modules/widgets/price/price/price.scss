@@ -37,7 +37,7 @@
       overflow: hidden;
       width: 100%;
       height: 100%;
-      top: 50%;
+      top: 55%;
       left: 50%;
       transform: translate(-50%, -50%);
     }
@@ -46,65 +46,65 @@
   &__content {
     position: relative;
     width: 100%;
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(520px, 100%), 1fr));
-    gap: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.6rem;
   }
 
   &__item {
     position: relative;
+    width: calc(33.3% - 2rem);
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 1.6rem;
     align-items: center;
-    padding: 16px;
-    border-radius: 24px;
+    padding: 1.6rem;
+    border-radius: 2.4rem;
     background: var(--Back, #efefef);
     box-shadow: 0px 4px 32px 0px rgba(163, 163, 163, 0.11);
+
+    @include breakpoint($md-bp) {
+      width: calc(50% - 0.8rem);
+    }
+
+    @include breakpoint($sm-bp) {
+      width: 100%;
+    }
   }
 
   &__title {
     width: 100%;
-    padding: 16px;
+    padding: 1.6rem;
     background-color: var(--Surface, #fff);
-    border-radius: 16px;
+    border-radius: 1.6rem;
     box-shadow: 0px 4px 32px 0px rgba(163, 163, 163, 0.24);
 
     color: var(--onBack, #2a2a2a);
     text-align: center;
-
-    font-size: 24px;
-    font-weight: 500;
-    line-height: 28px; /* 116.667% */
+    @include font-h5;
 
     &_colored {
       background: var(--onTertiary, rgba(117, 96, 223, 0.18));
-    }
-
-    @include breakpoint($sm-bp) {
-      font-size: 22px;
-      line-height: 26px; /* 120% */
     }
   }
 
   &__cost {
     position: absolute;
-    right: -15.894px;
-    bottom: 71.864px;
+    right: -1.6rem;
+    bottom: 7.2rem;
     display: flex;
     transform: rotate(11.403deg);
-    padding: 16px;
+    padding: 1.6rem;
     justify-content: center;
     align-items: center;
-    gap: 10px;
-    border-radius: 24px;
+    gap: 1rem;
+    border-radius: 2.4rem;
     background: var(--Secondary, #e8ff40);
     box-shadow: 0px 4px 32px 0px rgba(163, 163, 163, 0.24);
+    @include font-h6;
     @include breakpoint($sm-bp) {
       right: 0.711px;
       bottom: 22%;
-      font-size: 18px;
-      line-height: 22px;
     }
   }
 

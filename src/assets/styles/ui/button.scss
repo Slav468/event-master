@@ -31,8 +31,8 @@
       background: var(--Primary, #7560df);
     }
 
-    &:hover .chip,
-    &:hover .chip.active-2 {
+    & .chip,
+    & .chip.active-2 {
       color: var(--Primary, #7560df);
       background: var(--Surface, #fff);
       background: transparent;
@@ -89,6 +89,9 @@
 
     &:hover {
       color: var(--onBack, #1f140e);
+      &::before {
+        background: var(--onSecondary, #bce503);
+      }
     }
   }
 

@@ -6,6 +6,7 @@
   min-height: 85dvh; */
   min-height: 71.7rem;
   border-radius: 0 0 3.2rem 3.2rem;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0) 0.22%, rgba(0, 0, 0, 0.8) 50.72%);
 
   @include breakpoint($sm-bp) {
     /* min-height: 100vh;

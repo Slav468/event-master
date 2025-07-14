@@ -20,6 +20,13 @@
     transform: translateX(0);
   }
 
+  &__wrap {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
   &__nav {
     padding-top: 1.8rem;
   }
@@ -93,5 +100,42 @@
         transition: transform 300ms ease-in-out;
       }
     }
+  }
+
+  &__info {
+    padding: 1.6rem 0rem;
+    margin: auto 1.6rem 0.8rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.6rem;
+    border-radius: 1.6rem;
+    background: var(--Surface, #fff);
+  }
+
+  &__social {
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+  }
+
+  &__whatsapp span,
+  &__telegram span {
+    width: 4rem;
+    height: 4rem;
+    max-height: 4rem;
+  }
+
+  &__worktime {
+    color: var(--onBack-light, #3d3d3d);
+    @include font-primary-3;
+  }
+
+  &__phone {
+    color: var(--onBack-light, #3d3d3d);
+    text-decoration: none;
+    @include font-h4;
   }
 }

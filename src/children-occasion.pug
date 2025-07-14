@@ -1,12 +1,12 @@
 ---
 permalink: children-occasion.html
-title: Праздник для детей
+title: Выездной праздник для детей
 order: 10
 ---
 extends ./modules/layouts/base
 
 block meta
-  - var seotitle = 'Праздник для детей';
+  - var seotitle = 'Выездной праздник для детей';
   - var seodescription = 'Описание';
   - var seokeywords = '';
 
@@ -42,8 +42,8 @@ block main
   include ./modules/widgets/children-occasion/homeReviews/homeReviews
   //- тут должен быть блок карточек клиента
   include ./modules/widgets/children-scenarios/scenarios/scenarios
-  include ./modules/widgets/home/faq/faq
-  include ./modules/widgets/children-scenarios/form/form
+  include ./modules/widgets/children-holiday/faq/faq
+  include ./modules/widgets/children-holiday/form/form
 
 block footer
   include ./modules/widgets/footer/footer

@@ -1,12 +1,12 @@
 ---
 permalink: children-scenarios.html
-title: Праздник для детей
+title: Форт Боярд праздник для детей
 order: 10
 ---
 extends ./modules/layouts/base
 
 block meta
-  - var seotitle = 'Праздник для детей';
+  - var seotitle = 'Форт Боярд праздник для детей';
   - var seodescription = 'Описание';
   - var seokeywords = '';
 
@@ -35,12 +35,13 @@ block main
   //- тут должен быть блок с выбором когда праздник
   include ./modules/widgets/children-scenarios/show/show
   include ./modules/widgets/children-holiday/timer/timer
-  include ./modules/widgets/children-holiday/imagine/imagine
+  include ./modules/widgets/children-scenarios/imagine/imagine
   include ./modules/widgets/children-occasion/example/example
   //- тут должен быть блок медиа из галереи
   include ./modules/widgets/children-occasion/team/team
   include ./modules/widgets/children-occasion/homeReviews/homeReviews
   //- тут должен быть блок карточек клиента
+  include ./modules/widgets/children-scenarios/tariffs/tariffs
   include ./modules/widgets/children-scenarios/scenarios/scenarios
   include ./modules/widgets/home/faq/faq
   include ./modules/widgets/children-scenarios/form/form

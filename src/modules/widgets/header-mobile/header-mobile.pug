@@ -78,3 +78,14 @@
                   a(href="/") Сотрудничество
                 li
                   a(href="/") Контакты
+    .header-m__info
+      .header-m__social
+        a.header-m__whatsapp(href="/")
+          +icon("header-m__whatsapp_icon", "assets/images/icons/socials/whatsapp.svg#icon")
+        a.header-m__telegram(href="/")
+          +icon("header-m__telegram_icon", "assets/images/icons/socials/telegram.svg#icon")
+      .header-m__worktime пн-пт: 09:00-18:00
+      a.header-m__phone(href="tel:+79993454455") +7 999 345 44 55
+      button.header-m__btn.btn.big-md.secondary
+        +icon("header-m__btn_icon", "assets/images/icons/prize.svg#icon")
+        span Написать нам

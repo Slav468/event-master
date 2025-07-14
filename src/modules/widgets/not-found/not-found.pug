@@ -1,0 +1,16 @@
+section.not-found.pd-main
+  +img-lazy("not-found__back", "assets/images/background404.webp", "")
+  .not-found__wrap.wrapper
+    .not-found__digits
+      +icon("not-found__digits_4", "assets/images/icons/4.svg#icon")
+      +icon("not-found__digits_0", "assets/images/icons/0.svg#icon")
+      +icon("not-found__digits_4", "assets/images/icons/4.svg#icon")
+    .not-found__content
+      h1 Ой-ой, такой страницы нет!
+      p
+        | Возможно, она сбежала раньше времени.
+        br
+        | Но не переживайте — у нас тут целый праздник, и вы приглашены!
+      a.btn.secondary(href="/")
+        +icon("", "assets/images/icons/prize.svg#icon")
+        span Перейти на главную

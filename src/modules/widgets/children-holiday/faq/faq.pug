@@ -1,0 +1,105 @@
+section.faq(id="faq")
+  .faq__wrap.wrapper
+    .faq__title.section-title
+      h2 Часто задаваемые вопросы про организацию праздников
+      .section-title__subtitle
+        +img-lazy("section-title__subtitle_icon", "assets/images/icons/borders/border-img.svg", "")
+        +img-lazy("section-title__subtitle_icon mob", "assets/images/icons/borders/border-mob.svg", "")
+        p
+          b 99% клиентов
+          |  приходят с этими вопросами. Ответим и вам — заранее.
+    .faq__content
+      .faq__slider.swiper
+        .faq__slider_controls.slider-controls
+          button.faq__slider_btn.slider-btn.prev(aria-label="Предыдущий слайд")
+            +icon("faq__slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+          .faq__slider_pagination.slider-pagination.swiper-pagination
+          button.faq__slider_btn.slider-btn.next(aria-label="Следующий слайд")
+            +icon("faq__slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+        .swiper-wrapper
+          .faq__card.swiper-slide
+            .faq__card_question
+              .faq__card_chips Вопрос?
+              .faq__card_title Можно ли заказать только квест, без банкета?
+            .faq__card_answer
+              .faq__card_chips.light Ответ!
+              p Да! Мы гибкие. Вы можете взять только программу, или наоборот — оформление и кейтеринг без ведущего. Всё под вас.
+              p Узнать стоимость такой программы?
+              button.faq__card_btn.btn.big-md(data-dialog-open="dialog1")
+                +icon("faq__card_btn_icon", "assets/images/icons/stars.svg#icon")
+                span Подробнее
+              +icon("faq__card_arrow", "assets/images/icons/arrows/arrow-faq.svg#icon")
+          .faq__card.swiper-slide
+            .faq__card_question
+              .faq__card_chips Вопрос?
+              .faq__card_title Что входит в “праздник под ключ”?
+            .faq__card_answer
+              .faq__card_chips.light Ответ!
+              p
+                | Сценарий, площадка, шоу, еда, декор, подарки, ведущий, координация, реквизит — весь цикл. Вы просто приходите
+                br
+                | и наслаждаетесь.
+              p Сколько стоит праздник под ключ?
+              button.faq__card_btn.btn.big(data-dialog-open="dialog2")
+                +icon("faq__card_btn_icon", "assets/images/icons/stars.svg#icon")
+                span Подробнее
+              +icon("faq__card_arrow", "assets/images/icons/arrows/arrow-faq.svg#icon")
+          .faq__card.swiper-slide.empty
+          // .faq__card.empty
+          .faq__card.swiper-slide
+            .faq__card_question
+              .faq__card_chips Вопрос?
+              .faq__card_title
+                | Для какого возраста подходят
+                br
+                | ваши сценарии?
+            .faq__card_answer
+              .faq__card_chips.light Ответ!
+              p Все сценарии адаптируются под возраст, также у нас есть отдельные залы для детей маленького возраста. Участвовать могут дети от 6 лет
+              p Узнать стоимость такой программы?
+              button.faq__card_btn.btn.big(data-dialog-open="dialog2")
+                +icon("faq__card_btn_icon", "assets/images/icons/stars.svg#icon")
+                span Подробнее
+              +icon("faq__card_arrow", "assets/images/icons/arrows/arrow-faq.svg#icon")
+          .faq__card.swiper-slide.empty
+          // .faq__card.empty
+          .faq__card.swiper-slide
+            .faq__card_question
+              .faq__card_chips Вопрос?
+              .faq__card_title Как рассчитывается стоимость?
+            .faq__card_answer
+              .faq__card_chips.light Ответ!
+              p По числу гостей, формату, локации и дополнительным услугам. Смета согласовывается заранее, без сюрпризов.
+              p Узнайте стоимость праздника за 3 минуты
+              button.faq__card_btn.btn.big(data-dialog-open="dialog1")
+                +icon("faq__card_btn_icon", "assets/images/icons/stars.svg#icon")
+                span Подробнее
+              +icon("faq__card_arrow", "assets/images/icons/arrows/arrow-faq.svg#icon")
+          .faq__card.swiper-slide
+            .faq__card_question
+              .faq__card_chips Вопрос?
+              .faq__card_title Можете ли вы провести праздник для 30 детей и более?
+            .faq__card_answer
+              .faq__card_chips.light Ответ!
+              p Да, у нас просторная площадка и опытная команда. Мы уже проводили детские праздники с более чем 50 детьми
+              p Посмотрите на корпоративы, которые мы организовали
+              button.faq__card_btn.btn.big(data-dialog-open="dialog3")
+                +icon("faq__card_btn_icon", "assets/images/icons/stars.svg#icon")
+                span Подробнее
+              +icon("faq__card_arrow", "assets/images/icons/arrows/arrow-faq.svg#icon")
+          .faq__card.swiper-slide
+            .faq__card_question
+              .faq__card_chips Вопрос?
+              .faq__card_title Мы живём за МКАД — выезд возможен?
+            .faq__card_answer
+              .faq__card_chips.light Ответ!
+              p Конечно, все наши программы имеют реквизит для выездных мероприятий. Работаем по Москве и области
+              p Сколько стоит выездной праздник?
+              button.faq__card_btn.btn.big(data-dialog-open="dialog4")
+                +icon("faq__card_btn_icon", "assets/images/icons/stars.svg#icon")
+                span Подробнее
+              +icon("faq__card_arrow", "assets/images/icons/arrows/arrow-faq.svg#icon")
+    +img-lazy("faq__emoji emoji-1 emoji observe", "assets/images/icons/emoji/smile-symbol1.svg", "")
+    +img-lazy("faq__emoji emoji-2 emoji observe", "assets/images/icons/emoji/smile-symbol2.svg", "")
+    +img-lazy("faq__emoji emoji-3 emoji observe", "assets/images/icons/emoji/smile-symbol3.svg", "")
+    +img-lazy("faq__emoji emoji-4 emoji observe", "assets/images/icons/emoji/smile-symbol4.svg", "")

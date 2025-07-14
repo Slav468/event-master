@@ -1,4 +1,7 @@
 .article {
+  & .section-title__subtitle_icon {
+    top: 13%;
+  }
   &__content {
     display: flex;
     flex-direction: column;

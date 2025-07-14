@@ -21,15 +21,15 @@
 
   display: flex;
   flex-direction: column;
-  gap: 20px;
-  padding-bottom: 92px;
+  gap: 2rem;
+  padding-bottom: 9.2rem;
   @include breakpoint($md-bp) {
     overflow: hidden;
   }
 
   &__content {
     display: flex;
-    gap: 8px;
+    gap: 0.8rem;
     flex-direction: column;
     position: relative;
   }
@@ -37,16 +37,16 @@
   &__icons {
     position: absolute;
     z-index: 2;
-    width: 120px;
-    height: 120px;
+    width: 12rem;
+    height: 12rem;
     display: flex;
     align-items: center;
     justify-content: center;
   }
 
   &__gift {
-    width: 200px;
-    height: 200px;
+    width: 20rem;
+    height: 20rem;
     transform: rotate(36.54deg);
     aspect-ratio: 1/1;
     right: -5%;
@@ -96,22 +96,22 @@
   &-item {
     position: relative;
     width: 100%;
-    max-width: 660px;
-    min-height: 300px;
-    padding: 32px;
-    border-radius: 16px;
+    max-width: 66rem;
+    min-height: 30rem;
+    padding: 3.2rem;
+    border-radius: 1.6rem;
     overflow: hidden;
     background: linear-gradient(180deg, rgba(0, 0, 0, 0.49) 30.14%, rgba(20, 20, 20, 0) 100%);
     @include breakpoint($md-bp) {
-      max-width: none;
-      min-height: 360px;
-      padding: 16px;
+      max-width: fit-content;
+      min-height: 36rem;
+      padding: 1.6rem;
     }
 
     &__wrap {
       width: 100%;
       display: flex;
-      gap: 16px;
+      gap: 1.6rem;
       @include breakpoint($md-bp) {
         flex-direction: column;
       }
@@ -135,49 +135,34 @@
     &__content {
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      max-width: 388px;
+      gap: 0.8rem;
+      max-width: 38.8rem;
     }
 
     &__title {
       display: flex;
-      padding: 16px;
+      padding: 1.6rem;
       align-items: center;
-      gap: 10px;
-      align-self: stretch;
-
-      font-size: 18px;
-      font-style: normal;
-      font-weight: 500;
-      line-height: 21px; /* 116.667% */
-      border-radius: 16px 16px 16px 0px;
+      gap: 1rem;
+      color: var(--onSurface, #221080);
+      border-radius: 1.6rem 1.6rem 1.6rem 0;
       background: var(--onCta, linear-gradient(88deg, #e8ff40 0%, #bce503 43.07%));
-
       box-shadow: 0px 4px 32px 0px rgba(163, 163, 163, 0.24);
-
-      @include breakpoint($md-bp) {
-        font-size: 16px;
-        font-weight: 500;
-        line-height: 18px; /* 112.5% */
-      }
+      @include font-primary-1;
     }
 
     &__text {
       display: flex;
-      padding: 16px;
+      padding: 1.6rem;
       justify-content: center;
       align-items: center;
-      gap: 10px;
+      gap: 1rem;
       align-self: stretch;
-      border-radius: 16px 16px 0px 16px;
+      border-radius: 1.6rem 1.6rem 0;
       background: var(--Surface, #fff);
       box-shadow: 0px 4px 32px 0px rgba(163, 163, 163, 0.24);
-
-      @include breakpoint($md-bp) {
-        font-size: 14px;
-        font-weight: 400;
-        line-height: 16px; /* 114.286% */
-      }
+      color: var(--onBack, #2a2a2a);
+      @include font-btn-primary;
     }
 
     &_big {

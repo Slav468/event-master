@@ -106,6 +106,9 @@
       @include breakpoint($sm-bp) {
         margin-bottom: 1.6rem;
       }
+      &:has(.swiper-pagination-bullet:only-child) {
+        display: none;
+      }
     }
 
     /* &_controls {

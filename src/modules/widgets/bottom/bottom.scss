@@ -10,6 +10,7 @@
   color: var(--Surface, #fff);
   z-index: 98;
   will-change: scroll-position;
+  pointer-events: none;
 
   @include breakpoint($md-bp) {
     bottom: 4.8rem;
@@ -29,6 +30,7 @@
     backdrop-filter: blur(9px);
     border-color: currentColor;
     will-change: scroll-position;
+    pointer-events: auto;
 
     @include breakpoint($sm-bp) {
       display: none;
