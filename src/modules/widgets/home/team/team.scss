@@ -11,14 +11,14 @@
       }
     }
 
-    & .section-title__subtitle_icon {
-      @include breakpoint($md-bp) {
-        top: -100%;
-        width: 171%;
-        height: 300%;
-        left: -40%;
-      }
-    }
+    // & .section-title__subtitle_icon {
+    //   @include breakpoint($md-bp) {
+    //     top: -100%;
+    //     width: 171%;
+    //     height: 300%;
+    //     left: -40%;
+    //   }
+    // }
   }
 
   &__content {
