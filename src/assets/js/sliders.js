@@ -15,7 +15,8 @@ if (typesSliders.length > 0) {
       pagination: {
         el: sliderEl.querySelector('.types__card_slider_pagination')
       },
-      autoplay: { // Добавляем autoplay, если нужен
+      autoplay: {
+        // Добавляем autoplay, если нужен
         enabled: false,
         delay: 3000,
         disableOnInteraction: false
@@ -126,7 +127,6 @@ if (document.querySelector('.example__inst_slider')) {
       el: '.example__inst_slider_pagination'
     }
   });
-
 
   // При смене слайда внешнего Swiper
   instSlider.on('slideChange', function () {
@@ -312,12 +312,25 @@ if (document.querySelector('#media-slider-1')) {
   // Initialize gallery swiper 1
   const gallerySwiper1 = new Swiper('#media-slider-1', {
     slidesPerView: 'auto',
-    spaceBetween: 16
+    spaceBetween: 16,
+    freeMode: true,
+    loop: true,
+    autoplay: {
+      delay: 0
+    },
+    speed: 10_000
   });
 
   // Initialize gallery swiper 2
   const gallerySwiper2 = new Swiper('#media-slider-2', {
     slidesPerView: 'auto',
-    spaceBetween: 16
+    spaceBetween: 16,
+    freeMode: true,
+    loop: true,
+    autoplay: {
+      delay: 0,
+      reverseDirection: true
+    },
+    speed: 10_000
   });
 }

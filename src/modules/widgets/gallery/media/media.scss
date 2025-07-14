@@ -49,6 +49,10 @@
     & .tags__link {
       margin: 0;
     }
+
+    & .swiper-slide {
+      padding-block: 0.3rem;
+    }
   }
 }
 
@@ -106,8 +110,12 @@
 
 .media-categories {
   position: relative;
-  margin: 0;
+  margin-left: 0 !important;
   padding-left: 16rem !important;
+
+  @include breakpoint($sm-bp) {
+    padding-left: 0 !important;
+  }
 
   &__blur {
     width: 36.3rem;
@@ -117,6 +125,16 @@
     z-index: 2;
     background: linear-gradient(270deg, #efefef 0.03%, rgba(239, 239, 239, 0) 135.71%);
     pointer-events: none;
+    @include breakpoint($md-bp) {
+      width: 20.3rem;
+      right: 13rem;
+    }
+
+    @include breakpoint($sm-bp) {
+      width: 100%;
+      right: 11rem;
+      background: linear-gradient(270deg, #efefef 0.03%, rgba(239, 239, 239, 0) 50%);
+    }
   }
 
   &__control {

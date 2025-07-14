@@ -1,0 +1,59 @@
+section.services.wrapper
+  .section-title
+    h2 Другие наши популярные сценарии
+      br
+      | для детей и взрослых
+    .section-title__subtitle
+      p Никаких шаблонов. Только&nbsp;
+        b авторские тематики с вовлечением, актёрами, костюмами и сюжетом.
+      +img-lazy('section-title__subtitle_icon', 'assets/images/icons/borders/border-img.svg', '')
+      +img-lazy('section-title__subtitle_icon mob', 'assets/images/icons/borders/border-mob.svg', '')
+  .when
+    .when__wrap.wrapper
+      .when__title.section-title
+        h2 Когда у вас планируется праздник?
+        .section-title__subtitle
+          +img-lazy('section-title__subtitle_icon', 'assets/images/icons/borders/border-img.svg', '')
+          +img-lazy('section-title__subtitle_icon mob', 'assets/images/icons/borders/border-mob.svg', '')
+          p
+            | Пришлем свободные даты вам
+            br.desk
+            |
+            | в WhatsApp за 5 минут
+      .when__content
+        .when__card
+          h3.when__card_title
+            | Ближайшие
+            b
+              | 10 дней
+              +icon('when__card_title_underline', 'assets/images/icons/underline-when.svg#icon')
+          .when__card_content
+            +icon('when__card_arrow', 'assets/images/icons/arrows/arrow-when.svg#icon')
+            button.btn.secondary.when__card_btn
+              +icon('when__card_btn_icon', 'assets/images/icons/prize.svg#icon')
+              span Выбрать
+        .when__card
+          h3.when__card_title
+            | Ближайшие
+            b
+              | 20 дней
+              +icon('when__card_title_underline', 'assets/images/icons/underline-when.svg#icon')
+          .when__card_content
+            +icon('when__card_arrow', 'assets/images/icons/arrows/arrow-when.svg#icon')
+            button.btn.secondary.when__card_btn
+              +icon('when__card_btn_icon', 'assets/images/icons/prize.svg#icon')
+              span Выбрать
+        .when__card
+          h3.when__card_title
+            | Ближайшие
+            b
+              | 30 дней
+              +icon('when__card_title_underline', 'assets/images/icons/underline-when.svg#icon')
+          .when__card_content
+            +icon('when__card_arrow', 'assets/images/icons/arrows/arrow-when.svg#icon')
+            button.btn.secondary.when__card_btn
+              +icon('when__card_btn_icon', 'assets/images/icons/prize.svg#icon')
+              span Выбрать
+        //- +img-lazy("when__emoji emoji-1 emoji observe", "assets/images/icons/emoji/star.svg#icon")
+        +img-lazy('when__emoji emoji-2 emoji observe', 'assets/images/icons/emoji/glasses.svg#icon')
+        +img-lazy('when__emoji emoji-3 emoji observe', 'assets/images/icons/emoji/fire.svg#icon')
