@@ -1,13 +1,57 @@
 .show {
+  --clr-show: transperent;
+  --clr-text: var(--onBack-light, #3d3d3d);
+  --clr-card-pin: var(--Surface, #fff);
+  --clr-text-underline: var(--Primary, #7560df);
   background-image: url('../images/show/show-back.webp');
   background-repeat: repeat-y;
   background-size: contain;
   padding-bottom: 10rem;
   overflow: hidden;
 
+  &.show-dark {
+    --clr-show: var(--onBack-light, #3d3d3d);
+    --clr-card-pin: var(--onBack-light, #3d3d3d);
+    --clr-text: var(--Surface, #fff);
+    --clr-text-underline: var(--Quaternary, #e2b275);
+    background-color: var(--clr-show, #3d3d3d);
+    background-image: url('../images/show/show-back-dark.webp');
+  }
+
+  &__title {
+    &.show__title h2,
+    &.show__title .section-title__subtitle {
+      color: var(--clr-text, #3d3d3d);
+
+      & b {
+        position: relative;
+        color: var(--clr-text-underline, #7560df);
+        & > span {
+          position: absolute;
+          top: 90%;
+          left: -10%;
+          height: 100%;
+          width: 125%;
+        }
+      }
+    }
+  }
+
   &__list {
+    position: relative;
     display: flex;
     flex-direction: column;
+  }
+
+  &__thread {
+    position: absolute;
+    top: -12rem;
+    left: 17%;
+    width: 55%;
+    height: 100%;
+    @include breakpoint($md-bp) {
+      display: none;
+    }
   }
 
   &__card {
@@ -103,7 +147,7 @@
       width: 24.2rem;
       height: 1.8rem;
       border-radius: 0.8rem;
-      background: var(--Surface, #fff);
+      background: var(--clr-card-pin, #fff);
 
       @include breakpoint($md-bp) {
         width: 12rem;

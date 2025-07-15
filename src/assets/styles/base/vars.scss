@@ -18,11 +18,13 @@ $sm-bp: 768px;
   --onSecondary: #bce503;
   --Tertiary: #dedbee;
   --onTertiary: #7560df2e; //18%
+  --Quaternary: #e2b275;
 
   --Cta: linear-gradient(88deg, #a598ea 0%, #7560df 43.07%);
+  --gradient: linear-gradient(90deg, #e2b275 0.03%, #bf834d 99.97%);
+
   /* --Cta-light:; */
   /* --onCta:; */
-
   --Error-red: #e40404;
 
   --shadow: 0px 1px 4px 0px rgba(12, 12, 13, 0.1), 1px 0px 4px 0px rgba(12, 12, 13, 0.05);

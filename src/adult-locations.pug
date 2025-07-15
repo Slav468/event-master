@@ -1,0 +1,58 @@
+---
+permalink: adult-locations.html
+title: Места проведения мероприятий
+order: 11
+---
+extends ./modules/layouts/base
+
+block meta
+  - var seotitle = 'Места проведения мероприятий';
+  - var seodescription = 'Описание';
+  - var seokeywords = '';
+
+block head
+  link(rel='stylesheet', href='assets/styles/swiper.min.css')
+
+block scripts
+  script(defer, src="https://api-maps.yandex.ru/2.1/?apikey=вашAPI-ключ&lang=ru_RU" type="text/javascript")
+  script(defer, src='assets/js/swiper.js')
+  script(defer, src='assets/js/sliders.js')
+  script(defer, src='assets/js/gsap.js')
+  script(defer, src='assets/js/scrollTrigger.js')
+  script(defer, src='assets/js/scrollAnimations.js')
+
+block header
+  include ./modules/widgets/header/header
+  include ./modules/widgets/header-mobile/header-mobile
+  include ./modules/widgets/header-menu/header-menu
+  include ./modules/widgets/bottom/bottom
+
+block main
+  include ./modules/widgets/adult-locations/promo/promo
+  include ./modules/widgets/adult-holiday/services/services
+  include ./modules/widgets/adult-holiday/quiz/quiz
+  include ./modules/widgets/adult-locations/locations/locations
+  include ./modules/widgets/adult-holiday/show/show
+  include ./modules/widgets/adult-holiday/timer/timer
+  include ./modules/widgets/adult-holiday/types/types
+  include ./modules/widgets/adult-holiday/imagine/imagine
+  include ./modules/widgets/children-holiday/scenarios/scenarios
+  include ./modules/widgets/adult-holiday/example/example
+  include ./modules/widgets/children-holiday/media/media
+  include ./modules/widgets/adult-holiday/when/when
+  include ./modules/widgets/home/team/team
+  include ./modules/widgets/home/homeReviews/homeReviews
+  include ./modules/widgets/children-holiday/faq/faq
+  include ./modules/widgets/adult-holiday/form/form
+
+block footer
+  include ./modules/widgets/footer/footer
+
+block modals
+  include ./modules/widgets/dialogs/dialog
+  include ./modules/widgets/dialogs/dialog2
+  include ./modules/widgets/dialogs/dialog3
+  include ./modules/widgets/dialogs/dialog4
+  include ./modules/widgets/dialogs/dialog5
+  include ./modules/widgets/dialogs/dialogThanks
+  include ./modules/widgets/dialogs/dialogThanks2

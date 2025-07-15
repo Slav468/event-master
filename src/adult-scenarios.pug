@@ -1,12 +1,12 @@
 ---
 permalink: adult-scenarios.html
-title: Сценарии для взрослых
-order: 10
+title: Сценарии
+order: 12
 ---
 extends ./modules/layouts/base
 
 block meta
-  - var seotitle = 'Форт Боярд праздник для взрослых';
+  - var seotitle = 'Сценарии';
   - var seodescription = 'Описание';
   - var seokeywords = '';
 
@@ -17,7 +17,6 @@ block scripts
   script(defer, src="https://api-maps.yandex.ru/2.1/?apikey=вашAPI-ключ&lang=ru_RU" type="text/javascript")
   script(defer, src='assets/js/swiper.js')
   script(defer, src='assets/js/sliders.js')
-  script(defer, src='assets/js/fancybox.js')
   script(defer, src='assets/js/gsap.js')
   script(defer, src='assets/js/scrollTrigger.js')
   script(defer, src='assets/js/scrollAnimations.js')
@@ -30,22 +29,21 @@ block header
 
 block main
   include ./modules/widgets/adult-scenarios/promo/promo
-  include ./modules/widgets/adult-scenarios/wow/wow
-  include ./modules/widgets/home/quiz/quiz
-  include ./modules/widgets/children-occasion/services/services
-  include ./modules/widgets/adult-scenarios/when/when
-  include ./modules/widgets/adult-scenarios/show/show
-  include ./modules/widgets/adult-scenarios/timer/timer
-  include ./modules/widgets/adult-scenarios/imagine/imagine
-  include ./modules/widgets/adult-scenarios/example/example
+  include ./modules/widgets/adult-holiday/services/services
+  include ./modules/widgets/adult-holiday/quiz/quiz
+  include ./modules/widgets/children-holiday/scenarios/scenarios
+  include ./modules/widgets/adult-holiday/show/show
+  include ./modules/widgets/adult-holiday/timer/timer
+  include ./modules/widgets/adult-holiday/types/types
+  include ./modules/widgets/adult-holiday/imagine/imagine
   include ./modules/widgets/home/locations/locations
-  include ./modules/widgets/adult-scenarios/media/media
-  include ./modules/widgets/adult-scenarios/team/team
-  include ./modules/widgets/adult-scenarios/homeReviews/homeReviews
-  include ./modules/widgets/adult-scenarios/tariffs/tariffs
-  include ./modules/widgets/adult-scenarios/scenarios/scenarios
-  include ./modules/widgets/home/faq/faq
-  include ./modules/widgets/adult-scenarios/form/form
+  include ./modules/widgets/adult-holiday/example/example
+  include ./modules/widgets/children-holiday/media/media
+  include ./modules/widgets/adult-holiday/when/when
+  include ./modules/widgets/home/team/team
+  include ./modules/widgets/home/homeReviews/homeReviews
+  include ./modules/widgets/children-holiday/faq/faq
+  include ./modules/widgets/adult-holiday/form/form
 
 block footer
   include ./modules/widgets/footer/footer

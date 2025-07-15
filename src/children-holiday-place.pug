@@ -1,0 +1,58 @@
+---
+permalink: children-holiday-place.html
+title: Шаблонная страница повод + сценарий + место/площадка дети
+order: 20
+---
+extends ./modules/layouts/base
+
+block meta
+  - var seotitle = 'Шаблонная страница повод + сценарий + место/площадка дети';
+  - var seodescription = 'Описание';
+  - var seokeywords = '';
+
+block head
+  link(rel='stylesheet', href='assets/styles/swiper.min.css')
+
+block scripts
+  script(defer, src="https://api-maps.yandex.ru/2.1/?apikey=вашAPI-ключ&lang=ru_RU" type="text/javascript")
+  script(defer, src='assets/js/swiper.js')
+  script(defer, src='assets/js/sliders.js')
+  script(defer, src='assets/js/gsap.js')
+  script(defer, src='assets/js/scrollTrigger.js')
+  script(defer, src='assets/js/scrollAnimations.js')
+
+block header
+  include ./modules/widgets/header/header
+  include ./modules/widgets/header-mobile/header-mobile
+  include ./modules/widgets/header-menu/header-menu
+  include ./modules/widgets/bottom/bottom
+
+block main
+  include ./modules/widgets/children-holiday/promo/promo
+  include ./modules/widgets/children-holiday/services/services
+  include ./modules/widgets/home/quiz/quiz
+  include ./modules/widgets/children-holiday/types/types
+  include ./modules/widgets/children-holiday/imagine/imagine
+  include ./modules/widgets/children-holiday/show/show
+  include ./modules/widgets/children-holiday/timer/timer
+  include ./modules/widgets/children-holiday/scenarios/scenarios
+  include ./modules/widgets/home/example/example
+  include ./modules/widgets/home/locations/locations
+  include ./modules/widgets/children-holiday/media/media
+  include ./modules/widgets/children-holiday/when/when
+  include ./modules/widgets/home/team/team
+  include ./modules/widgets/home/homeReviews/homeReviews
+  include ./modules/widgets/children-holiday/faq/faq
+  include ./modules/widgets/children-holiday/form/form
+
+block footer
+  include ./modules/widgets/footer/footer
+
+block modals
+  include ./modules/widgets/dialogs/dialog
+  include ./modules/widgets/dialogs/dialog2
+  include ./modules/widgets/dialogs/dialog3
+  include ./modules/widgets/dialogs/dialog4
+  include ./modules/widgets/dialogs/dialog5
+  include ./modules/widgets/dialogs/dialogThanks
+  include ./modules/widgets/dialogs/dialogThanks2

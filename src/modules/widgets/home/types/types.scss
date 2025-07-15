@@ -1,4 +1,8 @@
 .types {
+  --clr-title-underline: var(--Primary, #7560df);
+  &.types-orange {
+    --clr-title-underline: var(--Quaternary, #e2b275);
+  }
   padding-bottom: 9.2rem;
   border-radius: 3.2rem 3.2rem 0rem 0rem;
   background: var(--Surface, #fff);
@@ -20,6 +24,16 @@
         padding: 3.6rem 0 3.2rem;
         gap: 2.4rem;
       }
+    }
+    & > h2 > span {
+      position: relative;
+    }
+    & .types__title_underline {
+      position: absolute;
+      top: 90%;
+      left: 0;
+      width: 100%;
+      color: var(--clr-title-underline, #7560df);
     }
     &_accent {
       position: relative;

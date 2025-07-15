@@ -1,11 +1,22 @@
 .timer {
+  --clr-title-bold: var(--Back, #efefef);
+  --clr-title-underline: var(--onSurface, #7560df);
+  position: relative;
   border-radius: 3.2rem 3.2rem 0rem 0rem;
   background: var(--onSecondary, #bce503);
   display: flex;
   padding: 9.2rem 0;
   justify-content: center;
   gap: 1.6rem;
-  overflow: hidden;
+  @include breakpoint($sm-bp) {
+    overflow: hidden;
+  }
+
+  &.timer-orange {
+    --clr-title-bold: var(--onSurface, #221080);
+    --clr-title-underline: var(--Quaternary, #e2b275);
+    background: var(--gradient, linear-gradient(90deg, #e2b275 0.03%, #bf834d 99.97%));
+  }
 
   @include breakpoint($md-bp) {
     padding: 4.8rem 0 9.6rem;
@@ -36,8 +47,24 @@
 
     &_accent {
       position: relative;
-      color: var(--Back, #efefef);
+      color: var(--clr-title-bold, #efefef);
       z-index: 1;
+
+      & .timer__title_accent_underline {
+        position: absolute;
+        top: 80%;
+        left: 0%;
+        height: 100%;
+        width: 100%;
+        color: var(--clr-title-underline, #7560df);
+        @include breakpoint($md-bp) {
+          top: 66%;
+          left: -4%;
+          height: 100%;
+          width: 86%;
+        }
+      }
+
       &_icon {
         position: absolute;
         top: -40%;
@@ -45,7 +72,7 @@
         width: 180%;
         height: 200%;
         z-index: -1;
-        color: var(--Primary, #7560df);
+        color: var(--clr-title-underline, #7560df);
 
         @include breakpoint($sm-bp) {
           display: none;
@@ -65,12 +92,105 @@
     }
   }
 
+  &__back {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 120%;
+    @include breakpoint($sm-bp) {
+      height: 80%;
+      width: 80%;
+      right: 0;
+      bottom: -25%;
+      left: auto;
+      transform: scale(-1, 1);
+    }
+  }
+
   &__countdown {
     position: absolute;
     bottom: -6rem;
     right: -1rem;
     transform: rotate(-13deg);
     z-index: 3;
+
+    &.timer2 {
+      bottom: -15rem;
+      right: 9rem;
+      transform: rotate(0deg);
+      @include breakpoint($md-bp) {
+        bottom: -14rem;
+        right: 3rem;
+      }
+
+      @include breakpoint($sm-bp) {
+        bottom: -12rem;
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+      }
+
+      & .timer__countdown_timer {
+        width: 50rem;
+        height: 33rem;
+        @include breakpoint($md-bp) {
+          width: 37rem;
+          height: 22rem;
+        }
+        @include breakpoint($sm-bp) {
+          width: 26rem;
+          height: 16rem;
+        }
+      }
+
+      & .timer__countdown_time {
+        top: 6rem;
+        left: 15%;
+        @include breakpoint($md-bp) {
+          top: 2rem;
+          left: 16%;
+        }
+        @include breakpoint($sm-bp) {
+          top: 0rem;
+          left: 12%;
+        }
+      }
+
+      & .timer__countdown_time_digit,
+      & .timer__countdown_time_separator {
+        min-width: 7.5rem;
+        max-width: 7.5rem;
+        font-family: Rubik;
+        font-size: 12rem;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 12rem; /* 100% */
+        background: var(--gradient, linear-gradient(90deg, #e2b275 0.03%, #bf834d 99.97%));
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        @include breakpoint($md-bp) {
+          min-width: 5rem;
+          max-width: 5rem;
+          font-size: 8rem;
+        }
+        @include breakpoint($sm-bp) {
+          min-width: 4rem;
+          max-width: 4rem;
+          font-size: 6.8rem;
+        }
+      }
+
+      & .timer__countdown_time_separator {
+        min-width: 4rem;
+        max-width: 4rem;
+        text-align: center;
+        @include breakpoint($sm-bp) {
+          min-width: 3rem;
+          max-width: 3rem;
+        }
+      }
+    }
 
     @include breakpoint($md-bp) {
       right: -1rem;
@@ -184,6 +304,29 @@
       transform: rotate(13deg);
 
       @include breakpoint($sm-bp) {
+        top: -3rem;
+        right: 1rem;
+      }
+    }
+
+    &.emoji-3 {
+      width: 30rem;
+      height: 30rem;
+      top: 3rem;
+      right: 18rem;
+      transform: rotate(30deg);
+      z-index: 2;
+
+      @include breakpoint($md-bp) {
+        width: 19rem;
+        height: 19rem;
+        top: 17rem;
+        right: -1rem;
+      }
+
+      @include breakpoint($sm-bp) {
+        width: 8rem;
+        height: 9rem;
         top: -3rem;
         right: 1rem;
       }

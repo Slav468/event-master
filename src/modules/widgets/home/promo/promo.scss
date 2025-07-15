@@ -1,17 +1,24 @@
 .promo {
+  --clr-promo: var(--Secondary, #e8ff40);
+  --clr-title-back: var(--Secondary, #e8ff40);
   padding-top: var(--main-pd-top, 12rem);
   position: relative;
   width: 100%;
-  /* min-height: 85vh;
-  min-height: 85dvh; */
   min-height: 71.7rem;
   border-radius: 0 0 3.2rem 3.2rem;
   background: linear-gradient(0deg, rgba(0, 0, 0, 0) 0.22%, rgba(0, 0, 0, 0.8) 50.72%);
 
   @include breakpoint($sm-bp) {
-    /* min-height: 100vh;
-    min-height: 100dvh; */
     min-height: 71.7rem;
+  }
+
+  &.promo-orange {
+    --clr-promo: #e2b275;
+    --clr-title-back: var(--gradient, linear-gradient(90deg, #e2b275 0.03%, #bf834d 99.97%));
+
+    & h1 b {
+      color: var(--Back, #efefef);
+    }
   }
 
   &__back {
@@ -47,7 +54,7 @@
       & b {
         color: var(--onBack, #2a2a2a);
         border-radius: 1.6rem;
-        background: var(--Secondary, #e8ff40);
+        background: var(--clr-title-back, #e8ff40);
         @include breakpoint($sm-bp) {
           padding: 0.3rem 0;
           line-height: 110%;
@@ -85,7 +92,7 @@
       left: -2.5%;
       width: 105%;
       height: 3rem;
-      color: var(--Secondary, #e8ff40);
+      color: var(--clr-promo, #e8ff40);
 
       @include breakpoint($sm-bp) {
         width: 150%;
@@ -107,7 +114,7 @@
       left: -17rem;
       width: 17rem;
       height: 6rem;
-      color: var(--Secondary, #e8ff40);
+      color: var(--clr-promo, #e8ff40);
 
       @include breakpoint($sm-bp) {
         top: 150%;

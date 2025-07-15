@@ -1,12 +1,12 @@
 ---
-permalink: adult-location.html
-title: Сценарии для взрослых + площадка
-order: 10
+permalink: children-holiday-outdor.html
+title: Шаблонная страница повод + сценарий + место/выездной дети
+order: 19
 ---
 extends ./modules/layouts/base
 
 block meta
-  - var seotitle = 'Форт Боярд праздник для взрослых + площадка';
+  - var seotitle = 'Шаблонная страница повод + сценарий + место/выездной дети';
   - var seodescription = 'Описание';
   - var seokeywords = '';
 
@@ -29,21 +29,23 @@ block header
   include ./modules/widgets/bottom/bottom
 
 block main
-  include ./modules/widgets/adult-location/promo/promo
-  include ./modules/widgets/adult-location/services/services
+  include ./modules/widgets/adult-scenarios/promo/promo
+  include ./modules/widgets/adult-scenarios/wow/wow
   include ./modules/widgets/home/quiz/quiz
-  include ./modules/widgets/adult-location/show/show
-  include ./modules/widgets/adult-location/timer/timer
-  include ./modules/widgets/home/types/types
-  include ./modules/widgets/adult-location/imagine/imagine
-  include ./modules/widgets/adult-location/scenarios/scenarios
+  include ./modules/widgets/children-occasion/services/services
+  include ./modules/widgets/adult-scenarios/when/when
+  include ./modules/widgets/adult-scenarios/show/show
+  include ./modules/widgets/adult-scenarios/timer/timer
+  include ./modules/widgets/adult-scenarios/imagine/imagine
   include ./modules/widgets/adult-scenarios/example/example
+  include ./modules/widgets/home/locations/locations
   include ./modules/widgets/adult-scenarios/media/media
-  include ./modules/widgets/adult-location/when/when
   include ./modules/widgets/adult-scenarios/team/team
-  include ./modules/widgets/home/homeReviews/homeReviews
+  include ./modules/widgets/adult-scenarios/homeReviews/homeReviews
+  include ./modules/widgets/adult-scenarios/tariffs/tariffs
+  include ./modules/widgets/adult-scenarios/scenarios/scenarios
   include ./modules/widgets/home/faq/faq
-  include ./modules/widgets/contacts/form/form
+  include ./modules/widgets/adult-scenarios/form/form
 
 block footer
   include ./modules/widgets/footer/footer

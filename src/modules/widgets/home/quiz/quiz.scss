@@ -1,6 +1,12 @@
 .quiz {
+  --clr-quiz: var(--onSurface, #221080);
   border-radius: 0rem 0rem 3.2rem 3.2rem;
   background: var(--Surface, #fff);
+
+  &.quiz-orange {
+    --clr-quiz: var(--Quaternary, #e2b275);
+  }
+
   &__title {
     display: flex;
     flex-direction: column;
@@ -23,7 +29,7 @@
       @include font-h5;
       & b {
         position: relative;
-        color: var(--onSurface, #221080);
+        color: var(--clr-quiz, #221080);
         @include font-h4;
       }
     }
