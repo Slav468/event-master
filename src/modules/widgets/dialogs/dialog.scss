@@ -136,3 +136,205 @@
     }
   }
 }
+
+#dialog-before-quit {
+  position: relative;
+  max-width: 160rem;
+  flex-direction: column;
+  overflow: hidden;
+
+  & .dialog {
+    &__close {
+      z-index: 2;
+      & svg {
+        color: #ffffff;
+      }
+      @include breakpoint($md-bp) {
+        right: 3rem;
+        top: 3rem;
+        & svg {
+          color: var(--Primary, #b06a02);
+        }
+      }
+    }
+
+    &__content {
+      width: 100%;
+      max-width: none;
+      display: flex;
+      align-self: center;
+      flex-grow: 1;
+      background: url('../../../assets/images/dialogs/dialogBack.png') no-repeat center / cover;
+      overflow: hidden;
+    }
+
+    &-content {
+      position: relative;
+      z-index: 4;
+      padding: 6.4rem;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6.4rem;
+      @include breakpoint($md-bp) {
+        padding: 4.8rem 1.6rem 50% 1.6rem;
+      }
+      @include breakpoint($sm-bp) {
+        padding: 4.8rem 1.6rem 100% 1.6rem;
+      }
+      &__text,
+      &__links {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.6rem;
+        @include breakpoint($sm-bp) {
+          text-align: center;
+        }
+      }
+      &__underline {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        top: 100%;
+        z-index: 1;
+        width: 50%;
+        height: 2rem;
+      }
+    }
+
+    &__img {
+      @include breakpoint($sm-bp) {
+        width: 44rem;
+        aspect-ratio: 1 / 1;
+      }
+    }
+
+    &-img {
+      position: absolute;
+      z-index: 1;
+      border-radius: 50%;
+      border: 6px solid var(--onSurface, #221080);
+      background: lightgray 50% / cover no-repeat;
+      &__icon {
+        position: absolute;
+        z-index: 2;
+        width: 20rem;
+        height: 20rem;
+        aspect-ratio: 1/1;
+        & {
+          img {
+            object-fit: fill;
+          }
+        }
+        &_heart {
+          transform: rotate(115.01deg);
+          left: 40rem;
+          top: 1.5rem;
+          @include breakpoint($md-bp) {
+            transform: rotate(-40deg);
+            left: 35rem;
+            top: -3.5rem;
+          }
+          @include breakpoint($sm-bp) {
+            left: 28rem;
+          }
+        }
+        &_party {
+          transform: rotate(10deg);
+          right: -9.5rem;
+          bottom: 1.5rem;
+          @include breakpoint($md-bp) {
+            transform: rotate(-40deg);
+            right: 34rem;
+            left: auto;
+            top: -5.5rem;
+          }
+          @include breakpoint($sm-bp) {
+            right: 28rem;
+          }
+        }
+        &_cat {
+          top: 4rem;
+          left: -5.5rem;
+          @include breakpoint($md-bp) {
+            transform: rotate(90deg);
+            right: auto;
+            left: 7rem;
+            top: -13.5rem;
+          }
+        }
+        &_gift {
+          transform: rotate(-5deg);
+          bottom: 2.7rem;
+          left: -5.5rem;
+          @include breakpoint($md-bp) {
+            right: auto;
+            left: -6rem;
+            top: 1.5rem;
+          }
+        }
+        &_lighting {
+          position: absolute;
+          right: -34%;
+          bottom: 6rem;
+          z-index: 2;
+          @include breakpoint($sm-bp) {
+            transform: rotate(-55deg);
+            right: -50%;
+            bottom: auto;
+            top: -18.5rem;
+          }
+        }
+      }
+
+      &__left {
+        left: -11%;
+        top: -11.3rem;
+        @include breakpoint(1800px) {
+          left: -22%;
+        }
+        @include breakpoint(1350px) {
+          left: -30%;
+        }
+        @include breakpoint(1350px) {
+          left: -40%;
+        }
+        @include breakpoint($md-bp) {
+          bottom: -16rem;
+          top: auto;
+          left: 50%;
+          transform: translateX(-50%);
+        }
+        @include breakpoint($sm-bp) {
+          bottom: -13rem;
+        }
+      }
+
+      &__right {
+        right: -11%;
+        top: -11.3rem;
+        @include breakpoint(1800px) {
+          right: -22%;
+        }
+        @include breakpoint(1350px) {
+          right: -30%;
+        }
+        @include breakpoint(1350px) {
+          right: -40%;
+        }
+        @include breakpoint($md-bp) {
+          top: 0;
+          right: auto;
+          left: 0;
+          border: none;
+          & .dialog__img {
+            display: none;
+          }
+        }
+      }
+    }
+  }
+}
