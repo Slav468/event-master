@@ -22,14 +22,14 @@
     }
     &_accent {
       position: relative;
-      color: var(--Back, #efefef);
+      color: var(--Back, #efefef) !important;
       z-index: 1;
       &_icon {
         position: absolute;
         top: 50%;
         left: 50%;
         transform: translate(-50%, -50%);
-        width: 121%;
+        width: 145%;
         height: 150%;
         z-index: -1;
         color: var(--Primary, #7560df);
@@ -183,14 +183,15 @@
     pointer-events: none;
 
     @include breakpoint($md-bp) {
-      top: 2rem;
+      bottom: 12rem;
+      top: auto;
       left: 3rem;
     }
 
-    @include breakpoint($sm-bp) {
-      top: 1rem;
-      left: 0rem;
-    }
+    // @include breakpoint($sm-bp) {
+    //   top: 1rem;
+    //   left: 0rem;
+    // }
 
     &_wrap {
       position: relative;
