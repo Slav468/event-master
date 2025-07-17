@@ -23,24 +23,26 @@
 
   & .section-title {
     position: relative;
-    overflow: hidden;
-
-    &__subtitle_icon {
-      width: 70%;
-      height: 100%;
-      top: 5%;
-      left: 50%;
-      transform: translateX(-50%);
-    }
-
-    &__subtitle_icon.mob {
+    @include breakpoint($sm-bp) {
       overflow: hidden;
-      width: 100%;
-      height: 100%;
-      top: 55%;
-      left: 50%;
-      transform: translate(-50%, -50%);
     }
+
+    // &__subtitle_icon {
+    //   width: 70%;
+    //   height: 100%;
+    //   top: 5%;
+    //   left: 50%;
+    //   transform: translateX(-50%);
+    // }
+
+    // &__subtitle_icon.mob {
+    //   overflow: hidden;
+    //   width: 100%;
+    //   height: 100%;
+    //   top: 55%;
+    //   left: 50%;
+    //   transform: translate(-50%, -50%);
+    // }
   }
 
   &__content {
@@ -53,7 +55,7 @@
 
   &__item {
     position: relative;
-    width: calc(33.3% - 2rem);
+    width: calc((100% - (2 * 1.6rem)) / 3);
     display: flex;
     flex-direction: column;
     gap: 1.6rem;

@@ -8,18 +8,19 @@
   padding: 9.2rem 0;
   justify-content: center;
   gap: 1.6rem;
-  @include breakpoint($sm-bp) {
+
+  @include breakpoint(1920px) {
     overflow: hidden;
+  }
+
+  @include breakpoint($md-bp) {
+    padding: 4.8rem 0 9.6rem;
   }
 
   &.timer-orange {
     --clr-title-bold: var(--onSurface, #221080);
     --clr-title-underline: var(--Quaternary, #e2b275);
     background: var(--gradient, linear-gradient(90deg, #e2b275 0.03%, #bf834d 99.97%));
-  }
-
-  @include breakpoint($md-bp) {
-    padding: 4.8rem 0 9.6rem;
   }
 
   &__wrap {
