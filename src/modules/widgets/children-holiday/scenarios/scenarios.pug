@@ -1,4 +1,4 @@
-section.scenarios(id="scenarios")
+section#scenarios.scenarios
   .scenarios__wrap.wrapper
     .scenarios__title.section-title
       h2
@@ -6,51 +6,51 @@ section.scenarios(id="scenarios")
         br
         | готовые идеи для вау-событий
       .section-title__subtitle
-        +img-lazy("section-title__subtitle_icon", "assets/images/icons/borders/border-img.svg", "")
-        +img-lazy("section-title__subtitle_icon mob", "assets/images/icons/borders/border-mob.svg", "")
+        +img-lazy('section-title__subtitle_icon', 'assets/images/icons/borders/border-img.svg', '')
+        +img-lazy('section-title__subtitle_icon mob', 'assets/images/icons/borders/border-mob.svg', '')
         p Никаких шаблонов. Только
-          b  авторские тематики с вовлечением, актёрами, костюмами и сюжетом.
+          b авторские тематики с вовлечением, актёрами, костюмами и сюжетом.
     .scenarios__content
       .scenarios__list
-        a.scenarios__card("/")
+        a.scenarios__card(href='/children-scenarios-razvod')
           span.scenarios__card_title Форт Боярд
-          +img-lazy("scenarios__card_img", "assets/images/scenarios/scenary8.webp#icon", "")
+          +img-lazy('scenarios__card_img', 'assets/images/scenarios/scenary8.webp#icon', '')
           .scenarios__card_list
             .scenarios__card_item 🎉 Командная игра
             .scenarios__card_item 🕵🏼 Тайна
             .scenarios__card_item 🥂 Атмосфера
             .scenarios__card_item 🤪 Веселье
-          +icon("scenarios__card_arrow", "assets/images/icons/arrow-long.svg#icon")
-        a.scenarios__card("/")
+          +icon('scenarios__card_arrow', 'assets/images/icons/arrow-long.svg#icon')
+        a.scenarios__card(href='/children-scenarios-razvod')
           span.scenarios__card_title Я первый!
-          +img-lazy("scenarios__card_img", "assets/images/scenarios/scenary9.webp#icon", "")
+          +img-lazy('scenarios__card_img', 'assets/images/scenarios/scenary9.webp#icon', '')
           .scenarios__card_list
             .scenarios__card_item 🕵🏼 Энергия
             .scenarios__card_item 🥂 Атмосфера
             .scenarios__card_item 🤪 Веселье
             .scenarios__card_item 🎉 Командная игра
-          +icon("scenarios__card_arrow", "assets/images/icons/arrow-long.svg#icon")
-        a.scenarios__card("/")
+          +icon('scenarios__card_arrow', 'assets/images/icons/arrow-long.svg#icon')
+        a.scenarios__card(href='/children-scenarios-razvod')
           span.scenarios__card_title Мафия Форта
-          +img-lazy("scenarios__card_img", "assets/images/scenarios/scenary10.webp#icon", "")
+          +img-lazy('scenarios__card_img', 'assets/images/scenarios/scenary10.webp#icon', '')
           .scenarios__card_list
             .scenarios__card_item 🕵🏼 Тайна
             .scenarios__card_item 🥂 Атмосфера
             .scenarios__card_item 🤪 Борьба умов
-          +icon("scenarios__card_arrow", "assets/images/icons/arrow-long.svg#icon")
-        a.scenarios__card("/")
+          +icon('scenarios__card_arrow', 'assets/images/icons/arrow-long.svg#icon')
+        a.scenarios__card(href='/children-scenarios-razvod')
           span.scenarios__card_title Игра в кальмара
-          +img-lazy("scenarios__card_img", "assets/images/scenarios/scenary4.webp#icon", "")
+          +img-lazy('scenarios__card_img', 'assets/images/scenarios/scenary4.webp#icon', '')
           .scenarios__card_list
             .scenarios__card_item 🎉 Энергия
             .scenarios__card_item 🥂 Атмосфера
             .scenarios__card_item 🤪 Веселье
             .scenarios__card_item 🕵🏼 Сценарий
-          +icon("scenarios__card_arrow", "assets/images/icons/arrow-long.svg#icon")
+          +icon('scenarios__card_arrow', 'assets/images/icons/arrow-long.svg#icon')
       .scenarios__cta
         p Не знаете, что выбрать?
         p Подскажите, кого хотите удивить – и мы предложим
-          b  идеи!
-        button.scenarios__cta_btn.btn.big-md
-          +icon("scenaries__cta_btn_icon", "assets/images/icons/stars.svg#icon")
+          b идеи!
+        a.scenarios__cta_btn.btn.big-md(href='#quiz')
+          +icon('scenaries__cta_btn_icon', 'assets/images/icons/stars.svg#icon')
           span Подобрать программу и место праздника
