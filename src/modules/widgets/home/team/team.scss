@@ -1,13 +1,26 @@
 .team {
+  --clr-title-underline: var(--onSurface, #221080);
   border-radius: 3.2rem 3.2rem 0rem 0rem;
   background: var(--Back, #efefef);
   overflow: hidden;
+
+  &.team-orange {
+    --clr-title-underline: var(--Quaternary, #e2b275);
+  }
 
   &__title {
     &.section-title {
       @include breakpoint($sm-bp) {
         padding: 3.2rem 0 3.2rem;
         gap: 1.8rem;
+      }
+
+      & .section-title__subtitle_icon {
+        color: var(--clr-title-underline, #221080);
+      }
+
+      & p b {
+        color: var(--clr-title-underline, #221080);
       }
     }
 

@@ -1,5 +1,11 @@
 .homeReviews {
+  --clr-title-underline: var(--onSurface, #221080);
   overflow: hidden;
+
+  &.homeReviews-orange {
+    --clr-title-underline: var(--Quaternary, #e2b275);
+  }
+
   &__title {
     &.section-title {
       @include breakpoint($sm-bp) {
@@ -7,11 +13,10 @@
       }
     }
 
-    // & .section-title__subtitle_icon {
-    //   width: 104%;
-    //   height: 218%;
-    //   top: -53%;
-    // }
+    & .section-title__subtitle_icon {
+      width: 70%;
+      color: var(--clr-title-underline, #221080);
+    }
   }
 
   &__slider {

@@ -1,7 +1,14 @@
 .example {
+  --clr-example: var(--onPrimary, #a598ea);
+  --clr-title-underline: var(--Primary, #7560df);
   padding-bottom: 6.2rem;
   border-radius: 3.2rem 3.2rem 0rem 0rem;
   overflow-x: hidden;
+
+  &.example-orange {
+    --clr-example: var(--Quaternary, #e2b275);
+    --clr-title-underline: var(--Quaternary, #e2b275);
+  }
 
   @include breakpoint($md-bp) {
     padding-bottom: 6.4rem;
@@ -32,7 +39,7 @@
         width: 121%;
         height: 150%;
         z-index: -1;
-        color: var(--Primary, #7560df);
+        color: var(--clr-title-underline, #7560df);
 
         @include breakpoint($sm-bp) {
           display: none;
@@ -264,7 +271,7 @@
       width: 11rem;
       height: 8.4rem;
       stroke-width: 2px;
-      color: var(--onPrimary, #a598ea);
+      color: var(--clr-example, #a598ea);
 
       @include breakpoint($md-bp) {
         left: 65rem;

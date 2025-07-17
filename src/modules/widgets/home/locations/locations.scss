@@ -1,8 +1,15 @@
 .locations {
+  --clr-locations: var(--Secondary: #e8ff40);
+  --clr-title-icon: var(--Secondary: #e8ff40);
   border-radius: 3.2rem;
   background: var(--onBack-light, #3d3d3d);
   color: var(--Back, #efefef);
   overflow: hidden;
+
+  &.locations-orange {
+    --clr-locations: var(--Quaternary, #e2b275);
+    --clr-title-icon: var(--Quaternary, #e2b275);
+  }
 
   &__title {
     padding-block: 9.2rem 4.8rem;
@@ -26,11 +33,11 @@
         @include font-h4;
       }
 
-      // &_icon {
-      //   left: -4%;
-      //   width: 110%;
-      //   height: 200%;
-      // }
+      &_icon {
+        width: 125%;
+        top: 49%;
+        color: var(--clr-title-icon, #e8ff40);
+      }
     }
   }
 
@@ -249,7 +256,7 @@
       text-align: center;
 
       & b {
-        color: var(--onSecondary, #bce503);
+        color: var(--clr-locations, #bce503);
         @include font-h5;
       }
     }
@@ -260,6 +267,7 @@
       right: 34rem;
       width: 22rem;
       height: 8rem;
+      color: var(--clr-locations, #e8ff40);
 
       @include breakpoint($sm-bp) {
         bottom: -2rem;

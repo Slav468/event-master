@@ -1,4 +1,16 @@
 .media {
+  --clr-title-underline: var(--onSurface, #221080);
+  overflow: hidden;
+
+  &.media-orange {
+    --clr-title-underline: var(--Quaternary, #e2b275);
+  }
+
+  & .section-title__subtitle_icon {
+    width: 158%;
+    color: var(--clr-title-underline, #221080);
+  }
+
   &__content {
     display: flex;
     flex-direction: column;

@@ -1,0 +1,36 @@
+section.timer.timer-orange
+  +img-lazy("timer__back", "assets/images/timer/timer-back2.webp", "")
+  .timer__wrap.wrapper
+    .timer__title.section-title
+      h2
+        | Организуем вам такой праздник и взрослым
+        br
+        | подарим
+        span.timer__title_accent
+          b  шампанское,
+            span.timer__title_accent_underline
+              svg(viewBox="0 0 674 22" fill="none" xmlns="http://www.w3.org/2000/svg")
+                path(d="M319.322 1.08571C178.828 -1.67521 48.8556 3.83166 12.1371 14.4895C-13.1794 21.6708 1.77209 23.4058 52.4285 19.0237C149.12 11.0588 359.843 10.3733 553.145 17.6713C619.796 20.3005 673.964 22.1101 673.56 21.767C666.991 19.0539 448.549 3.89298 396.446 2.65563C388.531 2.34341 353.93 1.63289 319.322 1.08571Z" fill="url(#paint0_linear_447_18473)")
+                defs
+                  linearGradient(id="paint0_linear_447_18473" x1="336.272" y1="34.3158" x2="337.615" y2="0.264667" gradientUnits="userSpaceOnUse")
+                    stop(stop-color="#E2B275")
+                    stop(offset="1" stop-color="#BF834D")
+        |  а детям –
+        span.timer__title_accent
+          b  серебряное шоу
+            span.timer__title_accent_underline
+              svg(viewBox="0 0 674 22" fill="none" xmlns="http://www.w3.org/2000/svg")
+                path(d="M319.322 1.08571C178.828 -1.67521 48.8556 3.83166 12.1371 14.4895C-13.1794 21.6708 1.77209 23.4058 52.4285 19.0237C149.12 11.0588 359.843 10.3733 553.145 17.6713C619.796 20.3005 673.964 22.1101 673.56 21.767C666.991 19.0539 448.549 3.89298 396.446 2.65563C388.531 2.34341 353.93 1.63289 319.322 1.08571Z" fill="url(#paint0_linear_447_18473)")
+                defs
+                  linearGradient(id="paint0_linear_447_18473" x1="336.272" y1="34.3158" x2="337.615" y2="0.264667" gradientUnits="userSpaceOnUse")
+                    stop(stop-color="#E2B275")
+                    stop(offset="1" stop-color="#BF834D")
+      a.timer__btn.btn(href="/")
+        +icon("timer__btn_icon", "assets/images/icons/stars.svg#icon")
+        span Забрать подарок
+      +icon("timer__arrow", "assets/images/icons/arrows/arrow-timer.svg#icon")
+    .timer__countdown.timer2(data-id="timer-children-holiday" data-seconds="130")
+      +img-lazy("timer__countdown_timer", "assets/images/timer/timer2.webp", "")
+      .timer__countdown_time
+    +img-lazy("timer__emoji emoji-3", "assets/images/icons/emoji/bottle.svg#icon", "")
+    +img-lazy("timer__emoji emoji-4", "assets/images/icons/gift.svg#icon", "")

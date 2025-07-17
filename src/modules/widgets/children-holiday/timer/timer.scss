@@ -1,6 +1,6 @@
 .timer {
   --clr-title-bold: var(--Back, #efefef);
-  --clr-title-underline: var(--onSurface, #7560df);
+  --clr-title-underline: var(--Primary, #7560df);
   position: relative;
   border-radius: 3.2rem 3.2rem 0rem 0rem;
   background: var(--onSecondary, #bce503);
@@ -49,6 +49,10 @@
       position: relative;
       color: var(--clr-title-bold, #efefef);
       z-index: 1;
+
+      & b {
+        position: relative;
+      }
 
       & .timer__title_accent_underline {
         position: absolute;
@@ -329,6 +333,15 @@
         height: 9rem;
         top: -3rem;
         right: 1rem;
+      }
+    }
+    &.emoji-4 {
+      top: -14rem;
+      left: 27rem;
+      transform: scale(-1, 1) rotate(-50deg);
+
+      @include breakpoint($sm-bp) {
+        display: none;
       }
     }
   }

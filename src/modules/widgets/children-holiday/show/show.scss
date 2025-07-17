@@ -94,6 +94,10 @@
       background: var(--Cta, linear-gradient(88deg, #a598ea 0%, #7560df 43.07%));
     }
 
+    &.orange {
+      background: var(--gradient, linear-gradient(90deg, #e2b275 0.03%, #bf834d 99.97%));
+    }
+
     &.green {
       color: var(--onBack, #2a2a2a);
       background: var(--onCta, linear-gradient(88deg, #e8ff40 0%, #bce503 43.07%));

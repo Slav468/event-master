@@ -1,8 +1,13 @@
 .faq {
+  --clr-title-underline: var(--onSurface, #221080);
   padding-bottom: 7rem;
   border-radius: 3.2rem 3.2rem 0rem 0rem;
   background: var(--Tertiary, #dedbee);
   overflow: hidden;
+
+  &.faq-orange {
+    --clr-title-underline: var(--Quaternary, #e2b275);
+  }
 
   @include breakpoint($sm-bp) {
     padding-bottom: 6rem;
@@ -20,12 +25,10 @@
     }
   }
 
-  // & .section-title__subtitle_icon {
-  //   width: 104%;
-  //   height: 300%;
-  //   top: -100%;
-  //   left: -2%;
-  // }
+  & .section-title__subtitle_icon {
+    width: 90%;
+    color: var(--clr-title-underline, #221080);
+  }
 
   &__content {
     padding: 2.6rem 0 2rem 0;

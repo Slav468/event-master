@@ -1,15 +1,37 @@
 .scenarios {
+  --clr-scenarios: var(--onSecondary, #bce503);
+  --clr-title-bold: var(--Surface, #221080);
   border-radius: 3.2rem 3.2rem 0rem 0rem;
   background: var(--Surface, #fff);
   overflow: hidden;
+
   @include breakpoint($sm-bp) {
     padding-bottom: 3rem;
+  }
+
+  &.scenarios-orange {
+    --clr-scenarios: var(--Quaternary, #e2b275);
+    --clr-title-bold: var(--Quaternary, #e2b275);
   }
 
   & .section-title__subtitle {
     display: flex;
     flex-direction: column;
     gap: 0.8rem;
+    & .section-title__subtitle_icon {
+      color: var(--clr-scenarios, #bce503);
+
+      &.mob {
+        width: 158%;
+        top: 49%;
+        left: 50%;
+        height: 114%;
+      }
+    }
+
+    & p b {
+      color: var(--clr-title-bold, #221080);
+    }
   }
 
   &__list {
@@ -110,6 +132,7 @@
   }
 
   &__cta {
+    position: relative;
     display: flex;
     padding: 4.8rem 0 9.2rem 0;
     flex-direction: column;
@@ -120,10 +143,28 @@
       padding: 4.8rem 0 0 0;
     }
 
+    &_arrow {
+      position: absolute;
+      top: 8rem;
+      right: 32rem;
+      width: 23rem;
+      height: 10rem;
+      color: var(--clr-scenarios, #bce503);
+      @include breakpoint($md-bp) {
+        top: 10rem;
+        right: 7rem;
+        width: 17rem;
+        height: 6rem;
+      }
+      @include breakpoint($sm-bp) {
+        display: none;
+      }
+    }
+
     & p {
       text-align: center;
       & b {
-        color: var(--onSecondary, #bce503);
+        color: var(--clr-scenarios, #bce503);
         @include font-h5;
       }
     }

@@ -1,11 +1,11 @@
 .services {
-  --clr-services: var(--Secondary, linear-gradient(88deg, #e8ff40 0%, #bce503 43.07%));
   --clr-title-icon: var(--Primary, #7560df);
-  --clr-services-text: var(--Primary, #7560df);
+  --clr-services: var(--Secondary, linear-gradient(88deg, #e8ff40 0%, #bce503 43.07%));
+  --clr-services-text: var(--onSurface, #221080);
   &.services-orange {
-    --clr-services: var(--gradient, linear-gradient(90deg, #e2b275 0.03%, #bf834d 99.97%));
-    --clr-services-text: var(--Quaternary, #e2b275);
     --clr-title-icon: var(--Quaternary, #e2b275);
+    --clr-services: var(--gradient, linear-gradient(90deg, #e2b275 0.03%, #bf834d 99.97%));
+    --clr-services-text: var(--onBack, #2a2a2a);
   }
   & .section-title {
     position: relative;
@@ -168,7 +168,7 @@
       padding: 1.6rem;
       align-items: center;
       gap: 1rem;
-      color: var(--onSurface, #221080);
+      color: var(--clr-services-text, #221080);
       border-radius: 1.6rem 1.6rem 1.6rem 0;
       background: var(--clr-services, linear-gradient(88deg, #e8ff40 0%, #bce503 43.07%));
       box-shadow: 0px 4px 32px 0px rgba(163, 163, 163, 0.24);
