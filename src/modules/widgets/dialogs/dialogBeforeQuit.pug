@@ -1,0 +1,55 @@
+dialog#dialog-before-quit.dialog.dialog-form(aria-labelledby='dialog-before-quit-title')
+  button.dialog__close(data-dialog-close='dialog-before-quit')
+    +icon('dialog__close_icon', 'assets/images/icons/close.svg#icon')
+  .dialog__content
+    .dialog-img.dialog-img__left
+      +img-lazy('dialog-img__icon dialog-img__icon_heart', 'assets/images/icons/emoji/heart-fire.svg', '')
+      +img-lazy('dialog__img', 'assets/images/dialogs/dialogsLeft.png', '')
+      +img-lazy('dialog-img__icon dialog-img__icon_party', 'assets/images/icons/emoji/party.svg', '')
+    .dialog-content
+      .dialog-content__text
+        h2#dialog-before-quit-title
+          | Не уходите с пустыми руками!
+          br
+        p Презентация с шоу, ценами и примерами — бесплатно в Telegram.
+          span.dialog-content__underline.icon-wrap
+            svg(viewBox='0 0 506 20', fill='none', xmlns='http://www.w3.org/2000/svg')
+              path(
+                d='M239.283 0.904676C133.662 2.53567 36.19 8.77182 8.92292 15.8714C-9.88194 20.6685 1.40098 21.3401 39.3241 17.5984C111.723 10.6906 269.997 5.41389 415.421 5.22201C465.568 5.22201 506.312 5.03013 505.998 4.83825C500.984 3.39914 336.441 -0.438496 297.264 0.0412083C291.309 0.0412083 265.296 0.424973 239.283 0.904676Z',
+                fill='#7560DF'
+              )
+      .dialog-content__links
+        button.wow__cta_btn.btn.secondary.big-md(data-dialog-open='')
+          +icon('wow__cta_btn_icon', 'assets/images/icons/prize.svg#icon')
+          | Получить презентацию с точными ценами
+        span.form__policy
+          | Нажимая кнопку «Получить презентацию с точными ценами», вы подтверждаете свое согласие с условиями
+          br
+          | на обработку&nbsp;
+          a(href='/') Персональных данных
+        span.dialog-img__icon_lighting
+          svg#icon.arrow.observe(
+            viewBox='0 0 205 58',
+            fill='none',
+            xmlns='http://www.w3.org/2000/svg'
+          )
+            path(
+              d='M203.29 9.55548C183.232 21.338 118.144 5.24282 118.144 5.24282C106.752 1.27185 100.52 1.11098 96.7673 3.62181C86.5358 10.468 108.406 26.6676 112.066 30.862C121.477 41.6467 121.581 51.7419 97.7866 53.2065C72.1196 54.7863 39.8405 51.8353 17.0983 45.8606C11.0819 44.28 -5.66505 45.1724 7.77807 42.0681C12.6048 40.9535 34.325 34.5107 18.9426 39.4744C17.5719 39.9167 1.70242 43.2508 1.81832 43.7528C2.09887 44.9676 10.2741 47.9159 11.7294 49.3031C14.2518 51.7072 16.8459 52.9809 17.5844 56.1788',
+              stroke='url(#paint0_linear_63_1692)',
+              stroke-width='2',
+              stroke-linecap='round'
+            )
+            defs
+              linearGradient#paint0_linear_63_1692(
+                x1='207.715',
+                y1='28.7179',
+                x2='117.993',
+                y2='36.2996',
+                gradientUnits='userSpaceOnUse'
+              )
+                stop(stop-color='#A598EA')
+                stop(offset='1', stop-color='#7560DF')
+    .dialog-img.dialog-img__right
+      +img-lazy('dialog-img__icon dialog-img__icon_cat', 'assets/images/icons/emoji/cat-hearts.svg', '')
+      +img-lazy('dialog__img', 'assets/images/dialogs/dialogsRight.png', '')
+      +img-lazy('dialog-img__icon dialog-img__icon_gift', 'assets/images/icons/emoji/gift.svg', '')
