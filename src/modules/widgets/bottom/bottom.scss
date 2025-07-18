@@ -1,6 +1,6 @@
 .bottom {
   --bg: rgba(255, 255, 255, 0.15);
-  position: fixed;
+  position: absolute;
   width: 100%;
   top: min(68vh, 61.7rem);
   top: min(68dvh, 61.7rem);
@@ -8,12 +8,11 @@
   display: flex;
   justify-content: center;
   color: var(--Surface, #fff);
-  z-index: 98;
-  will-change: scroll-position;
   pointer-events: none;
 
-  @include breakpoint($md-bp) {
-    bottom: 4.8rem;
+  @include breakpoint($sm-bp) {
+    top: min(75vh, 61.7rem);
+    top: min(75dvh, 61.7rem);
   }
 
   &__menu {
@@ -29,7 +28,6 @@
     background: var(--bg);
     backdrop-filter: blur(9px);
     border-color: currentColor;
-    will-change: scroll-position;
     pointer-events: auto;
 
     @include breakpoint($sm-bp) {
@@ -37,7 +35,10 @@
     }
 
     &.mob {
+      position: fixed;
       display: none;
+      will-change: scroll-position;
+      z-index: 98;
       @include breakpoint($sm-bp) {
         padding: 2.8rem 0 0;
         display: inline-flex;

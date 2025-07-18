@@ -159,6 +159,10 @@
       height: 24rem;
     }
 
+    &.long .imagine__idea_chips {
+      margin-bottom: 0.6rem;
+    }
+
     &_chips {
       width: fit-content;
       margin-bottom: 7.6rem;
@@ -265,6 +269,42 @@
         left: -3.5rem;
         right: auto;
         transform: scale(-1, 1);
+      }
+    }
+    &.emoji-5 {
+      top: -6rem;
+      right: -9rem;
+      width: 14rem;
+      height: 14rem;
+      overflow: hidden;
+      & img {
+        transform: rotate(30deg);
+      }
+      @include breakpoint($sm-bp) {
+        top: -7rem;
+        right: -7rem;
+      }
+    }
+    &.emoji-6 {
+      top: 92rem;
+      left: -7rem;
+      width: 14rem;
+      height: 14rem;
+      z-index: 2;
+      overflow: hidden;
+      @include breakpoint($sm-bp) {
+        top: -7rem;
+        right: -7rem;
+      }
+    }
+    &.emoji-7 {
+      top: 135rem;
+      right: -8rem;
+      width: 14rem;
+      height: 14rem;
+      @include breakpoint($sm-bp) {
+        top: -7rem;
+        right: -7rem;
       }
     }
   }

@@ -1,12 +1,12 @@
-section.wow.wrapper
+section.wow.wrapper.wow-orange
   .wow__title.section-title
     h2
-      | Форт Боярд для детских праздников –
+      | Форт Боярд от детских праздников до корпоративов –
       br
       | когда важно не просто весело, а незабываемо!
     .section-title__subtitle
-      +img-lazy('section-title__subtitle_icon', 'assets/images/icons/borders/border-img.svg', '')
-      +img-lazy('section-title__subtitle_icon mob', 'assets/images/icons/borders/border-mob.svg', '')
+      +icon('section-title__subtitle_icon', 'assets/images/icons/borders/border.svg#icon')
+      +icon('section-title__subtitle_icon mob', 'assets/images/icons/borders/border-mob-2.svg#icon')
       | Вы получаете
       b  драматичные моменты, искренний смех и праздник,
       br
@@ -20,17 +20,17 @@ section.wow.wrapper
         svg(viewBox='0 0 16 122', fill='none', xmlns='http://www.w3.org/2000/svg')
           path(
             d='M16 121.5V0.500122C16 0.500122 11.5146 3.80187 8 3.99988C4.15493 4.2165 0 0.500122 0 0.500122V121.5C6.28936 116.62 9.84424 117.013 16 121.5Z',
-            fill='#7560DF'
+            fill='currentcolor'
           )
       .wow__example_sep.mob
         svg(viewBox='0 0 121 16', fill='none', xmlns='http://www.w3.org/2000/svg')
           path(
             d='M121 0L0 0C0 0 3.30175 4.48543 3.49976 8C3.71638 11.8451 0 16 0 16L121 16C116.12 9.71064 116.513 6.15576 121 0Z',
-            fill='#7560DF'
+            fill='currentcolor'
           )
       .wow__example_preview
-        +img-lazy('wow__example_img', 'assets/images/children/children-occasion-wow-1.png', '')
-        +img-lazy('wow__example_img', 'assets/images/children/children-occasion-wow-2.png', '')
+        +img-lazy('wow__example_img', 'assets/images/wow/wow7.webp', '')
+        +img-lazy('wow__example_img', 'assets/images/wow/wow8.webp', '')
     .wow__why
       .wow__why_card Праздник без головной боли — вы празднуете, мы пашем за кулисами.
       .wow__why_card Эмоции, которые обсуждают за кофе, у кулеров и в чатах!
@@ -43,17 +43,17 @@ section.wow.wrapper
         svg(viewBox='0 0 16 122', fill='none', xmlns='http://www.w3.org/2000/svg')
           path(
             d='M16 121.5V0.500122C16 0.500122 11.5146 3.80187 8 3.99988C4.15493 4.2165 0 0.500122 0 0.500122V121.5C6.28936 116.62 9.84424 117.013 16 121.5Z',
-            fill='#7560DF'
+            fill='currentcolor'
           )
       .wow__example_sep.mob
         svg(viewBox='0 0 121 16', fill='none', xmlns='http://www.w3.org/2000/svg')
           path(
             d='M121 0L0 0C0 0 3.30175 4.48543 3.49976 8C3.71638 11.8451 0 16 0 16L121 16C116.12 9.71064 116.513 6.15576 121 0Z',
-            fill='#7560DF'
+            fill='currentcolor'
           )
       .wow__example_preview
-        +img-lazy('wow__example_img', 'assets/images/children/children-occasion-wow-3.png', '')
-        +img-lazy('wow__example_img', 'assets/images/children/children-occasion-wow-4.png', '')
+        +img-lazy('wow__example_img', 'assets/images/wow/wow9.webp', '')
+        +img-lazy('wow__example_img', 'assets/images/wow/wow10.webp', '')
     .wow__why
       .wow__why_card
         | Сценарии — как у Гая Ричи.
@@ -69,17 +69,17 @@ section.wow.wrapper
         svg(viewBox='0 0 16 122', fill='none', xmlns='http://www.w3.org/2000/svg')
           path(
             d='M16 121.5V0.500122C16 0.500122 11.5146 3.80187 8 3.99988C4.15493 4.2165 0 0.500122 0 0.500122V121.5C6.28936 116.62 9.84424 117.013 16 121.5Z',
-            fill='#7560DF'
+            fill='currentcolor'
           )
       .wow__example_sep.mob
         svg(viewBox='0 0 121 16', fill='none', xmlns='http://www.w3.org/2000/svg')
           path(
             d='M121 0L0 0C0 0 3.30175 4.48543 3.49976 8C3.71638 11.8451 0 16 0 16L121 16C116.12 9.71064 116.513 6.15576 121 0Z',
-            fill='#7560DF'
+            fill='currentcolor'
           )
       .wow__example_preview
-        +img-lazy('wow__example_img', 'assets/images/children/children-occasion-wow-5.png', '')
-        +img-lazy('wow__example_img', 'assets/images/children/children-occasion-wow-6.png', '')
+        +img-lazy('wow__example_img', 'assets/images/wow/wow11.webp', '')
+        +img-lazy('wow__example_img', 'assets/images/wow/wow12.webp', '')
   .wow__cta
     span.wow__cta_icon
       svg#icon.arrow.observe(viewBox='0 0 205 58', fill='none', xmlns='http://www.w3.org/2000/svg')
@@ -102,10 +102,8 @@ section.wow.wrapper
     button.wow__cta_btn.btn.secondary.big-md(data-dialog-open='dialog1')
       +icon('wow__cta_btn_icon', 'assets/images/icons/prize.svg#icon')
       | Подобрать программу и место праздника
-  +img-lazy('wow__emoji emoji-1 emoji observe', 'assets/images/icons/emoji/party.svg#icon', '')
-  +img-lazy('wow__emoji emoji-2 emoji observe', 'assets/images/icons/emoji/gift.svg#icon', '')
-  +img-lazy('wow__emoji emoji-3 emoji observe', 'assets/images/icons/emoji/party-smile.svg#icon', '')
-  +img-lazy('wow__emoji emoji-4 emoji observe', 'assets/images/icons/emoji/smile-wow.webp', '')
-  +img-lazy('wow__emoji emoji-5 emoji observe', 'assets/images/icons/emoji/brainoff.svg#icon', '')
-  +img-lazy('wow__emoji emoji-6 emoji observe', 'assets/images/icons/emoji/love-smile.svg#icon', '')
-  +img-lazy('wow__emoji emoji-7 emoji observe', 'assets/images/icons/emoji/smiling.svg#icon', '')
+  +img-lazy('wow__emoji emoji-8 emoji observe', 'assets/images/icons/emoji/wand.svg#icon', '')
+  +img-lazy('wow__emoji emoji-9 emoji observe', 'assets/images/icons/emoji/bottle.svg#icon', '')
+  +img-lazy('wow__emoji emoji-10 emoji observe', 'assets/images/icons/emoji/glasses.svg#icon', '')
+  +img-lazy('wow__emoji emoji-11 emoji observe', 'assets/images/icons/emoji/cocktail.svg#icon', '')
+  +img-lazy('wow__emoji emoji-12 emoji observe', 'assets/images/icons/emoji/tumbler.svg#icon', '')

@@ -1,0 +1,124 @@
+section.homeReviews.homeReviews-orange(id="homeReviews")
+  .homeReviews__wrap.wrapper
+    .homeReviews__title.section-title
+      h2 Отзывы о нашей работе по организации мероприятий
+      .section-title__subtitle
+        +icon("section-title__subtitle_icon", "assets/images/icons/borders/border.svg#icon")
+        +icon("section-title__subtitle_icon mob", "assets/images/icons/borders/border-mob-2.svg#icon")
+        p
+          | ОСТОРОЖНО: большие дозы
+          b  капслока и "ВАУ!!"
+    .homeReviews__content
+      .homeReviews__slider.swiper
+        .homeReviews__slider_controls.slider-controls
+          button.homeReviews__slider_btn.slider-btn.prev(aria-label="Предыдущий слайд")
+            +icon("homeReviews__slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+          .homeReviews__slider_pagination.slider-pagination.swiper-pagination
+          button.homeReviews__slider_btn.slider-btn.next(aria-label="Следующий слайд")
+            +icon("homeReviews__slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+        .swiper-wrapper
+          .homeReviews__card.swiper-slide
+            .homeReviews__card_slider.swiper
+              .swiper-wrapper
+                .homeReviews__card_slide.swiper-slide
+                  img(decoding="async" loading="lazy" src="assets/images/reviews/review2.webp", alt="")
+                .homeReviews__card_slide.swiper-slide
+                  img(decoding="async" loading="lazy" src="assets/images/reviews/review3.webp", alt="")
+                .homeReviews__card_slide.swiper-slide
+                  img(decoding="async" loading="lazy" src="assets/images/reviews/review5.webp", alt="")
+              .homeReviews__card_slider_controls.slider-controls.small
+                button.homeReviews__card_slider_btn.slider-btn.prev(aria-label="Предыдущий слайд")
+                  +icon("", "assets/images/icons/arrow.svg#icon")
+                .homeReviews__card_slider_pagination.slider-pagination.swiper-pagination
+                button.homeReviews__card_slider_btn.slider-btn.prev(aria-label="Следующий слайд")
+                  +icon("", "assets/images/icons/arrow.svg#icon")
+            .homeReviews__card_text
+              .homeReviews__card_review
+                p
+                  | “Я думала, будет просто красиво.
+                  br
+                  | А получилось - как будто про нас сняли кино.”
+              .homeReviews__card_author
+                +img-lazy("homeReviews__card_author_img", "assets/images/avatars/avatar7.webp", "")
+                .homeReviews__card_author_text
+                  span.name Ирина
+                  span Ирина о дне рождении друга
+          .homeReviews__card.swiper-slide
+            .homeReviews__card_slider.swiper
+              .swiper-wrapper
+                .homeReviews__card_slide.swiper-slide
+                  img(decoding="async" loading="lazy" src="assets/images/reviews/review3.webp", alt="")
+                .homeReviews__card_slide.swiper-slide
+                  img(decoding="async" loading="lazy" src="assets/images/reviews/review5.webp", alt="")
+                .homeReviews__card_slide.swiper-slide
+                  img(decoding="async" loading="lazy" src="assets/images/reviews/review6.webp", alt="")
+              .homeReviews__card_slider_controls.slider-controls.small
+                button.homeReviews__card_slider_btn.slider-btn.prev(aria-label="Предыдущий слайд")
+                  +icon("", "assets/images/icons/arrow.svg#icon")
+                .homeReviews__card_slider_pagination.slider-pagination.swiper-pagination
+                button.homeReviews__card_slider_btn.slider-btn.prev(aria-label="Следующий слайд")
+                  +icon("", "assets/images/icons/arrow.svg#icon")
+            .homeReviews__card_text
+              .homeReviews__card_review
+                p
+                  | «Я увидел всех самых важных людей в одной комнате...И понял, что у меня всё есть.»
+              .homeReviews__card_author
+                +img-lazy("homeReviews__card_author_img", "assets/images/avatars/avatar2.webp", "")
+                .homeReviews__card_author_text
+                  span Сергей
+                  span Сергей о своём дне рождене
+          .homeReviews__card.swiper-slide
+            .homeReviews__card_slider.swiper
+              .swiper-wrapper
+                .homeReviews__card_slide.swiper-slide
+                  img(decoding="async" loading="lazy" src="assets/images/reviews/review5.webp", alt="")
+                .homeReviews__card_slide.swiper-slide
+                  img(decoding="async" loading="lazy" src="assets/images/reviews/review6.webp", alt="")
+                .homeReviews__card_slide.swiper-slide
+                  img(decoding="async" loading="lazy" src="assets/images/reviews/review3.webp", alt="")
+              .homeReviews__card_slider_controls.slider-controls.small
+                button.homeReviews__card_slider_btn.slider-btn.prev(aria-label="Предыдущий слайд")
+                  +icon("", "assets/images/icons/arrow.svg#icon")
+                .homeReviews__card_slider_pagination.slider-pagination.swiper-pagination
+                button.homeReviews__card_slider_btn.slider-btn.prev(aria-label="Следующий слайд")
+                  +icon("", "assets/images/icons/arrow.svg#icon")
+            .homeReviews__card_text
+              .homeReviews__card_review
+                p «Я не знала, что мои друзья умеют так танцевать... или что вообще любят меня вот так.»
+              .homeReviews__card_author
+                +img-lazy("homeReviews__card_author_img", "assets/images/avatars/avatar3.webp", "")
+                .homeReviews__card_author_text
+                  span Ольга
+                  span Ольга о вечеринке
+          .homeReviews__card.swiper-slide
+            .homeReviews__card_slider.swiper
+              .swiper-wrapper
+                .homeReviews__card_slide.swiper-slide
+                  img(decoding="async" loading="lazy" src="assets/images/reviews/review6.webp", alt="")
+                .homeReviews__card_slide.swiper-slide
+                  img(decoding="async" loading="lazy" src="assets/images/reviews/review5.webp", alt="")
+                .homeReviews__card_slide.swiper-slide
+                  img(decoding="async" loading="lazy" src="assets/images/reviews/review3.webp", alt="")
+              .homeReviews__card_slider_controls.slider-controls.small
+                button.homeReviews__card_slider_btn.slider-btn.prev(aria-label="Предыдущий слайд")
+                  +icon("", "assets/images/icons/arrow.svg#icon")
+                .homeReviews__card_slider_pagination.slider-pagination.swiper-pagination
+                button.homeReviews__card_slider_btn.slider-btn.prev(aria-label="Следующий слайд")
+                  +icon("", "assets/images/icons/arrow.svg#icon")
+            .homeReviews__card_text
+              .homeReviews__card_review
+                p «Она обычно стороной обходит всё шумное. А тут — в команде, бегает, орёт. Я стояла и просто не узнавала её. В хорошем смысле.»
+              .homeReviews__card_author
+                +img-lazy("homeReviews__card_author_img", "assets/images/avatars/avatar4.webp", "")
+                .homeReviews__card_author_text
+                  span Ольга
+                  span Ольга о празднике дочери
+      .homeReviews__ya
+        .homeReviews__ya_title
+          h2 Отзывы наших клиентов
+          p
+            | Прочитайте реальные отзывы о наших магазинах прямо
+            br.desk
+            |  на сайте или оставьте его на Яндекс.Картах
+        .homeReviews__ya_reviews
+          iframe(style="width:100%;height:100%;border:1px solid #e6e6e6;border-radius:8px;box-sizing:border-box" src="https://yandex.ru/maps-reviews-widget/1023322799?comments")

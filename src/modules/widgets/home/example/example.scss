@@ -1,6 +1,7 @@
 .example {
   --clr-example: var(--onPrimary, #a598ea);
   --clr-title-underline: var(--Primary, #7560df);
+  --clr-title-text: var(--Back, #efefef);
   padding-bottom: 6.2rem;
   border-radius: 3.2rem 3.2rem 0rem 0rem;
   overflow-x: hidden;
@@ -8,6 +9,7 @@
   &.example-orange {
     --clr-example: var(--Quaternary, #e2b275);
     --clr-title-underline: var(--Quaternary, #e2b275);
+    --clr-title-text: var(--onBack-light, #3d3d3d);
   }
 
   @include breakpoint($md-bp) {
@@ -27,6 +29,11 @@
         gap: 2.4rem;
       }
     }
+
+    & .section-title__subtitle:has(.example__title_accent_icon) {
+      color: var(--clr-title-text, #3d3d3d);
+    }
+
     &_accent {
       position: relative;
       color: var(--Back, #efefef) !important;

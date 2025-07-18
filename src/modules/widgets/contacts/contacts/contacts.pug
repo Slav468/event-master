@@ -1,18 +1,18 @@
-section#contacts.scenarios
-  .scenarios__wrap.wrapper
-    .scenarios__title.section-title
+section#contacts.contacts.contacts-orange
+  .contacts__wrap.wrapper
+    .contacts__title.section-title
       h2 Наш адрес и контакты
       .section-title__subtitle
-        +img-lazy('section-title__subtitle_icon', 'assets/images/icons/borders/border-img.svg', '')
-        +img-lazy('section-title__subtitle_icon mob', 'assets/images/icons/borders/border-mob.svg', '')
-        p Все предложения о сотрудничестве
+        +icon('section-title__subtitle_icon', 'assets/images/icons/borders/border.svg#icon')
+        +icon('section-title__subtitle_icon mob', 'assets/images/icons/borders/border-mob-2.svg#icon')
+        p
+          | Проведем вам
+          b  индивидуальную экскурсию
+          |  по нашей площадки
           br
-          | принимаем на
-          b отдельные контакты!
+          | Звоните, пишите и приезжайте
     .footer__contacts
       .footer__info
-        a.footer__logo(href='/')
-          +img-lazy('footer__logo_img', 'assets/images/logo.webp', '')
         .footer__social
           a.footer__whatsapp(href='/')
             +icon('footer__whatsapp_icon', 'assets/images/icons/socials/whatsapp.svg#icon')
@@ -25,4 +25,4 @@ section#contacts.scenarios
           +icon('footer__btn_icon', 'assets/images/icons/prize.svg#icon')
           span Написать нам
       .footer__map
-        #map.footer__ymap(data-coordx='55.752004', data-coordy='37.617734')
+        #map2.footer__ymap(data-coordx='55.752004', data-coordy='37.617734')

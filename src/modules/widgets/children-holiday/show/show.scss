@@ -59,6 +59,7 @@
     position: relative;
     display: flex;
     max-width: 67.8rem;
+    width: 100%;
     padding: 1.6rem;
     flex-direction: column;
     justify-content: center;
@@ -67,6 +68,15 @@
     border-radius: 1.6rem;
     box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.25);
     color: var(--Surface, #fff);
+
+    &_title {
+      width: 100%;
+    }
+
+    &_img {
+      width: 100%;
+      aspect-ratio: 657/338;
+    }
 
     @include breakpoint($md-bp) {
       margin-top: 3rem;

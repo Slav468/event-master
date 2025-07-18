@@ -1,8 +1,25 @@
 .wow {
+  --clr-wow: var(--Primary, #7560df);
+  --clr-wow-card-sep: var(--Primary, #7560df);
+  --clr-wow-card-border: var(--onSurface, #221080);
+  --clr-title-underline: var(--onSurface, #221080);
   position: relative;
   padding-bottom: 9.2rem;
   overflow: hidden;
-  /* overflow-y: visible; */
+
+  &.wow-orange {
+    --clr-wow: var(--gradient, linear-gradient(90deg, #e2b275 0.03%, #bf834d 99.97%));
+    --clr-wow-card-sep: var(--Quaternary, #e2b275);
+    --clr-wow-card-border: var(--onBack-light, #3d3d3d);
+    --clr-title-underline: var(--Quaternary, #e2b275);
+  }
+
+  &__title {
+    & .section-title__subtitle_icon {
+      color: var(--clr-title-underline, #221080);
+    }
+  }
+
   &__content {
     margin-top: 2.4rem;
     display: flex;
@@ -30,7 +47,7 @@
     &.reverse {
       & .wow__example_img {
         &:last-of-type {
-          min-width: auto;
+          min-width: calc(57.5% - 3.2rem);
           max-width: fit-content;
           aspect-ratio: 708/352;
           width: 100%;
@@ -70,7 +87,7 @@
       gap: 0.8rem;
       color: var(--Surface, #fff);
       border-radius: 2.4rem;
-      background: var(--Primary, #7560df);
+      background: var(--clr-wow, #7560df);
       box-shadow: 0px 4px 32px 0px rgba(163, 163, 163, 0.11);
 
       @include breakpoint($sm-bp) {
@@ -94,6 +111,7 @@
     &_sep {
       width: 1.6rem;
       height: 12.1rem;
+      color: var(--clr-wow-card-sep, #7560df);
 
       @include breakpoint($sm-bp) {
         display: none;
@@ -110,6 +128,7 @@
     }
 
     &_preview {
+      width: 100%;
       height: 40rem;
       display: flex;
       padding: 1.6rem;
@@ -117,7 +136,7 @@
       align-items: center;
       gap: 1.6rem;
       border-radius: 5.6rem;
-      background: var(--Primary, #7560df);
+      background: var(--clr-wow, #7560df);
 
       @include breakpoint($md-bp) {
         height: fit-content;
@@ -136,7 +155,7 @@
       width: 100%;
       padding: 0.8rem;
       border-radius: 5.6rem;
-      background: var(--onSurface, #221080);
+      background: var(--clr-wow-card-border, #221080);
       @include breakpoint($sm-bp) {
         padding: 0.6rem;
         border-radius: 4.8rem;
@@ -313,6 +332,86 @@
         right: auto;
         width: 5rem;
         height: 5rem;
+      }
+    }
+
+    &.emoji-8 {
+      top: 3rem;
+      left: 24rem;
+      width: 13rem;
+      height: 13rem;
+
+      @include breakpoint($md-bp) {
+        top: -2rem;
+        right: -6rem;
+        left: auto;
+        width: 15rem;
+        height: 15rem;
+      }
+    }
+
+    &.emoji-9 {
+      top: 8rem;
+      right: 10rem;
+      width: 23rem;
+      height: 23rem;
+      overflow: hidden;
+
+      & img {
+        transform: rotate(30deg);
+      }
+
+      @include breakpoint($md-bp) {
+        top: -2rem;
+        right: -6rem;
+        left: auto;
+        width: 15rem;
+        height: 15rem;
+      }
+    }
+
+    &.emoji-10 {
+      top: 85rem;
+      left: 16rem;
+      width: 15rem;
+      height: 15rem;
+
+      @include breakpoint($md-bp) {
+        top: -2rem;
+        right: -6rem;
+        left: auto;
+        width: 15rem;
+        height: 15rem;
+      }
+    }
+
+    &.emoji-11 {
+      top: 123rem;
+      left: 93rem;
+      width: 13rem;
+      height: 13rem;
+
+      @include breakpoint($md-bp) {
+        top: -2rem;
+        right: -6rem;
+        left: auto;
+        width: 15rem;
+        height: 15rem;
+      }
+    }
+
+    &.emoji-12 {
+      top: 137rem;
+      right: 10rem;
+      width: 13rem;
+      height: 13rem;
+
+      @include breakpoint($md-bp) {
+        top: -2rem;
+        right: -6rem;
+        left: auto;
+        width: 15rem;
+        height: 15rem;
       }
     }
   }

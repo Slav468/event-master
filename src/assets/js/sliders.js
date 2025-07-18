@@ -87,6 +87,12 @@ const locationsSlider = new Swiper('.locations__card_preview', {
   }
 });
 
+const instNextBtn = document.querySelectorAll('.example__cta_btn');
+instNextBtn?.forEach((btn) => {
+  btn.addEventListener('click', () => {
+    instSlider.slideNext();
+  })
+})
 const instSlider = new Swiper('.example__inst', {
   slidesPerView: 1,
   spaceBetween: 16,

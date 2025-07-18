@@ -1,0 +1,60 @@
+---
+permalink: children-scenarios-razvod.html
+title: Шаблонная страница для сценариев разводящая/Форд Боярд
+order: 16
+---
+extends ./modules/layouts/base
+
+block meta
+  - var seotitle = 'Шаблонная страница для сценариев разводящая/Форд Боярд';
+  - var seodescription = 'Описание';
+  - var seokeywords = '';
+
+block head
+  link(rel='stylesheet', href='assets/styles/swiper.min.css')
+
+block scripts
+  script(defer, src="https://api-maps.yandex.ru/2.1/?apikey=вашAPI-ключ&lang=ru_RU" type="text/javascript")
+  script(defer, src='assets/js/swiper.js')
+  script(defer, src='assets/js/sliders.js')
+  script(defer, src='assets/js/fancybox.js')
+  script(defer, src='assets/js/gsap.js')
+  script(defer, src='assets/js/scrollTrigger.js')
+  script(defer, src='assets/js/scrollAnimations.js')
+
+block header
+  include ./modules/widgets/header/header
+  include ./modules/widgets/header-mobile/header-mobile
+  include ./modules/widgets/header-menu/header-menu
+  include ./modules/widgets/bottom/bottom
+
+block main
+  include ./modules/widgets/children-scenarios-razvod/promo/promo
+  include ./modules/widgets/children-scenarios-razvod/wow/wow
+  include ./modules/widgets/home/quiz/quiz
+  include ./modules/widgets/children-scenarios-razvod/services/services
+  include ./modules/widgets/children-holiday/when/when
+  include ./modules/widgets/children-scenarios-razvod/show/show
+  include ./modules/widgets/children-holiday/timer/timer
+  include ./modules/widgets/children-holiday/imagine/imagine
+  include ./modules/widgets/children-holiday/example/example
+  include ./modules/widgets/home/locations/locations
+  include ./modules/widgets/children-scenarios/media/media
+  include ./modules/widgets/home/team/team
+  include ./modules/widgets/children-occasions/homeReviews/homeReviews
+  include ./modules/widgets/children-scenarios/tariffs/tariffs
+  include ./modules/widgets/children-scenarios-razvod/scenarios/scenarios
+  include ./modules/widgets/home/faq/faq
+  include ./modules/widgets/children-holiday/form/form
+
+block footer
+  include ./modules/widgets/footer/footer
+
+block modals
+  include ./modules/widgets/dialogs/dialog
+  include ./modules/widgets/dialogs/dialog2
+  include ./modules/widgets/dialogs/dialog3
+  include ./modules/widgets/dialogs/dialog4
+  include ./modules/widgets/dialogs/dialog5
+  include ./modules/widgets/dialogs/dialogThanks
+  include ./modules/widgets/dialogs/dialogThanks2

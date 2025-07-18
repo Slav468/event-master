@@ -13,19 +13,25 @@ gsap.to('.header__wrap', {
   }
 })
 
-gsap.to('.bottom', {
-  '--bg': "#fff",
-  color: '#3d3d3d',
-  top: '85vh',
-  duration: 1,
-  scrollTrigger: {
-    trigger: "body", // элемент, который запускает анимацию
-    start: 'top top', // когда верх viewport достигнет верха триггера
-    end: '+=500', // через 100px прокрутки
-    scrub: true, // плавное следование за скроллом
-    markers: false // отладка (можно включить для тестирования)
-  }
+let mm = gsap.matchMedia();
+
+
+mm.add("(max-width: 768px)", () => {
+  gsap.to('.bottom', {
+    '--bg': "#fff",
+    color: '#3d3d3d',
+    top: '85vh',
+    duration: 1,
+    scrollTrigger: {
+      trigger: "body", // элемент, который запускает анимацию
+      start: 'top top', // когда верх viewport достигнет верха триггера
+      end: '+=500', // через 100px прокрутки
+      scrub: true, // плавное следование за скроллом
+      markers: false // отладка (можно включить для тестирования)
+    }
+  })
 })
+
 
 const inclusiveMsgs = gsap.utils.toArray('.inclusive__msg');
 // Создаем timeline с привязкой к скроллу

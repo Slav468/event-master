@@ -123,62 +123,6 @@
         display: none;
       }
     }
-
-    /* &_controls {
-      margin-bottom: 2.6rem;
-      display: flex;
-      padding: 0.8rem;
-      justify-content: space-between;
-      align-items: center;
-      border-radius: 2.4rem;
-      background: var(--onTertiary, rgba(117, 96, 223, 0.18));
-      backdrop-filter: blur(9px);
-
-      @include breakpoint($sm-bp) {
-        margin-bottom: 1.6rem;
-      }
-    } */
-
-    /* &_btn {
-      min-width: 3.2rem;
-      max-width: 3.2rem;
-      height: 3.2rem;
-      border: none;
-      background-color: var(--Back, #efefef);
-      border-radius: 2rem;
-
-      &_icon {
-        color: #221080;
-        height: 100%;
-      }
-
-      &.prev svg {
-        transform: scale(-1, 1);
-      }
-    } */
-
-    /* &_pagination {
-      &.team__slider_pagination.team__slider_pagination {
-        max-width: fit-content;
-        position: relative;
-        display: flex;
-        align-self: center;
-        top: auto;
-        bottom: auto;
-      }
-
-      & .swiper-pagination-bullet {
-        width: 0.5rem;
-        height: 0.4rem;
-        background: #221080;
-        border-radius: 0.4rem;
-        opacity: 1;
-
-        &.swiper-pagination-bullet-active {
-          width: 2.5rem;
-        }
-      }
-    } */
   }
 
   &__cta {
@@ -228,6 +172,7 @@
     position: absolute;
     width: 16rem;
     height: 16rem;
+    overflow: hidden;
     @include breakpoint($md-bp) {
       display: none;
     }
@@ -254,7 +199,7 @@
       left: -8.5rem;
     }
     &.emoji-4 {
-      top: 53rem;
+      top: 48rem;
       left: 74rem;
       width: 14rem;
       height: 14rem;
@@ -266,6 +211,24 @@
       height: 12rem;
       z-index: 1;
       transform: rotate(-18deg);
+    }
+    &.emoji-6 {
+      top: -20rem;
+      left: 1rem;
+      width: 10rem;
+      height: 10rem;
+      & img {
+        transform: rotate(-125deg);
+      }
+    }
+    &.emoji-7 {
+      top: -10rem;
+      right: -10rem;
+      width: 14rem;
+      height: 14rem;
+      & img {
+        transform: rotate(30deg);
+      }
     }
   }
 }

@@ -2,16 +2,12 @@
   --clr-title-bold: var(--Back, #efefef);
   --clr-title-underline: var(--Primary, #7560df);
   position: relative;
-  border-radius: 3.2rem 3.2rem 0rem 0rem;
+  border-radius: 0 3.2rem 0rem 0rem;
   background: var(--onSecondary, #bce503);
   display: flex;
   padding: 9.2rem 0;
   justify-content: center;
   gap: 1.6rem;
-
-  @include breakpoint(1920px) {
-    overflow: hidden;
-  }
 
   @include breakpoint($md-bp) {
     padding: 4.8rem 0 9.6rem;
@@ -112,17 +108,40 @@
     }
   }
 
+  &__back_2 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 120%;
+    @include breakpoint($sm-bp) {
+      height: 80%;
+      width: 80%;
+      right: 0;
+      bottom: -25%;
+      left: auto;
+      transform: scale(-1, 1);
+    }
+  }
+
   &__countdown {
     position: absolute;
     bottom: -6rem;
-    right: -1rem;
-    transform: rotate(-13deg);
+    right: 1rem;
+    overflow: hidden;
     z-index: 3;
+
+    & img {
+      width: 89%;
+      height: 89%;
+      transform: rotate(-13deg);
+    }
 
     &.timer2 {
       bottom: -15rem;
       right: 9rem;
-      transform: rotate(0deg);
+      & img {
+        transform: rotate(0deg);
+      }
       @include breakpoint($md-bp) {
         bottom: -14rem;
         right: 3rem;
@@ -198,11 +217,11 @@
     }
 
     @include breakpoint($md-bp) {
-      right: -1rem;
+      right: 1rem;
     }
 
     @include breakpoint($sm-bp) {
-      bottom: -11rem;
+      bottom: -13rem;
     }
 
     &_wrap {
@@ -210,8 +229,8 @@
     }
 
     &_timer {
-      width: 35rem;
-      height: 33rem;
+      width: 40rem;
+      height: 38rem;
       display: flex;
       justify-content: center;
       align-items: center;
@@ -221,28 +240,29 @@
         height: 28rem;
       }
       @include breakpoint($sm-bp) {
-        width: 19rem;
-        height: 18rem;
+        width: 22rem;
+        height: 21rem;
       }
     }
 
     &_time {
       position: absolute;
-      top: 14rem;
-      left: 10.5rem;
+      top: 16.7rem;
+      left: 13rem;
       color: #000;
       display: flex;
       align-items: center;
       justify-content: center;
+      transform: rotate(-13deg);
 
       @include breakpoint($md-bp) {
         top: 11.5rem;
-        left: 8rem;
+        left: 8.4rem;
       }
 
       @include breakpoint($sm-bp) {
-        top: 7.5rem;
-        left: 5rem;
+        top: 9rem;
+        left: 6.5rem;
       }
 
       &_digit,
@@ -318,15 +338,19 @@
       width: 30rem;
       height: 30rem;
       top: 3rem;
-      right: 18rem;
-      transform: rotate(30deg);
+      right: 20rem;
       z-index: 2;
+      overflow: hidden;
+
+      & img {
+        transform: rotate(30deg);
+      }
 
       @include breakpoint($md-bp) {
         width: 19rem;
         height: 19rem;
         top: 17rem;
-        right: -1rem;
+        right: 1rem;
       }
 
       @include breakpoint($sm-bp) {

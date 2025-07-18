@@ -1,52 +1,51 @@
-section.show.wrapper
-  .show__title.section-title
-    h2 Избранные локации, в которых оживают
-      br
-      | наши праздники и мероприятия
-    .section-title__subtitle
-      +img-lazy('section-title__subtitle_icon', 'assets/images/icons/borders/border-img.svg', '')
-      +img-lazy('section-title__subtitle_icon mob', 'assets/images/icons/borders/border-mob.svg', '')
-      | Каждое фото здесь – чья-то
-      b мечта,
-
-  .show__content
-    .show__list
-      .show__card.left.turn-l.purple
-        .show__card_hole
-        h3.show__card_title Встречаем гостей, знакомимся и погружаемся в легенду шоу
-        +img-lazy('show__card_img', 'assets/images/adult/adult-occasion-services-2.png', '')
-        +img-lazy('show__card_emoji emoji observe top left', 'assets/images/icons/emoji/glasses.svg', '')
-        span.icon-wrap.show__card_arrow.purple
-          svg
-            use(href='assets/images/icons/arrows/arrow-show.svg#icon')
-      .show__card.right.turn-r.green
-        .show__card_hole
-        h3.show__card_title Взрослые начинают праздник в банкетном зале или присоединяются к детям
-        +img-lazy('show__card_img', 'assets/images/adult/adult-occasion-wow-3.png', '')
-        +img-lazy('show__card_emoji pbottom left', 'assets/images/icons/emoji/tropical.svg', '')
-        span.icon-wrap.show__card_arrow.green
-          svg
-            use(href='assets/images/icons/arrows/arrow-show.svg#icon')
-      .show__card.left.turn-r.green
-        .show__card_hole
-        h3.show__card_title Юные покорители Форта и желающие взрослые уходят в крепость
-        +img-lazy('show__card_img', 'assets/images/adult/adult-occasion-show-3.png', '')
-        span.icon-wrap.show__card_arrow.blue
-          svg
-            use(href='assets/images/icons/arrows/arrow-show.svg#icon')
-      .show__card.right.turn-l.blue
-        .show__card_hole
-        h3.show__card_title Вместе с Паспарту проходим 12 испытаний Форта, отвечаем на загадки Старца, соревнуемся с Мэром Теней, чтобы добраться до золота Форта
-        +img-lazy('show__card_img', 'assets/images/adult/adult-occasion-show-4.png', '')
-        +img-lazy('show__card_emoji pbottom right', 'assets/images/icons/emoji/wand.svg', '')
-        span.icon-wrap.show__card_arrow.purple
-          svg
-            use(href='assets/images/icons/arrows/arrow-show.svg#icon')
-      .show__card.left.turn-l.purple
-        .show__card_hole
-        h3.show__card_title После финала Форта Боярд возвращаемся в банкетный зал для самого торжественного момента в кругу близких и друзейкругу близких и друзей
-        +img-lazy('show__card_img', 'assets/images/adult/adult-occasion-show-5.png', '')
-        +img-lazy('show__card_emoji top right', 'assets/images/icons/emoji/wine.svg', '')
-        span.icon-wrap.show__card_arrow.purple
-          svg
-            use(href='assets/images/icons/arrows/arrow-show.svg#icon')
+section.show.show-dark
+  .show__wrap.wrapper
+    .show__title.section-title
+      h2 Каждый наш праздник – тематическое игровое шоу
+      .section-title__subtitle
+        +icon("section-title__subtitle_icon", "assets/images/icons/borders/border.svg#icon")
+        +icon("section-title__subtitle_icon mob", "assets/images/icons/borders/border-mob-2.svg#icon")
+        | Каждый этап — это шаг к
+        b  эмоциям,
+        |   которые останутся в памяти
+    .show__content
+      .show__list
+        .show__card.left.turn-l.purple
+          .show__card_hole
+          h3.show__card_title Заранее готовим место проведения для шоу
+          +img-lazy('show__card_img', 'assets/images/show/show18.webp', '')
+          +img-lazy('show__card_emoji emoji observe top left', 'assets/images/icons/emoji/party-smile.svg', '')
+          span.icon-wrap.show__card_arrow.purple
+            svg
+              use(href='assets/images/icons/arrows/arrow-show.svg#icon')
+        .show__card.right.turn-r.green
+          .show__card_hole
+          h3.show__card_title Организовываем все с нуля или встраиваемся в вашу программу праздника
+          +img-lazy('show__card_img', 'assets/images/show/show21.webp', '')
+          +img-lazy('show__card_emoji pbottom left', 'assets/images/icons/emoji/brainoff.svg', '')
+          span.icon-wrap.show__card_arrow.green
+            svg
+              use(href='assets/images/icons/arrows/arrow-show.svg#icon')
+        .show__card.left.turn-r.green
+          .show__card_hole
+          h3.show__card_title Делим участников на равные команды и погружаем в легенду шоу
+          +img-lazy('show__card_img', 'assets/images/show/show20.webp', '')
+          span.icon-wrap.show__card_arrow.blue
+            svg
+              use(href='assets/images/icons/arrows/arrow-show.svg#icon')
+        .show__card.right.turn-l.blue
+          .show__card_hole
+          h3.show__card_title Вместе с Паспарту проходим 12 испытаний Форта, отвечаем на загадки Старца, соревнуемся с Мэром Теней, чтобы добраться до золота Форта
+          +img-lazy('show__card_img', 'assets/images/show/show10.webp', '')
+          +img-lazy('show__card_emoji pbottom right', 'assets/images/icons/emoji/heart-growing.svg', '')
+          span.icon-wrap.show__card_arrow.purple
+            svg
+              use(href='assets/images/icons/arrows/arrow-show.svg#icon')
+        .show__card.left.turn-l.purple
+          .show__card_hole
+          h3.show__card_title Объединяем команды в финале и начинаем самую волшебную часть – поздравление изменника в кругу близких и друзей
+          +img-lazy('show__card_img', 'assets/images/show/show26.webp', '')
+          +img-lazy('show__card_emoji top right', 'assets/images/icons/emoji/smiling.svg', '')
+          span.icon-wrap.show__card_arrow.purple
+            svg
+              use(href='assets/images/icons/arrows/arrow-show.svg#icon')

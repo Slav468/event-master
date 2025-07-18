@@ -1,6 +1,7 @@
 .scenarios {
   --clr-scenarios: var(--onSecondary, #bce503);
-  --clr-title-bold: var(--Surface, #221080);
+  --clr-title-bold: var(--onSurface, #221080);
+  --clr-title-underline: var(--Primary, #7560df);
   border-radius: 3.2rem 3.2rem 0rem 0rem;
   background: var(--Surface, #fff);
   overflow: hidden;
@@ -12,6 +13,7 @@
   &.scenarios-orange {
     --clr-scenarios: var(--Quaternary, #e2b275);
     --clr-title-bold: var(--Quaternary, #e2b275);
+    --clr-title-underline: var(--Quaternary, #e2b275);
   }
 
   & .section-title__subtitle {
@@ -19,7 +21,7 @@
     flex-direction: column;
     gap: 0.8rem;
     & .section-title__subtitle_icon {
-      color: var(--clr-scenarios, #bce503);
+      color: var(--clr-title-underline, #7560dfw);
 
       &.mob {
         width: 158%;
