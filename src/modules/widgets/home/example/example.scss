@@ -38,6 +38,7 @@
       position: relative;
       color: var(--Back, #efefef) !important;
       z-index: 1;
+
       &_icon {
         position: absolute;
         top: 50%;
@@ -55,6 +56,9 @@
         &.mob {
           display: none;
           @include breakpoint($sm-bp) {
+            @include breakpoint($sm-bp) {
+              margin-top: 1rem;
+            }
             display: inline-block;
             top: 50%;
             left: 50%;

@@ -24,7 +24,7 @@ body {
   min-height: 100vh;
   min-height: 100dvh;
   color: var(--onBack, #2a2a2a);
-  background-color: var(--Back, #efefef);
+  background: var(--Back, #efefef);
   font-family: var(--font-family1);
   @include font-primary-1;
   text-transform: none;

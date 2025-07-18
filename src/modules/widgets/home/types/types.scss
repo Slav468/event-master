@@ -39,10 +39,13 @@
       position: relative;
       color: var(--Back, #efefef);
       z-index: 1;
+      @include breakpoint($sm-bp) {
+      }
       &_icon {
         position: absolute;
-        top: -23%;
-        left: -10%;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
         width: 121%;
         height: 150%;
         z-index: -1;
@@ -56,10 +59,8 @@
           display: none;
           @include breakpoint($sm-bp) {
             display: inline-block;
-            top: -16%;
-            left: -18%;
-            width: 133%;
-            height: 300%;
+            width: 163%;
+            margin-top: 1rem;
           }
         }
       }
