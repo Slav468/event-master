@@ -2,94 +2,97 @@ footer.footer.footer-orange
   .footer__wrap.wrapper
     .footer__contacts
       .footer__info
-        a.footer__logo(href="/")
-          +img-lazy("footer__logo_img", "assets/images/logo.webp", "")
+        a.footer__logo(href='/')
+          +img-lazy('footer__logo_img', 'assets/images/logo.webp', '')
         .footer__social
-          a.footer__whatsapp(href="/")
-            +icon("footer__whatsapp_icon", "assets/images/icons/socials/whatsapp.svg#icon")
-          a.footer__telegram(href="/")
-            +icon("footer__telegram_icon", "assets/images/icons/socials/telegram.svg#icon")
+          a.footer__whatsapp(href='https://wa.me/userNumber', target='_blank')
+            +icon('footer__whatsapp_icon', 'assets/images/icons/socials/whatsapp.svg#icon')
+          a.footer__telegram(href='https://t.me/@exampleuser', target='_blank')
+            +icon('footer__telegram_icon', 'assets/images/icons/socials/telegram.svg#icon')
         .footer__worktime пн-пт: 09:00-18:00
-        a.footer__phone(href="tel:+79993454455") +7 999 345 44 55
-        button.footer__btn.btn.big-md.secondary
-          +icon("footer__btn_icon", "assets/images/icons/prize.svg#icon")
+        a.footer__phone(href='tel:+79993454455', target='_blank') +7 999 345 44 55
+        a.footer__btn.btn.big-md.secondary(href='https://t.me/@exampleuser', target='_blank')
+          +icon('footer__btn_icon', 'assets/images/icons/prize.svg#icon')
           span Написать нам
       .footer__map
         span.footer__map_title
           | Проведем вам
           br.tab
-          b  индивидуальную экскурсию
+          b индивидуальную экскурсию
             span.footer__map_title_underline.icon-wrap
-              svg(viewBox="0 0 506 20" fill="none" xmlns="http://www.w3.org/2000/svg")
-                path(d="M239.283 0.904676C133.662 2.53567 36.19 8.77182 8.92292 15.8714C-9.88194 20.6685 1.40098 21.3401 39.3241 17.5984C111.723 10.6906 269.997 5.41389 415.421 5.22201C465.568 5.22201 506.312 5.03013 505.998 4.83825C500.984 3.39914 336.441 -0.438496 297.264 0.0412083C291.309 0.0412083 265.296 0.424973 239.283 0.904676Z" fill="currentcolor")
+              svg(viewBox='0 0 506 20', fill='none', xmlns='http://www.w3.org/2000/svg')
+                path(
+                  d='M239.283 0.904676C133.662 2.53567 36.19 8.77182 8.92292 15.8714C-9.88194 20.6685 1.40098 21.3401 39.3241 17.5984C111.723 10.6906 269.997 5.41389 415.421 5.22201C465.568 5.22201 506.312 5.03013 505.998 4.83825C500.984 3.39914 336.441 -0.438496 297.264 0.0412083C291.309 0.0412083 265.296 0.424973 239.283 0.904676Z',
+                  fill='currentcolor'
+                )
             //+icon("footer__map_title_underline", "assets/images/icons/underline.svg#icon")
           br
           | по нашей площадке.
           br
           | Звоните, пишите и приезжайте!
-        .footer__ymap(id="map", data-coordx="55.752004", data-coordy="37.617734")
+        #map.footer__ymap(data-coordx='55.752004', data-coordy='37.617734')
     .footer__nav
       .footer__nav_item.child
         .footer__nav_title Праздники для детей
         ul
           li
-            a(href="/") День рождения
+            a(href='/') День рождения
           li
-            a(href="/") Выпускной
+            a(href='/') Выпускной
           li
-            a(href="/") Новый год
+            a(href='/') Новый год
           li
-            a(href="/") Квест для школьного класса
+            a(href='/') Квест для школьного класса
           li
-            a(href="/") Все сценарии
+            a(href='/') Все сценарии
           li
-            a(href="/") Места для праздников
+            a(href='/') Места для праздников
       .footer__nav_item.adult
         .footer__nav_title Праздники для взрослых
         ul
           li
-            a(href="/") День рождения
+            a(href='/') День рождения
           li
-            a(href="/") Корпоратив
+            a(href='/') Корпоратив
           li
-            a(href="/") Тимбилдинг
+            a(href='/') Тимбилдинг
           li
-            a(href="/") Все сценарии
+            a(href='/') Все сценарии
           li
-            a(href="/") Места для праздников
+            a(href='/') Места для праздников
       .footer__nav_item.footer-scenarios
         .footer__nav_title Сценарии и шоу
         ul
           li
-            a(href="/") Форт Боярд
+            a(href='/') Форт Боярд
           li
-            a(href="/") Я первый
+            a(href='/') Я первый
           li
-            a(href="/") Мафия Форта
+            a(href='/') Мафия Форта
           li
-            a(href="/") Казино. Город грехов
+            a(href='/') Казино. Город грехов
           li
-            a(href="/") На ножах
+            a(href='/') На ножах
           li
-            a(href="/") Вид сверху
+            a(href='/') Вид сверху
           li
-            a(href="/") Игра в кальмара
+            a(href='/') Игра в кальмара
       .footer__nav_item.about
         .footer__nav_title О нас
         ul
           li
-            a(href="/") Отзывы
+            a(href='/') Отзывы
           li
-            a(href="/") Сотрудничество
+            a(href='/') Сотрудничество
           li
-            a(href="/") Контакты
+            a(href='/') Контакты
       .footer__nav_item.other
         .footer__nav_title Где можно провести праздник
         ul
           li
-            a(href="/") Цены
+            a(href='/') Цены
     .footer__bottom
       .footer__bottom_rights
         p Lorem Ipsum© 2024. Все права защищены.
-        a(href="/") Политика конфиденциальности
+        a(href='/') Политика конфиденциальности
       //a(href="/") Разработка студия ЯР

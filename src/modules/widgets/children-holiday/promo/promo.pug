@@ -11,11 +11,12 @@ section.promo
         span.promo__underline
           | 1 минута,
           br.mob
-          |  5 вопросов
-          +icon("promo__underline_icon", "assets/images/icons/underline2.svg#icon")
+          |
+          | 5 вопросов
+          +icon('promo__underline_icon', 'assets/images/icons/underline2.svg#icon')
         p &nbsp;и у вас идея, которая ломает шаблоны.
       .promo__cta
-        +icon("promo__cta_icon", "assets/images/icons/arrows/arrow-promo.svg#icon")
-        button.promo__cta_btn.btn.big
-          +icon("promo__cta_btn_icon", "assets/images/icons/stars.svg#icon")
+        +icon('promo__cta_icon', 'assets/images/icons/arrows/arrow-promo.svg#icon')
+        a.promo__cta_btn.btn.big(href='#quiz')
+          +icon('promo__cta_btn_icon', 'assets/images/icons/stars.svg#icon')
           | Подобрать праздник

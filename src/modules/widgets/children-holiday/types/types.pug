@@ -1,10 +1,10 @@
-section.types.children-holiday(id="types")
+section#types.types.children-holiday
   .types__wrap.wrapper
     .types__title.section-title
       h2
         span.types__title_accent
-          +icon("types__title_accent_icon", "assets/images/icons/borders/border-fill.svg#icon")
-          +icon("types__title_accent_icon mob", "assets/images/icons/borders/border-fill-mob.svg#icon")
+          +icon('types__title_accent_icon', 'assets/images/icons/borders/border-fill.svg#icon')
+          +icon('types__title_accent_icon mob', 'assets/images/icons/borders/border-fill-mob.svg#icon')
           | Детские праздники – наша специализация.
         br
         | Выберите свой:
@@ -17,113 +17,117 @@ section.types.children-holiday(id="types")
         .types__card_header
           h3
             | Детский день рождения
-            +icon("types__card_header_icon", "assets/images/icons/underline-heading.svg#icon")
+            +icon('types__card_header_icon', 'assets/images/icons/underline-heading.svg#icon')
           p
             b 5 шоу-программ,
-            |  на нашей тематической площадке или в любом другом месте
-          button.btn Подобрать сценарий и место
-          +icon("types__card_arrow", "assets/images/icons/arrows/arrow-type.svg#icon")
+            | на нашей тематической площадке или в любом другом месте
+          a.btn(href='/children-scenarios-razvod') Подобрать сценарий и место
+          +icon('types__card_arrow', 'assets/images/icons/arrows/arrow-type.svg#icon')
         .types__card_slider.swiper
           .swiper-wrapper
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type4.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type4.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type5.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type5.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type6.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type6.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type7.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type7.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type4.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type4.webp', '')
           .types__card_slider_controls
-            button.types__card_slider_btn.prev(aria-label="Предыдущий слайд")
-              +icon("types__card_slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+            button.types__card_slider_btn.prev(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
             .types__card_slider_pagination
-            button.types__card_slider_btn.next(aria-label="Предыдущий слайд")
-              +icon("types__card_slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+            button.types__card_slider_btn.next(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
       .types__card
         .types__card_header
           h3
             | Выпускной
-            +icon("types__card_header_icon", "assets/images/icons/underline-heading.svg#icon")
+            +icon('types__card_header_icon', 'assets/images/icons/underline-heading.svg#icon')
           p
             b 5 шоу-программ,
-            |  на нашей тематической площадке или в любом другом месте
-          button.btn Подобрать сценарий и место
-          +icon("types__card_arrow", "assets/images/icons/arrows/arrow-type.svg#icon")
+            |
+            | на нашей тематической площадке или в любом другом месте
+          a.btn(href='/children-scenarios-razvod') Подобрать сценарий и место
+          +icon('types__card_arrow', 'assets/images/icons/arrows/arrow-type.svg#icon')
         .types__card_slider.swiper
           .swiper-wrapper
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type5.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type5.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type6.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type6.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type7.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type7.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type4.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type4.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type5.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type5.webp', '')
           .types__card_slider_controls
-            button.types__card_slider_btn.prev(aria-label="Предыдущий слайд")
-              +icon("types__card_slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+            button.types__card_slider_btn.prev(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
             .types__card_slider_pagination
-            button.types__card_slider_btn.next(aria-label="Предыдущий слайд")
-              +icon("types__card_slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+            button.types__card_slider_btn.next(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
       .types__card
         .types__card_header
           h3
             | Квест-шоу для
             br
-            |  школьного класса
-            +icon("types__card_header_icon", "assets/images/icons/underline-heading.svg#icon")
+            |
+            | школьного класса
+            +icon('types__card_header_icon', 'assets/images/icons/underline-heading.svg#icon')
           p
             b 5 шоу-программ,
-            |  на нашей тематической площадке или в любом другом месте
-          button.btn Подобрать сценарий и место
-          +icon("types__card_arrow", "assets/images/icons/arrows/arrow-type.svg#icon")
+            |
+            | на нашей тематической площадке или в любом другом месте
+          a.btn(href='/children-scenarios-razvod') Подобрать сценарий и место
+          +icon('types__card_arrow', 'assets/images/icons/arrows/arrow-type.svg#icon')
         .types__card_slider.swiper
           .swiper-wrapper
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type6.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type6.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type5.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type5.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type4.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type4.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type7.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type7.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type6.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type6.webp', '')
           .types__card_slider_controls
-            button.types__card_slider_btn.prev(aria-label="Предыдущий слайд")
-              +icon("types__card_slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+            button.types__card_slider_btn.prev(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
             .types__card_slider_pagination
-            button.types__card_slider_btn.next(aria-label="Предыдущий слайд")
-              +icon("types__card_slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+            button.types__card_slider_btn.next(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
       .types__card
         .types__card_header
           h3
             | Новый год для детей
-            +icon("types__card_header_icon", "assets/images/icons/underline-heading.svg#icon")
+            +icon('types__card_header_icon', 'assets/images/icons/underline-heading.svg#icon')
           p
             b 5 шоу-программ,
-            |  на нашей тематической площадке или в любом другом месте
-          button.btn Подобрать сценарий и место
-          +icon("types__card_arrow", "assets/images/icons/arrows/arrow-type.svg#icon")
+            |
+            | на нашей тематической площадке или в любом другом месте
+          a.btn(href='/children-scenarios-razvod') Подобрать сценарий и место
+          +icon('types__card_arrow', 'assets/images/icons/arrows/arrow-type.svg#icon')
         .types__card_slider.swiper
           .swiper-wrapper
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type7.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type7.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type5.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type5.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type6.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type6.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type4.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type4.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type7.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type7.webp', '')
           .types__card_slider_controls
-            button.types__card_slider_btn.prev(aria-label="Предыдущий слайд")
-              +icon("types__card_slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+            button.types__card_slider_btn.prev(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
             .types__card_slider_pagination
-            button.types__card_slider_btn.next(aria-label="Предыдущий слайд")
-              +icon("types__card_slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+            button.types__card_slider_btn.next(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
