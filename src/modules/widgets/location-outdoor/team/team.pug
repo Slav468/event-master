@@ -1,0 +1,61 @@
+section.team.team-orange
+  .team__wrap.wrapper
+    .team__title.section-title
+      h2 Наша команда, за которую не стыдноaa
+      .section-title__subtitle
+        +icon("section-title__subtitle_icon", "assets/images/icons/borders/border.svg#icon")
+        +icon("section-title__subtitle_icon mob", "assets/images/icons/borders/border-mob-2.svg#icon")
+        p
+          | Мы не просто делаем праздники. Мы делаем то самое чувство,
+          br.desk
+          |  когда
+          b  «всё пошло по плану, но неожиданно круче».
+          br.desk
+          |  У вас один праздник — у нас сотни, но каждый — как первый.
+    .team__content
+      .team__slider.swiper
+        .team__slider_controls.slider-controls
+          button.team__slider_btn.slider-btn.prev(aria-label="Предыдущий слайд")
+            +icon("team__slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+          .team__slider_pagination.slider-pagination.swiper-pagination
+          button.team__slider_btn.slider-btn.next(aria-label="Следующий слайд")
+            +icon("team__slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+        .swiper-wrapper
+          .team__slider_card.swiper-slide
+            +img-lazy("team__slider_card_img", "assets/images/teamAbout/team1.webp", "")
+            .team__slider_card_chips Художественный руководитель
+            .team__slider_card_text
+              h3 Павел
+              p Видит праздник ещё до того, как включили свет. Павел создаёт атмосферу, в которой даже стул — реквизит, а пауза — часть сценария.
+          .team__slider_card.swiper-slide
+            +img-lazy("team__slider_card_img", "assets/images/teamAbout/team2.webp", "")
+            .team__slider_card_chips Актер
+            .team__slider_card_text
+              h3 Дима
+              p Если он в образе — не отличить от оригинала. Умеет быть и добрым сумасшедшим, и строгим судьёй, и дерзким пиратом.
+          .team__slider_card.swiper-slide
+            +img-lazy("team__slider_card_img", "assets/images/teamAbout/team3.webp", "")
+            .team__slider_card_chips Ведущая
+            .team__slider_card_text
+              h3 Элина
+              p Заводит зал быстрее, чем диджей на рейве. Улыбнётся — и все расслабились. Заговорит — и взрослые включаются, как дети.
+          .team__slider_card.swiper-slide
+            +img-lazy("team__slider_card_img", "assets/images/teamAbout/team4.webp", "")
+            .team__slider_card_chips Актер
+            .team__slider_card_text
+              h3 Дима
+              p Харизма на максималках. Его энергия поднимает даже скептиков со стульев.
+      .team__cta
+        span.team__cta_arrow
+          svg.arrow.observe(id="icon" viewBox="0 0 223 61" fill="none" xmlns="http://www.w3.org/2000/svg")
+            path(d="M221.366 9.95265C199.362 22.6448 128.379 5.12032 128.379 5.12032C115.964 0.80614 109.157 0.61971 105.038 3.32544C93.8077 10.7031 117.576 28.2532 121.542 32.7932C131.739 44.4666 131.775 55.3761 105.769 56.9108C77.7159 58.5662 42.4747 55.312 17.6755 48.8096C11.1149 47.0893 -7.1875 48.02 7.52275 44.6924C12.8044 43.4977 36.5829 36.5792 19.7397 41.9121C18.2388 42.3873 0.876117 45.9583 0.998862 46.5009C1.29597 47.8143 10.2044 51.0169 11.7836 52.5188C14.5207 55.122 17.3448 56.5035 18.1269 59.9608" stroke="url(#paint0_linear_81_1246)" stroke-width="2" stroke-linecap="round")
+            defs
+              linearGradient(id="paint0_linear_81_1246" x1="226.052" y1="30.6693" x2="127.948" y2="38.3475" gradientUnits="userSpaceOnUse")
+                stop(stop-color="#A598EA")
+                stop(offset="1" stop-color="#7560DF")
+        a.team__cta_btn.btn.big-md.secondary(href="#popup:marquiz_687e4e2d78f35d0019c97a0d")
+          +icon("team__cta_btn_icon", "assets/images/icons/prize.svg#icon")
+          | Подобрать программу и место праздника
+      +img-lazy("team__emoji emoji-4 emoji observe", "assets/images/icons/emoji/cupcake.svg#icon", "")
+      +img-lazy("team__emoji emoji-6 emoji observe", "assets/images/icons/emoji/wand.svg#icon", "")
+      +img-lazy("team__emoji emoji-7 emoji observe", "assets/images/icons/emoji/bottle.svg#icon", "")

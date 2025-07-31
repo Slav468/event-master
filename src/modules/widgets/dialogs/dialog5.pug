@@ -7,26 +7,26 @@ dialog.dialog.dialog-form(id="dialog5", aria-labelledby="dialog5-title")
         | Глянем в календарь, чтобы найти
         br
         b идеальное время для вас
-      p Готовы сделать кого-то счастливым на 100%? Начнём
+      p Пишем в Telegram или WhatsApp в течение 5 минут
+        span.footer__map_title_underline.icon-wrap
+          svg(viewBox='0 0 506 20', fill='none', xmlns='http://www.w3.org/2000/svg')
+            path(
+              d='M239.283 0.904676C133.662 2.53567 36.19 8.77182 8.92292 15.8714C-9.88194 20.6685 1.40098 21.3401 39.3241 17.5984C111.723 10.6906 269.997 5.41389 415.421 5.22201C465.568 5.22201 506.312 5.03013 505.998 4.83825C500.984 3.39914 336.441 -0.438496 297.264 0.0412083C291.309 0.0412083 265.296 0.424973 239.283 0.904676Z',
+              fill='#7560DF'
+            )
     .dialog__content
       form.form__form
         label.input.form__input
-          input(type="text" name="name" placeholder="Ваше имя" autocomplete="given-name" inputmode="text" autocapitalize="words" aria-label="Ваше имя" enterkeyhint="далее" aria-describedby="name-hint")
-          span.input__clear(role="button", tabindex="0", aria-label="Отчистить поле")
-            svg(aria-hidden="true")
-              use(href="assets/images/icons/close.svg#icon")
-        span.error(id="name-hint") Обязательное поле для заполнения
-        label.input.form__input
-          input(type="tel" name="phone" placeholder="Ваш номер телефона" autocomplete="tel" inputmode="tel" enterkeyhint="отправить" aria-describedby="name-hint")
+          input(type="text" name="social" placeholder="Ваш номер WhatsApp или Telegram" autocomplete="username" inputmode="email" aria-label="Ваше имя" enterkeyhint="Отправить" aria-describedby="name-hint")
           span.input__clear(role="button", tabindex="0", aria-label="Отчистить поле")
             svg(aria-hidden="true")
               use(href="assets/images/icons/close.svg#icon")
         span.error(id="name-hint") Обязательное поле для заполнения
         button.form__submit.btn.big-md.secondary(type="submit")
           +icon("form__submit_icon", "assets/images/icons/prize.svg#icon")
-          span Получить предложение
+          span Получить свободные даты
         span.form__policy
-          | Нажимая кнопку «Получить предложение», вы подтверждаете свое согласие
+          | Нажимая кнопку «Получить свободные даты», вы подтверждаете свое согласие
           br
           | на обработку
-          a(href="/")  Персональных данных
+          a(href="/personal.html")  Персональных данных

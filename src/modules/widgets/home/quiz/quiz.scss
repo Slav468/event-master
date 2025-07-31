@@ -50,9 +50,9 @@
   }
 
   &__content {
-    height: 84rem;
+    /* height: 84rem; */
     @include breakpoint($sm-bp) {
-      height: 63.5rem;
+      /* height: 63.5rem; */
       /* height: 75.8rem; */
     }
   }

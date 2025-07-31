@@ -20,6 +20,28 @@ block scripts
   script(defer, src='assets/js/gsap.js')
   script(defer, src='assets/js/scrollTrigger.js')
   script(defer, src='assets/js/scrollAnimations.js')
+  // Marquiz script start
+  script.
+    (function(w, d, s, o){
+    var j = d.createElement(s); j.async = true; j.src = '//script.marquiz.ru/v2.js';j.onload = function() {
+    if (document.readyState !== 'loading') Marquiz.init(o);
+    else document.addEventListener("DOMContentLoaded", function() {
+    Marquiz.init(o);
+    });
+    };
+    d.head.insertBefore(j, d.head.firstElementChild);
+    })(window, document, 'script', {
+    host: '//quiz.marquiz.ru',
+    region: 'ru',
+    id: '687deeecc49fbc001ac4145a',
+    autoOpen: false,
+    autoOpenFreq: 'once',
+    openOnExit: false,
+    disableOnMobile: false
+    }
+    );
+  // Marquiz script end
+
 
 block header
   include ./modules/widgets/header/header
@@ -51,3 +73,4 @@ block modals
   include ./modules/widgets/dialogs/dialog3
   include ./modules/widgets/dialogs/dialog4
   include ./modules/widgets/dialogs/dialogThanks
+  include ./modules/widgets/dialogs/dialogBeforeQuit

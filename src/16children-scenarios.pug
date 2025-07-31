@@ -1,7 +1,7 @@
 ---
 permalink: children-scenarios.html
 title: Шаблонная страница для детский сценариев/Форд Боярд
-order: 15
+order: 16
 ---
 extends ./modules/layouts/base
 
@@ -17,12 +17,32 @@ block scripts
   script(defer, src="https://api-maps.yandex.ru/2.1/?apikey=вашAPI-ключ&lang=ru_RU" type="text/javascript")
   script(defer, src='assets/js/swiper.js')
   script(defer, src='assets/js/sliders.js')
+  script(defer, src='assets/js/fancybox.js')
   script(defer, src='assets/js/gsap.js')
   script(defer, src='assets/js/scrollTrigger.js')
   script(defer, src='assets/js/scrollAnimations.js')
+  script.
+    (function(w, d, s, o){
+    var j = d.createElement(s); j.async = true; j.src = '//script.marquiz.ru/v2.js';j.onload = function() {
+    if (document.readyState !== 'loading') Marquiz.init(o);
+    else document.addEventListener("DOMContentLoaded", function() {
+    Marquiz.init(o);
+    });
+    };
+    d.head.insertBefore(j, d.head.firstElementChild);
+    })(window, document, 'script', {
+    host: '//quiz.marquiz.ru',
+    region: 'ru',
+    id: '687e460ee62d9e00196931b4',
+    autoOpen: false,
+    autoOpenFreq: 'once',
+    openOnExit: false,
+    disableOnMobile: false
+    }
+    );
 
 block header
-  include ./modules/widgets/header/header
+  include ./modules/widgets/children-scenarios/header/header
   include ./modules/widgets/header-mobile/header-mobile
   include ./modules/widgets/header-menu/header-menu
   include ./modules/widgets/bottom/bottom
@@ -30,25 +50,24 @@ block header
 block main
   include ./modules/widgets/children-scenarios/promo/promo
   include ./modules/widgets/children-scenarios/wow/wow
-  include ./modules/widgets/adult-holiday/quiz/quiz
+  include ./modules/widgets/children-scenarios/quiz/quiz
   include ./modules/widgets/children-scenarios/services/services
-  include ./modules/widgets/children-scenarios/scenarios/scenarios
+  include ./modules/widgets/children-holiday/when/when
   include ./modules/widgets/children-scenarios/show/show
-  include ./modules/widgets/locations/timer/timer
+  include ./modules/widgets/children-holiday/timer/timer
   include ./modules/widgets/children-scenarios/imagine/imagine
-  include ./modules/widgets/adult-holiday/locations/locations
-  include ./modules/widgets/adult-holiday/example/example
-  include ./modules/widgets/children-scenarios/media/media
-  include ./modules/widgets/adult-holiday/when/when
-  include ./modules/widgets/adult-holiday/team/team
-  include ./modules/widgets/adult-holiday/homeReviews/homeReviews
-  include ./modules/widgets/children-scenarios/tariffs/tariffs
-  include ./modules/widgets/children-scenarios/scenarios/scenarios2
+  include ./modules/widgets/children-holiday/example/example
+  include ./modules/widgets/children-scenarios/locations/locations
+  include ./modules/widgets/children-scenarios-razvod/media/media
+  include ./modules/widgets/children-scenarios/team/team
+  include ./modules/widgets/children-occasions/homeReviews/homeReviews
+  include ./modules/widgets/children-scenarios-razvod/tariffs/tariffs
+  include ./modules/widgets/children-scenarios/scenarios/scenarios
   include ./modules/widgets/home/faq/faq
-  include ./modules/widgets/adult-holiday/form/form
+  include ./modules/widgets/children-holiday/form/form
 
 block footer
-  include ./modules/widgets/footer/footer2
+  include ./modules/widgets/footer/footer
 
 block modals
   include ./modules/widgets/dialogs/dialog
@@ -58,3 +77,4 @@ block modals
   include ./modules/widgets/dialogs/dialog5
   include ./modules/widgets/dialogs/dialogThanks
   include ./modules/widgets/dialogs/dialogThanks2
+  include ./modules/widgets/dialogs/dialogBeforeQuit

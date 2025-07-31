@@ -10,14 +10,14 @@ block meta
   - var seodescription = 'Описание';
   - var seokeywords = '';
 
+block head
+  style.
+    .header__wrap {
+      color: #000 !important;
+    }
 block scripts
   script(defer, src="https://api-maps.yandex.ru/2.1/?apikey=вашAPI-ключ&lang=ru_RU" type="text/javascript")
-  script(defer, src='assets/js/swiper.js')
-  script(defer, src='assets/js/sliders.js')
-  script(defer, src='assets/js/fancybox.js')
-  script(defer, src='assets/js/gsap.js')
-  script(defer, src='assets/js/scrollTrigger.js')
-  script(defer, src='assets/js/scrollAnimations.js')
+
 
 block header
   include ./modules/widgets/header/header
@@ -39,3 +39,4 @@ block modals
   include ./modules/widgets/dialogs/dialog5
   include ./modules/widgets/dialogs/dialogThanks
   include ./modules/widgets/dialogs/dialogThanks2
+  include ./modules/widgets/dialogs/dialogBeforeQuit

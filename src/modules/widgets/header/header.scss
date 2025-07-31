@@ -17,6 +17,7 @@
     color: var(--Surface, #fff);
     background: rgba(255, 255, 255, 0.15);
     transition: background-color 0.3s ease;
+    transform: translateZ(0);
     will-change: scroll-position;
     @include breakpoint($md-bp) {
       margin: 0.8rem 1.6rem;
@@ -67,8 +68,11 @@
     margin: 0;
     padding: 0;
     list-style: none;
+    color: inherit;
 
     &_item {
+      /* color: inherit; */
+      /* filter: invert(1); */
     }
 
     &_link {
@@ -100,6 +104,8 @@
   }
 
   &__connect {
+    white-space: nowrap;
+    transition: none;
     @include breakpoint($md-bp) {
       margin-left: auto;
     }

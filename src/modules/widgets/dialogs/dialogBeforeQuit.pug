@@ -3,9 +3,9 @@ dialog#dialog-before-quit.dialog.dialog-form(aria-labelledby='dialog-before-quit
     +icon('dialog__close_icon', 'assets/images/icons/close.svg#icon')
   .dialog__content
     .dialog-img.dialog-img__left
-      +img-lazy('dialog-img__icon dialog-img__icon_heart', 'assets/images/icons/emoji/heart-fire.svg', '')
-      +img-lazy('dialog__img', 'assets/images/dialogs/dialogsLeft.png', '')
-      +img-lazy('dialog-img__icon dialog-img__icon_party', 'assets/images/icons/emoji/party.svg', '')
+      +img('dialog-img__icon dialog-img__icon_heart', 'assets/images/icons/emoji/heart-fire.svg', '')
+      +img('dialog__img', 'assets/images/dialogs/dialogsLeft.png', '')
+      +img('dialog-img__icon dialog-img__icon_party', 'assets/images/icons/emoji/party.svg', '')
     .dialog-content
       .dialog-content__text
         h2#dialog-before-quit-title
@@ -19,14 +19,14 @@ dialog#dialog-before-quit.dialog.dialog-form(aria-labelledby='dialog-before-quit
                 fill='#7560DF'
               )
       .dialog-content__links
-        button.wow__cta_btn.btn.secondary.big-md(data-dialog-open='')
+        a.wow__cta_btn.btn.secondary.big-md(href="https://t.me/eventmasterpro_info_bot?utm_source=web&utm_medium=exit_pop_up")
           +icon('wow__cta_btn_icon', 'assets/images/icons/prize.svg#icon')
           | Получить презентацию с точными ценами
         span.form__policy
           | Нажимая кнопку «Получить презентацию с точными ценами», вы подтверждаете свое согласие с условиями
           br
           | на обработку&nbsp;
-          a(href='/') Персональных данных
+          a(href='/personal.html') Персональных данных
         span.dialog-img__icon_lighting
           svg#icon.arrow.observe(
             viewBox='0 0 205 58',
@@ -50,6 +50,6 @@ dialog#dialog-before-quit.dialog.dialog-form(aria-labelledby='dialog-before-quit
                 stop(stop-color='#A598EA')
                 stop(offset='1', stop-color='#7560DF')
     .dialog-img.dialog-img__right
-      +img-lazy('dialog-img__icon dialog-img__icon_cat', 'assets/images/icons/emoji/cat-hearts.svg', '')
-      +img-lazy('dialog__img', 'assets/images/dialogs/dialogsRight.png', '')
-      +img-lazy('dialog-img__icon dialog-img__icon_gift', 'assets/images/icons/emoji/gift.svg', '')
+      +img('dialog-img__icon dialog-img__icon_cat', 'assets/images/icons/emoji/cat-hearts.svg', '')
+      +img('dialog__img', 'assets/images/dialogs/dialogsRight.png', '')
+      +img('dialog-img__icon dialog-img__icon_gift', 'assets/images/icons/gift.svg', '')

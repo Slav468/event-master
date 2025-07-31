@@ -22,12 +22,18 @@
     gap: 0.8rem;
     & .section-title__subtitle_icon {
       color: var(--clr-title-underline, #7560dfw);
+      height: 120%;
+      width: 120%;
+
+      @include breakpoint($md-bp) {
+        width: 200%;
+      }
 
       &.mob {
-        width: 158%;
-        top: 49%;
+        width: 400%;
+        top: 50%;
         left: 50%;
-        height: 114%;
+        height: 100%;
       }
     }
 
@@ -60,6 +66,7 @@
     gap: 1.6rem;
     border-radius: 2.4rem 2.4rem 2.4rem 9.2rem;
     background: var(--Back, #efefef);
+    text-decoration: none;
 
     @include breakpoint($md-bp) {
       max-width: calc(50% - 0.8rem);
@@ -171,8 +178,8 @@
       }
     }
 
-    & button {
-      margin-top: 1rem;
+    &_btn {
+      margin-top: 2rem;
     }
   }
 }

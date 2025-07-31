@@ -1,6 +1,6 @@
 .locations {
-  --clr-locations: var(--Secondary: #e8ff40);
-  --clr-title-icon: var(--Secondary: #e8ff40);
+  --clr-locations: var(--Secondary, #e8ff40);
+  --clr-title-icon: var(--Secondary, #e8ff40);
   border-radius: 3.2rem;
   background: var(--onBack-light, #3d3d3d);
   color: var(--Back, #efefef);
@@ -37,6 +37,11 @@
         width: 125%;
         top: 49%;
         color: var(--clr-title-icon, #e8ff40);
+        @include breakpoint($sm-bp) {
+          width: 330%;
+          top: 50%;
+          height: 350%;
+        }
       }
     }
   }

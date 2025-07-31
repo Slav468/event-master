@@ -1,0 +1,48 @@
+section.scenarios(id="scenarios")
+  .scenarios__wrap.wrapper
+    .scenarios__title.section-title
+      h2
+        | Другие наши популярные сценарии
+        br
+        | для детских праздников
+      .section-title__subtitle
+        +icon("section-title__subtitle_icon", "assets/images/icons/borders/border.svg#icon")
+        +icon("section-title__subtitle_icon mob", "assets/images/icons/borders/border-mob-2.svg#icon")
+        p Никаких шаблонов. Только
+          b  авторские тематики с вовлечением, актёрами, костюмами и сюжетом.
+        p Хотите экшн, командообразование или стильную вечеринку? Всё есть.
+    .scenarios__content
+      .scenarios__list
+        a.scenarios__card("/children-scenarios.html")
+          span.scenarios__card_title Я первый!
+          +img-lazy("scenarios__card_img", "assets/images/scenarios/scenary2.webp#icon", "")
+          .scenarios__card_list
+            .scenarios__card_item 🕵🏼 Энергия
+            .scenarios__card_item 🥂 Атмосфера
+            .scenarios__card_item 🤪 Веселье
+            .scenarios__card_item 🎉 Командная игра
+          +icon("scenarios__card_arrow", "assets/images/icons/arrow-long.svg#icon")
+        a.scenarios__card("/children-scenarios.html")
+          span.scenarios__card_title Мафия Форта
+          +img-lazy("scenarios__card_img", "assets/images/scenarios/scenary3.webp#icon", "")
+          .scenarios__card_list
+            .scenarios__card_item 🕵🏼 Тайна
+            .scenarios__card_item 🥂 Атмосфера
+            .scenarios__card_item 🤪 Борьба умов
+          +icon("scenarios__card_arrow", "assets/images/icons/arrow-long.svg#icon")
+        a.scenarios__card("/children-scenarios.html")
+          span.scenarios__card_title Игра в кальмара
+          +img-lazy("scenarios__card_img", "assets/images/scenarios/scenary4.webp#icon", "")
+          .scenarios__card_list
+            .scenarios__card_item 🎉 Энергия
+            .scenarios__card_item 🥂 Атмосфера
+            .scenarios__card_item 🤪 Веселье
+            .scenarios__card_item 🕵🏼 Сценарий
+          +icon("scenarios__card_arrow", "assets/images/icons/arrow-long.svg#icon")
+      .scenarios__cta
+        p Не знаете, что выбрать?
+        p Подскажите, кого хотите удивить – и мы предложим
+          b  идеи!
+        a.scenarios__cta_btn.btn.big-md(href="#popup:marquiz_687e4a6078f35d0019c97905")
+          +icon("scenaries__cta_btn_icon", "assets/images/icons/stars.svg#icon")
+          span Подобрать программу и место праздника

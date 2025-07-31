@@ -27,6 +27,7 @@
     }
     & > h2 > span {
       position: relative;
+      display: inline-block;
     }
     & .types__title_underline {
       position: absolute;
@@ -59,8 +60,10 @@
           display: none;
           @include breakpoint($sm-bp) {
             display: inline-block;
-            width: 163%;
-            margin-top: 1rem;
+            width: 140%;
+            margin-top: 0;
+            height: 280%;
+            top: 125%;
           }
         }
       }
@@ -232,14 +235,14 @@
   }
   &.children-holiday {
     & .types__title_accent_icon {
-      top: -33%;
-      left: -10%;
+      /* top: -33%;
+      left: -10%; */
       width: 121%;
       height: 182%;
 
       &.mob {
-        top: -33%;
-        left: -10%;
+        /* top: -33%;
+        left: -10%; */
         width: 121%;
         height: 290%;
       }

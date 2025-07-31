@@ -21,7 +21,6 @@
     --clr-when-text: var(--onBack, #2a2a2a);
     --clr-underline: #c0d6e1;
     background-color: transparent;
-    /* background-image: url('../images/show/show-back-dark.webp'); */
 
     & .when__back {
       position: absolute;
@@ -41,6 +40,10 @@
   &__title.section-title h2,
   &__title.section-title p {
     color: var(--clr-title, #efefef);
+  }
+
+  & .section-title__subtitle_icon.mob {
+    height: 125%;
   }
 
   &__content {
@@ -149,6 +152,9 @@
     &.emoji-2 {
       top: 8rem;
       left: 14rem;
+      @include breakpoint($md-bp) {
+        left: -1rem;
+      }
       @include breakpoint($sm-bp) {
         top: 20rem;
         left: -3rem;
@@ -158,6 +164,9 @@
     &.emoji-3 {
       top: 3rem;
       right: 14rem;
+      @include breakpoint($md-bp) {
+        right: -2rem;
+      }
       @include breakpoint($sm-bp) {
         top: 51rem;
         right: -3rem;

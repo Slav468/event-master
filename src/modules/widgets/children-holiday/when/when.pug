@@ -3,8 +3,8 @@ section.when
     .when__title.section-title
       h2 Когда у вас планируется праздник?
       .section-title__subtitle
-        +img-lazy("section-title__subtitle_icon", "assets/images/icons/borders/border-img.svg", "")
-        +img-lazy("section-title__subtitle_icon mob", "assets/images/icons/borders/border-mob.svg", "")
+        +icon("section-title__subtitle_icon", "assets/images/icons/borders/border.svg#icon")
+        +icon("section-title__subtitle_icon mob", "assets/images/icons/borders/border-mob-2.svg#icon")
         p
           | Пришлем свободные даты вам
           br.desk
@@ -18,7 +18,7 @@ section.when
             +icon("when__card_title_underline", "assets/images/icons/underline-when.svg#icon")
         .when__card_content
           +icon("when__card_arrow", "assets/images/icons/arrows/arrow-when.svg#icon")
-          button.btn.secondary.when__card_btn
+          button.btn.secondary.when__card_btn(data-dialog-open='dialog5', aria-expanded='false')
             +icon("when__card_btn_icon", "assets/images/icons/prize.svg#icon")
             span Выбрать
       .when__card
@@ -29,7 +29,7 @@ section.when
             +icon("when__card_title_underline", "assets/images/icons/underline-when.svg#icon")
         .when__card_content
           +icon("when__card_arrow", "assets/images/icons/arrows/arrow-when.svg#icon")
-          button.btn.secondary.when__card_btn
+          button.btn.secondary.when__card_btn(data-dialog-open='dialog5', aria-expanded='false')
             +icon("when__card_btn_icon", "assets/images/icons/prize.svg#icon")
             span Выбрать
       .when__card
@@ -40,7 +40,7 @@ section.when
             +icon("when__card_title_underline", "assets/images/icons/underline-when.svg#icon")
         .when__card_content
           +icon("when__card_arrow", "assets/images/icons/arrows/arrow-when.svg#icon")
-          button.btn.secondary.when__card_btn
+          button.btn.secondary.when__card_btn(data-dialog-open='dialog5', aria-expanded='false')
             +icon("when__card_btn_icon", "assets/images/icons/prize.svg#icon")
             span Выбрать
       +img-lazy("when__emoji emoji-1 emoji observe", "assets/images/icons/emoji/star.svg#icon")

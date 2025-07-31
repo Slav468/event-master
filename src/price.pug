@@ -20,9 +20,28 @@ block scripts
   script(defer, src='assets/js/gsap.js')
   script(defer, src='assets/js/scrollTrigger.js')
   script(defer, src='assets/js/scrollAnimations.js')
+  script.
+    (function(w, d, s, o){
+    var j = d.createElement(s); j.async = true; j.src = '//script.marquiz.ru/v2.js';j.onload = function() {
+    if (document.readyState !== 'loading') Marquiz.init(o);
+    else document.addEventListener("DOMContentLoaded", function() {
+    Marquiz.init(o);
+    });
+    };
+    d.head.insertBefore(j, d.head.firstElementChild);
+    })(window, document, 'script', {
+    host: '//quiz.marquiz.ru',
+    region: 'ru',
+    id: '687e37236333ad001928717f',
+    autoOpen: false,
+    autoOpenFreq: 'once',
+    openOnExit: false,
+    disableOnMobile: false
+    }
+    );
 
 block header
-  include ./modules/widgets/header/header
+  include ./modules/widgets/price/header/header
   include ./modules/widgets/header-mobile/header-mobile
   include ./modules/widgets/header-menu/header-menu
   include ./modules/widgets/bottom/bottom
@@ -31,7 +50,7 @@ block main
     include ./modules/widgets/price/promo/promo
     include ./modules/widgets/price/services/services
     include ./modules/widgets/price/price/price
-    include ./modules/widgets/home/quiz/quiz
+    include ./modules/widgets/price/quiz/quiz
     include ./modules/widgets/price/example/example
     include ./modules/widgets/home/homeReviews/homeReviews
     include ./modules/widgets/price/faq/faq
@@ -46,3 +65,6 @@ block modals
   include ./modules/widgets/dialogs/dialog3
   include ./modules/widgets/dialogs/dialog4
   include ./modules/widgets/dialogs/dialogThanks
+
+block modals
+  include ./modules/widgets/dialogs/dialogBeforeQuit

@@ -36,6 +36,7 @@
 
     &_accent {
       position: relative;
+      display: inline-block;
       color: var(--Back, #efefef) !important;
       z-index: 1;
 
@@ -56,15 +57,11 @@
         &.mob {
           display: none;
           @include breakpoint($sm-bp) {
-            @include breakpoint($sm-bp) {
-              margin-top: 1rem;
-            }
             display: inline-block;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            width: 166%;
-            height: 300%;
+            width: 180%;
+            margin-top: 0;
+            height: 280%;
+            top: 125%;
           }
         }
       }

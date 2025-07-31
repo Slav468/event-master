@@ -100,6 +100,7 @@
     border: none;
     transition: transform 300ms ease-in-out;
     cursor: pointer;
+    outline: none;
 
     &:hover {
       transform: scale(1.2);
@@ -145,7 +146,8 @@
 
   & .dialog {
     &__close {
-      z-index: 2;
+      z-index: 5;
+      outline: none;
       & svg {
         color: #ffffff;
       }
@@ -278,9 +280,26 @@
         }
         &_lighting {
           position: absolute;
-          right: -34%;
+          right: -25rem;
           bottom: 6rem;
           z-index: 2;
+          @include breakpoint(1700px) {
+            right: -30rem;
+          }
+
+          @include breakpoint($lp-bp) {
+            right: -35rem;
+          }
+
+          @include breakpoint(1280px) {
+            right: -45rem;
+          }
+
+          @include breakpoint($md-bp) {
+            right: -14rem;
+            width: 36%;
+          }
+
           @include breakpoint($sm-bp) {
             transform: rotate(-55deg);
             right: -50%;

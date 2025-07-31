@@ -24,14 +24,14 @@
       }
     }
 
-    // & .section-title__subtitle_icon {
-    //   @include breakpoint($md-bp) {
-    //     top: -100%;
-    //     width: 171%;
-    //     height: 300%;
-    //     left: -40%;
-    //   }
-    // }
+    & .section-title__subtitle_icon {
+      width: 140%;
+      height: 120%;
+      @include breakpoint($sm-bp) {
+        width: 340%;
+        height: 165%;
+      }
+    }
   }
 
   &__content {

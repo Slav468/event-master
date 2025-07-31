@@ -281,8 +281,8 @@
     }
 
     &.emoji-3 {
-      top: 82rem;
-      left: 17rem;
+      top: 77rem;
+      left: 8rem;
       @include breakpoint($md-bp) {
         top: 100rem;
         left: -1rem;
@@ -290,7 +290,7 @@
     }
 
     &.emoji-4 {
-      top: 73rem;
+      top: 36rem;
       left: 69rem;
 
       @include breakpoint($md-bp) {
@@ -301,7 +301,7 @@
     }
 
     &.emoji-5 {
-      top: 80rem;
+      top: 69rem;
       right: 11rem;
 
       @include breakpoint($md-bp) {

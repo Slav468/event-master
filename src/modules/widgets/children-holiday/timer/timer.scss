@@ -44,6 +44,7 @@
 
     &_accent {
       position: relative;
+      display: inline-block;
       color: var(--clr-title-bold, #efefef);
       z-index: 1;
 
@@ -139,6 +140,7 @@
     &.timer2 {
       bottom: -15rem;
       right: 9rem;
+      transform: rotate(0deg);
       & img {
         transform: rotate(0deg);
       }
@@ -170,6 +172,8 @@
       & .timer__countdown_time {
         top: 6rem;
         left: 15%;
+
+        transform: rotate(0deg);
         @include breakpoint($md-bp) {
           top: 2rem;
           left: 16%;

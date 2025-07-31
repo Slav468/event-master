@@ -83,8 +83,8 @@
   }
 
   &__love {
-    left: -3%;
-    top: 30%;
+    left: -5%;
+    top: 24%;
     @include breakpoint($md-bp) {
       top: 12%;
     }
@@ -110,7 +110,7 @@
   }
   &__brain {
     left: 60%;
-    top: 60%;
+    top: 55%;
     @include breakpoint($md-bp) {
       left: 90%;
       top: 31%;

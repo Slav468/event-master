@@ -9,6 +9,7 @@
   justify-content: center;
   color: var(--Surface, #fff);
   pointer-events: none;
+  z-index: 98;
 
   @include breakpoint($sm-bp) {
     top: min(75vh, 61.7rem);

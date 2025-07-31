@@ -48,6 +48,7 @@
     padding: 0.8rem 0rem 0.8rem 1.6rem;
     border-radius: 2.4rem;
     background: var(--Tertiary, #dedbee);
+    z-index: 2;
 
     @include breakpoint($sm-bp) {
       padding: 0.8rem 0.8rem 0.8rem 1.6rem;

@@ -302,7 +302,38 @@ const faqSlider = new Swiper('.faq__slider', {
   }
 });
 
-if (document.querySelector('#media-slider-1')) {
+const galleryTags = document.querySelectorAll("button.tags__link");
+const galleryItems = document.querySelectorAll(".media__section")
+
+galleryItems?.forEach((item) => {
+  if (item?.dataset?.group === galleryTags[0]?.dataset?.group) {
+    item?.classList.add('active');
+  } else {
+    item?.classList.remove('active');
+  }
+})
+
+galleryTags?.forEach((tag) => {
+  tag?.addEventListener('click', () => {
+    galleryItems?.forEach((item) => {
+      if (item?.dataset?.group === tag?.dataset?.group) {
+        item?.classList.add('active');
+      } else {
+        item?.classList.remove('active');
+      }
+    })
+
+    galleryTags?.forEach((el) => {
+      el.classList.remove('active');
+      if (el === tag) {
+        el.classList.add('active');
+      }
+    })
+  })
+})
+
+
+if (document.querySelector('.media-slider-1')) {
   // Initialize categories swiper
   const categoriesSwiper = new Swiper('#media-categories', {
     slidesPerView: 'auto',
@@ -316,7 +347,7 @@ if (document.querySelector('#media-slider-1')) {
   });
 
   // Initialize gallery swiper 1
-  const gallerySwiper1 = new Swiper('#media-slider-1', {
+  const gallerySwiper1 = new Swiper('.media-slider-1', {
     slidesPerView: 'auto',
     spaceBetween: 16,
     freeMode: true,
@@ -328,7 +359,7 @@ if (document.querySelector('#media-slider-1')) {
   });
 
   // Initialize gallery swiper 2
-  const gallerySwiper2 = new Swiper('#media-slider-2', {
+  const gallerySwiper2 = new Swiper('.media-slider-2', {
     slidesPerView: 'auto',
     spaceBetween: 16,
     freeMode: true,

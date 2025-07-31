@@ -211,3 +211,11 @@
     }
   }
 }
+
+.media__content .media__section .swiper-slide.media-slide__item {
+  display: none;
+}
+
+.media__content .media__section.active .swiper-slide.media-slide__item {
+  display: inline-block;
+}

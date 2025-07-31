@@ -1,17 +1,51 @@
 gsap.registerPlugin(ScrollTrigger)
 
-gsap.to('.header__wrap', {
-  backgroundColor: '#fff',
-  color: '#3d3d3d',
+
+gsap.fromTo('.header__wrap', {
+  backgroundColor: 'rgba(255, 255, 255, 0.15)',
+}, {
+  backgroundColor: 'rgba(255, 255, 255, 1)',
   duration: 0.5,
+  force3D: true,
   scrollTrigger: {
-    trigger: '.main', // элемент, который запускает анимацию
-    start: 'top top', // когда верх viewport достигнет верха триггера
-    end: '+=400', // через 100px прокрутки
-    scrub: true, // плавное следование за скроллом
-    markers: false // отладка (можно включить для тестирования)
+    trigger: '#main',
+    start: 'top top',
+    end: '+=400',
+    scrub: true
   }
-})
+});
+
+gsap.fromTo('.header__wrap', {
+  color: 'rgb(255, 255, 255)',
+}, {
+  color: 'rgb(61, 61, 61)',
+  duration: 0.5,
+  force3D: true,
+  scrollTrigger: {
+    trigger: '#main',
+    start: 'top top',
+    end: '+=400',
+    scrub: true
+  }
+});
+
+// gsap.fromTo('.header__wrap', {
+//   backgroundColor: 'rgba(255, 255, 255, 0.15)',
+//   // color: 'rgba(255, 255, 255, 0.15)',
+//   color: 'rgb(255, 255, 255)' // Начальное состояние: прозрачный черный
+// }, {
+//   backgroundColor: 'rgba(255, 255, 255, 1)',
+//   // color: '#ffffff',
+//   color: 'rgb(61, 61, 61)',
+//   duration: 0.5,
+//   scrollTrigger: {
+//     trigger: '.main', // элемент, который запускает анимацию
+//     start: 'top top', // когда верх viewport достигнет верха триггера
+//     end: '+=400', // через 100px прокрутки
+//     scrub: true, // плавное следование за скроллом
+//     markers: false // отладка (можно включить для тестирования)
+//   }
+// })
 
 let mm = gsap.matchMedia();
 

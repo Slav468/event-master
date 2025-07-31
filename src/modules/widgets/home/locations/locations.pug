@@ -6,10 +6,10 @@ section#locations.locations
         br
         | выбирайте место, мы всё организуем
       .section-title__subtitle
-        +img-lazy('section-title__subtitle_icon', 'assets/images/icons/borders/border-img-green.svg', '')
-        +img-lazy('section-title__subtitle_icon mob', 'assets/images/icons/borders/border-green-mob.svg', '')
+        +icon('section-title__subtitle_icon', 'assets/images/icons/borders/border-high.svg#icon')
+        +icon('section-title__subtitle_icon mob', 'assets/images/icons/borders/border-high-mob.svg#icon')
         | Локация — это как
-        b декорации к фильму.
+        b  декорации к фильму.
         |
         | Мы подстроим под сюжет,
         br
@@ -18,14 +18,14 @@ section#locations.locations
         br.mob
         |
         | у вас. Если хотите камерно —
-        b лофт.
+        b  лофт.
         br.desk-tab
         |
         | Если шумно —
-        b open air.
+        b  open air.
         |
         | Если сказочно —
-        b наш зал!
+        b  наш зал!
     .locations__content
       .locations__card
         +img-lazy('locations__card_back', 'assets/images/location/location1.webp', '')
@@ -49,7 +49,7 @@ section#locations.locations
             li
               +icon('', 'assets/images/icons/check.svg#icon')
               span Банкетный зал готов к поздравлениям, слезам счастья и радости.
-          a.locations__card_text_btn.btn.big-md.secondary(href='/adult-location-page')
+          a.locations__card_text_btn.btn.big-md.secondary(href='/location-place.html')
             +icon('locations__card_text_btn_icon', 'assets/images/icons/prize.svg#icon')
             span Выбрать повод праздника и сценарий
           span.locations__card_text_small Расскажем и покажем праздники на нашей площадке
@@ -97,7 +97,7 @@ section#locations.locations
             li
               +icon('', 'assets/images/icons/check.svg#icon')
               span А хотите — приедем туда, где уже решили.
-          a.locations__card_text_btn.btn.big-md.secondary(href='/adult-places-outdoor')
+          a.locations__card_text_btn.btn.big-md.secondary(href='/location-outdoor.html')
             +icon('locations__card_text_btn_icon', 'assets/images/icons/prize.svg#icon')
             span Выбрать повод праздника и сценарий
           span.locations__card_text_small Расскажем и покажем праздники на нашей площадке
@@ -131,8 +131,8 @@ section#locations.locations
         | Не знаете, что выбрать?
         br
         | Подскажите, кого хотите удивить – и мы предложим
-        b идеи!
-      a.locations__bottom_btn.btn.big-md(href='#quiz')
+        b  идеи!
+      a.locations__bottom_btn.btn.big-md(href='#popup:marquiz_687deeecc49fbc001ac4145a')
         +icon('locations__bottom_btn_icon', 'assets/images/icons/stars.svg#icon')
         span Подобрать программу и место праздника
       +icon('locations__bottom_arrow', 'assets/images/icons/arrows/arrow-location.svg#icon')
