@@ -81,6 +81,7 @@
     }
 
     & > p {
+      position: relative;
       color: var(--onBack, #2a2a2a);
       text-align: center;
       @include font-h6;
@@ -89,6 +90,14 @@
         color: var(--onBack-light, #3d3d3d);
         @include font-btn-link;
       }
+    }
+
+    &_underline {
+      position: absolute;
+      top: -2rem;
+      left: -2rem;
+      width: 100%;
+      height: fit-content;
     }
   }
 

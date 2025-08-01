@@ -214,8 +214,18 @@
 
 .media__content .media__section .swiper-slide.media-slide__item {
   display: none;
+  position: absolute;
 }
 
 .media__content .media__section.active .swiper-slide.media-slide__item {
   display: inline-block;
+  position: static;
+}
+
+.media__content .media__section {
+  position: absolute;
+}
+
+.media__content .media__section.active {
+  position: static;
 }
