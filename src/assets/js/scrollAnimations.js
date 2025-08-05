@@ -72,8 +72,8 @@ const inclusiveMsgs = gsap.utils.toArray('.inclusive__msg');
 const tlIphone = gsap.timeline({
   scrollTrigger: {
     trigger: ".inclusive__dialog",
-    start: "top 30%",
-    end: "bottom -20%",
+    start: "top-=25% 50%",
+    end: "bottom 80%",
     scrub: 1, // Плавное следование за скроллом
     markers: false,
     pin: false // Фиксируем контейнер во время анимации
@@ -96,8 +96,8 @@ const instMsgs = gsap.utils.toArray('.example__msg');
 const tlInst = gsap.timeline({
   scrollTrigger: {
     trigger: ".example__dialog",
-    start: "top 60%",
-    end: "bottom -20%",
+    start: "top-=20% 70%",
+    end: "bottom 20%",
     scrub: 1, // Плавное следование за скроллом
     markers: false,
     pin: false // Фиксируем контейнер во время анимации
