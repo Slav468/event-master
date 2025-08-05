@@ -7,94 +7,188 @@ section.imagine.imagine-orange
         br
         | Выберите — и
         br.mob
-        b  мы подскажем,
-          +icon("imagine__title_underline", "assets/images/icons/underline.svg#icon")
+        b мы подскажем,
+          +icon('imagine__title_underline', 'assets/images/icons/underline.svg#icon')
         br.mob
-        |  как это реализовать!
+        |
+        | как это реализовать!
     .imagine__content
       .imagine__card
         .imagine__preview.swiper
           .swiper-wrapper
-            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine21.webp", "")
-            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine22.webp", "")
-            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine23.webp", "")
+            +img-lazy('imagine__preview_img swiper-slide', 'assets/images/imagine/imagine21.webp', '')
+            +img-lazy('imagine__preview_img swiper-slide', 'assets/images/imagine/imagine22.webp', '')
+            +img-lazy('imagine__preview_img swiper-slide', 'assets/images/imagine/imagine23.webp', '')
           .swiper-scrollbar
         .imagine__idea
           span.imagine__idea_icon
-            svg#icon(viewBox="0 0 304 474", fill="none", xmlns="http://www.w3.org/2000/svg")
-              g(filter="url(#filter0_d_2004_900)")
-                path(d="M41.2821 0H276.718C283.954 0 290.893 4.55953 296.009 12.6755C301.126 20.7915 304 31.7992 304 43.277V230.01C304 260.215 300.249 290.123 292.962 318.028C285.675 345.933 274.994 371.288 261.53 392.645C248.065 414.002 232.08 430.942 214.488 442.499C196.896 454.056 178.041 460.003 159 460C139.959 460.003 121.104 454.056 103.512 442.499C85.9198 430.942 69.935 414.002 56.4703 392.645C43.0056 371.288 32.3248 345.933 25.0377 318.028C17.7506 290.123 14 260.215 14 230.01L14 43.277C14 31.7992 16.8744 20.7915 21.9907 12.6755C27.1071 4.55953 34.0464 0 41.2821 0Z", fill="white")
-                path(d="M41.2822 4.5H276.718C281.917 4.5 287.608 7.78853 292.202 15.0752C296.783 22.3424 299.5 32.4805 299.5 43.2773V230.011C299.5 259.849 295.794 289.375 288.608 316.892C281.422 344.412 270.909 369.33 257.723 390.245C244.534 411.165 228.976 427.598 212.018 438.738C195.344 449.692 177.634 455.325 159.848 455.496L159.001 455.5H158.999C140.928 455.502 122.921 449.866 105.982 438.738C89.0241 427.598 73.4663 411.165 60.2773 390.245C47.0911 369.33 36.5784 344.412 29.3916 316.892C22.206 289.375 18.5 259.849 18.5 230.011V43.2773C18.5 32.4805 21.2165 22.3424 25.7979 15.0752C30.3915 7.78853 36.0833 4.5 41.2822 4.5Z", stroke="#A598EA", stroke-width="9")
+            svg#icon(viewBox='0 0 304 474', fill='none', xmlns='http://www.w3.org/2000/svg')
+              g(filter='url(#filter0_d_2004_900)')
+                path(
+                  d='M41.2821 0H276.718C283.954 0 290.893 4.55953 296.009 12.6755C301.126 20.7915 304 31.7992 304 43.277V230.01C304 260.215 300.249 290.123 292.962 318.028C285.675 345.933 274.994 371.288 261.53 392.645C248.065 414.002 232.08 430.942 214.488 442.499C196.896 454.056 178.041 460.003 159 460C139.959 460.003 121.104 454.056 103.512 442.499C85.9198 430.942 69.935 414.002 56.4703 392.645C43.0056 371.288 32.3248 345.933 25.0377 318.028C17.7506 290.123 14 260.215 14 230.01L14 43.277C14 31.7992 16.8744 20.7915 21.9907 12.6755C27.1071 4.55953 34.0464 0 41.2821 0Z',
+                  fill='white'
+                )
+                path(
+                  d='M41.2822 4.5H276.718C281.917 4.5 287.608 7.78853 292.202 15.0752C296.783 22.3424 299.5 32.4805 299.5 43.2773V230.011C299.5 259.849 295.794 289.375 288.608 316.892C281.422 344.412 270.909 369.33 257.723 390.245C244.534 411.165 228.976 427.598 212.018 438.738C195.344 449.692 177.634 455.325 159.848 455.496L159.001 455.5H158.999C140.928 455.502 122.921 449.866 105.982 438.738C89.0241 427.598 73.4663 411.165 60.2773 390.245C47.0911 369.33 36.5784 344.412 29.3916 316.892C22.206 289.375 18.5 259.849 18.5 230.011V43.2773C18.5 32.4805 21.2165 22.3424 25.7979 15.0752C30.3915 7.78853 36.0833 4.5 41.2822 4.5Z',
+                  stroke='#A598EA',
+                  stroke-width='9'
+                )
               defs
-                filter(id="filter0_d_2004_900", x="0", y="0", width="304", height="474", filterUnits="userSpaceOnUse", color-interpolation-filters="sRGB")
-                  feflood(flood-opacity="0", result="BackgroundImageFix")
-                  fecolormatrix(in="SourceAlpha", type="matrix", values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result="hardAlpha")
-                  feoffset(dx="-14", dy="14")
-                  fecomposite(in2="hardAlpha", operator="out")
-                  fecolormatrix(type="matrix", values="0 0 0 0 0.458824 0 0 0 0 0.376471 0 0 0 0 0.87451 0 0 0 1 0")
-                  feblend(mode="normal", in2="BackgroundImageFix", result="effect1_dropShadow_2004_900")
-                  feblend(mode="normal", in="SourceGraphic", in2="effect1_dropShadow_2004_900", result="shape")
-          +icon("imagine__idea_icon mob", "assets/images/icons/imagine_card_mob.svg#icon")
-          .imagine__idea_chips Взрослые программы
+                filter#filter0_d_2004_900(
+                  x='0',
+                  y='0',
+                  width='304',
+                  height='474',
+                  filterUnits='userSpaceOnUse',
+                  color-interpolation-filters='sRGB'
+                )
+                  feflood(flood-opacity='0', result='BackgroundImageFix')
+                  fecolormatrix(
+                    in='SourceAlpha',
+                    type='matrix',
+                    values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0',
+                    result='hardAlpha'
+                  )
+                  feoffset(dx='-14', dy='14')
+                  fecomposite(in2='hardAlpha', operator='out')
+                  fecolormatrix(
+                    type='matrix',
+                    values='0 0 0 0 0.458824 0 0 0 0 0.376471 0 0 0 0 0.87451 0 0 0 1 0'
+                  )
+                  feblend(
+                    mode='normal',
+                    in2='BackgroundImageFix',
+                    result='effect1_dropShadow_2004_900'
+                  )
+                  feblend(
+                    mode='normal',
+                    in='SourceGraphic',
+                    in2='effect1_dropShadow_2004_900',
+                    result='shape'
+                  )
+          +icon('imagine__idea_icon mob', 'assets/images/icons/imagine_card_mob.svg#icon')
+          .imagine__idea_chips Детские программы
           .imagine__idea_text Таких дней рождений в жизни меньше, чем свадеб
-          a.imagine__idea_btn.btn.big-md(href="#popup:marquiz_687e36761b1592001981aacc") Посмотреть идеи
-          +icon("imagine__idea_arrow", "assets/images/icons/arrows/arrow-imagine2.svg#icon")
+          a.imagine__idea_btn.btn.big-md(href='#popup:marquiz_687e36761b1592001981aacc') Посмотреть идеи
+          +icon('imagine__idea_arrow', 'assets/images/icons/arrows/arrow-imagine2.svg#icon')
       .imagine__card.reverse
         .imagine__preview.swiper
           .swiper-wrapper
-            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine24.webp", "")
-            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine25.webp", "")
-            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine26.webp", "")
-            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine24.webp", "")
-            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine24.webp", "")
+            +img-lazy('imagine__preview_img swiper-slide', 'assets/images/imagine/imagine24.webp', '')
+            +img-lazy('imagine__preview_img swiper-slide', 'assets/images/imagine/imagine25.webp', '')
+            +img-lazy('imagine__preview_img swiper-slide', 'assets/images/imagine/imagine26.webp', '')
+            +img-lazy('imagine__preview_img swiper-slide', 'assets/images/imagine/imagine24.webp', '')
+            +img-lazy('imagine__preview_img swiper-slide', 'assets/images/imagine/imagine24.webp', '')
           .swiper-scrollbar
         .imagine__idea
           span.imagine__idea_icon
-            svg#icon(viewBox="0 0 304 474", fill="none", xmlns="http://www.w3.org/2000/svg")
-              g(filter="url(#filter0_d_2004_900)")
-                path(d="M41.2821 0H276.718C283.954 0 290.893 4.55953 296.009 12.6755C301.126 20.7915 304 31.7992 304 43.277V230.01C304 260.215 300.249 290.123 292.962 318.028C285.675 345.933 274.994 371.288 261.53 392.645C248.065 414.002 232.08 430.942 214.488 442.499C196.896 454.056 178.041 460.003 159 460C139.959 460.003 121.104 454.056 103.512 442.499C85.9198 430.942 69.935 414.002 56.4703 392.645C43.0056 371.288 32.3248 345.933 25.0377 318.028C17.7506 290.123 14 260.215 14 230.01L14 43.277C14 31.7992 16.8744 20.7915 21.9907 12.6755C27.1071 4.55953 34.0464 0 41.2821 0Z", fill="white")
-                path(d="M41.2822 4.5H276.718C281.917 4.5 287.608 7.78853 292.202 15.0752C296.783 22.3424 299.5 32.4805 299.5 43.2773V230.011C299.5 259.849 295.794 289.375 288.608 316.892C281.422 344.412 270.909 369.33 257.723 390.245C244.534 411.165 228.976 427.598 212.018 438.738C195.344 449.692 177.634 455.325 159.848 455.496L159.001 455.5H158.999C140.928 455.502 122.921 449.866 105.982 438.738C89.0241 427.598 73.4663 411.165 60.2773 390.245C47.0911 369.33 36.5784 344.412 29.3916 316.892C22.206 289.375 18.5 259.849 18.5 230.011V43.2773C18.5 32.4805 21.2165 22.3424 25.7979 15.0752C30.3915 7.78853 36.0833 4.5 41.2822 4.5Z", stroke="#A598EA", stroke-width="9")
+            svg#icon(viewBox='0 0 304 474', fill='none', xmlns='http://www.w3.org/2000/svg')
+              g(filter='url(#filter0_d_2004_900)')
+                path(
+                  d='M41.2821 0H276.718C283.954 0 290.893 4.55953 296.009 12.6755C301.126 20.7915 304 31.7992 304 43.277V230.01C304 260.215 300.249 290.123 292.962 318.028C285.675 345.933 274.994 371.288 261.53 392.645C248.065 414.002 232.08 430.942 214.488 442.499C196.896 454.056 178.041 460.003 159 460C139.959 460.003 121.104 454.056 103.512 442.499C85.9198 430.942 69.935 414.002 56.4703 392.645C43.0056 371.288 32.3248 345.933 25.0377 318.028C17.7506 290.123 14 260.215 14 230.01L14 43.277C14 31.7992 16.8744 20.7915 21.9907 12.6755C27.1071 4.55953 34.0464 0 41.2821 0Z',
+                  fill='white'
+                )
+                path(
+                  d='M41.2822 4.5H276.718C281.917 4.5 287.608 7.78853 292.202 15.0752C296.783 22.3424 299.5 32.4805 299.5 43.2773V230.011C299.5 259.849 295.794 289.375 288.608 316.892C281.422 344.412 270.909 369.33 257.723 390.245C244.534 411.165 228.976 427.598 212.018 438.738C195.344 449.692 177.634 455.325 159.848 455.496L159.001 455.5H158.999C140.928 455.502 122.921 449.866 105.982 438.738C89.0241 427.598 73.4663 411.165 60.2773 390.245C47.0911 369.33 36.5784 344.412 29.3916 316.892C22.206 289.375 18.5 259.849 18.5 230.011V43.2773C18.5 32.4805 21.2165 22.3424 25.7979 15.0752C30.3915 7.78853 36.0833 4.5 41.2822 4.5Z',
+                  stroke='#A598EA',
+                  stroke-width='9'
+                )
               defs
-                filter(id="filter0_d_2004_900", x="0", y="0", width="304", height="474", filterUnits="userSpaceOnUse", color-interpolation-filters="sRGB")
-                  feflood(flood-opacity="0", result="BackgroundImageFix")
-                  fecolormatrix(in="SourceAlpha", type="matrix", values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result="hardAlpha")
-                  feoffset(dx="-14", dy="14")
-                  fecomposite(in2="hardAlpha", operator="out")
-                  fecolormatrix(type="matrix", values="0 0 0 0 0.458824 0 0 0 0 0.376471 0 0 0 0 0.87451 0 0 0 1 0")
-                  feblend(mode="normal", in2="BackgroundImageFix", result="effect1_dropShadow_2004_900")
-                  feblend(mode="normal", in="SourceGraphic", in2="effect1_dropShadow_2004_900", result="shape")
-          +icon("imagine__idea_icon mob", "assets/images/icons/imagine_card_mob.svg#icon")
+                filter#filter0_d_2004_900(
+                  x='0',
+                  y='0',
+                  width='304',
+                  height='474',
+                  filterUnits='userSpaceOnUse',
+                  color-interpolation-filters='sRGB'
+                )
+                  feflood(flood-opacity='0', result='BackgroundImageFix')
+                  fecolormatrix(
+                    in='SourceAlpha',
+                    type='matrix',
+                    values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0',
+                    result='hardAlpha'
+                  )
+                  feoffset(dx='-14', dy='14')
+                  fecomposite(in2='hardAlpha', operator='out')
+                  fecolormatrix(
+                    type='matrix',
+                    values='0 0 0 0 0.458824 0 0 0 0 0.376471 0 0 0 0 0.87451 0 0 0 1 0'
+                  )
+                  feblend(
+                    mode='normal',
+                    in2='BackgroundImageFix',
+                    result='effect1_dropShadow_2004_900'
+                  )
+                  feblend(
+                    mode='normal',
+                    in='SourceGraphic',
+                    in2='effect1_dropShadow_2004_900',
+                    result='shape'
+                  )
+          +icon('imagine__idea_icon mob', 'assets/images/icons/imagine_card_mob.svg#icon')
           .imagine__idea_chips Взрослые программы
           .imagine__idea_text Смех до слез, бар без очередей и танцующий шеф
-          a.imagine__idea_btn.btn.big-md(href="#popup:marquiz_687e36761b1592001981aacc") Посмотреть идеи
-          +icon("imagine__idea_arrow", "assets/images/icons/arrows/arrow-imagine2.svg#icon")
+          a.imagine__idea_btn.btn.big-md(href='#popup:marquiz_687e36761b1592001981aacc') Посмотреть идеи
+          +icon('imagine__idea_arrow', 'assets/images/icons/arrows/arrow-imagine2.svg#icon')
       .imagine__card
         .imagine__preview.swiper
           .swiper-wrapper
-            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine27.webp", "")
-            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine28.webp", "")
-            +img-lazy("imagine__preview_img swiper-slide", "assets/images/imagine/imagine29.webp", "")
+            +img-lazy('imagine__preview_img swiper-slide', 'assets/images/imagine/imagine27.webp', '')
+            +img-lazy('imagine__preview_img swiper-slide', 'assets/images/imagine/imagine28.webp', '')
+            +img-lazy('imagine__preview_img swiper-slide', 'assets/images/imagine/imagine29.webp', '')
           .swiper-scrollbar
         .imagine__idea
           span.imagine__idea_icon
-            svg#icon(viewBox="0 0 304 474", fill="none", xmlns="http://www.w3.org/2000/svg")
-              g(filter="url(#filter0_d_2004_900)")
-                path(d="M41.2821 0H276.718C283.954 0 290.893 4.55953 296.009 12.6755C301.126 20.7915 304 31.7992 304 43.277V230.01C304 260.215 300.249 290.123 292.962 318.028C285.675 345.933 274.994 371.288 261.53 392.645C248.065 414.002 232.08 430.942 214.488 442.499C196.896 454.056 178.041 460.003 159 460C139.959 460.003 121.104 454.056 103.512 442.499C85.9198 430.942 69.935 414.002 56.4703 392.645C43.0056 371.288 32.3248 345.933 25.0377 318.028C17.7506 290.123 14 260.215 14 230.01L14 43.277C14 31.7992 16.8744 20.7915 21.9907 12.6755C27.1071 4.55953 34.0464 0 41.2821 0Z", fill="white")
-                path(d="M41.2822 4.5H276.718C281.917 4.5 287.608 7.78853 292.202 15.0752C296.783 22.3424 299.5 32.4805 299.5 43.2773V230.011C299.5 259.849 295.794 289.375 288.608 316.892C281.422 344.412 270.909 369.33 257.723 390.245C244.534 411.165 228.976 427.598 212.018 438.738C195.344 449.692 177.634 455.325 159.848 455.496L159.001 455.5H158.999C140.928 455.502 122.921 449.866 105.982 438.738C89.0241 427.598 73.4663 411.165 60.2773 390.245C47.0911 369.33 36.5784 344.412 29.3916 316.892C22.206 289.375 18.5 259.849 18.5 230.011V43.2773C18.5 32.4805 21.2165 22.3424 25.7979 15.0752C30.3915 7.78853 36.0833 4.5 41.2822 4.5Z", stroke="#A598EA", stroke-width="9")
+            svg#icon(viewBox='0 0 304 474', fill='none', xmlns='http://www.w3.org/2000/svg')
+              g(filter='url(#filter0_d_2004_900)')
+                path(
+                  d='M41.2821 0H276.718C283.954 0 290.893 4.55953 296.009 12.6755C301.126 20.7915 304 31.7992 304 43.277V230.01C304 260.215 300.249 290.123 292.962 318.028C285.675 345.933 274.994 371.288 261.53 392.645C248.065 414.002 232.08 430.942 214.488 442.499C196.896 454.056 178.041 460.003 159 460C139.959 460.003 121.104 454.056 103.512 442.499C85.9198 430.942 69.935 414.002 56.4703 392.645C43.0056 371.288 32.3248 345.933 25.0377 318.028C17.7506 290.123 14 260.215 14 230.01L14 43.277C14 31.7992 16.8744 20.7915 21.9907 12.6755C27.1071 4.55953 34.0464 0 41.2821 0Z',
+                  fill='white'
+                )
+                path(
+                  d='M41.2822 4.5H276.718C281.917 4.5 287.608 7.78853 292.202 15.0752C296.783 22.3424 299.5 32.4805 299.5 43.2773V230.011C299.5 259.849 295.794 289.375 288.608 316.892C281.422 344.412 270.909 369.33 257.723 390.245C244.534 411.165 228.976 427.598 212.018 438.738C195.344 449.692 177.634 455.325 159.848 455.496L159.001 455.5H158.999C140.928 455.502 122.921 449.866 105.982 438.738C89.0241 427.598 73.4663 411.165 60.2773 390.245C47.0911 369.33 36.5784 344.412 29.3916 316.892C22.206 289.375 18.5 259.849 18.5 230.011V43.2773C18.5 32.4805 21.2165 22.3424 25.7979 15.0752C30.3915 7.78853 36.0833 4.5 41.2822 4.5Z',
+                  stroke='#A598EA',
+                  stroke-width='9'
+                )
               defs
-                filter(id="filter0_d_2004_900", x="0", y="0", width="304", height="474", filterUnits="userSpaceOnUse", color-interpolation-filters="sRGB")
-                  feflood(flood-opacity="0", result="BackgroundImageFix")
-                  fecolormatrix(in="SourceAlpha", type="matrix", values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result="hardAlpha")
-                  feoffset(dx="-14", dy="14")
-                  fecomposite(in2="hardAlpha", operator="out")
-                  fecolormatrix(type="matrix", values="0 0 0 0 0.458824 0 0 0 0 0.376471 0 0 0 0 0.87451 0 0 0 1 0")
-                  feblend(mode="normal", in2="BackgroundImageFix", result="effect1_dropShadow_2004_900")
-                  feblend(mode="normal", in="SourceGraphic", in2="effect1_dropShadow_2004_900", result="shape")
-          +icon("imagine__idea_icon mob", "assets/images/icons/imagine_card_mob.svg#icon")
-          .imagine__idea_chips Взрослые программы
+                filter#filter0_d_2004_900(
+                  x='0',
+                  y='0',
+                  width='304',
+                  height='474',
+                  filterUnits='userSpaceOnUse',
+                  color-interpolation-filters='sRGB'
+                )
+                  feflood(flood-opacity='0', result='BackgroundImageFix')
+                  fecolormatrix(
+                    in='SourceAlpha',
+                    type='matrix',
+                    values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0',
+                    result='hardAlpha'
+                  )
+                  feoffset(dx='-14', dy='14')
+                  fecomposite(in2='hardAlpha', operator='out')
+                  fecolormatrix(
+                    type='matrix',
+                    values='0 0 0 0 0.458824 0 0 0 0 0.376471 0 0 0 0 0.87451 0 0 0 1 0'
+                  )
+                  feblend(
+                    mode='normal',
+                    in2='BackgroundImageFix',
+                    result='effect1_dropShadow_2004_900'
+                  )
+                  feblend(
+                    mode='normal',
+                    in='SourceGraphic',
+                    in2='effect1_dropShadow_2004_900',
+                    result='shape'
+                  )
+          +icon('imagine__idea_icon mob', 'assets/images/icons/imagine_card_mob.svg#icon')
+          .imagine__idea_chips Корпоративные программы
           .imagine__idea_text Рабочие дни проходят, а память об этом тимбилдинге – нет
-          a.imagine__idea_btn.btn.big-md(href="#popup:marquiz_687e36761b1592001981aacc") Посмотреть идеи
-          +icon("imagine__idea_arrow", "assets/images/icons/arrows/arrow-imagine2.svg#icon")
-      +img-lazy("imagine__emoji emoji-5 emoji observe", "assets/images/icons/emoji/bottle.svg", "")
-      +img-lazy("imagine__emoji emoji-6 emoji observe", "assets/images/icons/emoji/tumbler.svg", "")
-      +img-lazy("imagine__emoji emoji-7 emoji observe", "assets/images/icons/emoji/shampanglasses.svg", "")
+          a.imagine__idea_btn.btn.big-md(href='#popup:marquiz_687e36761b1592001981aacc') Посмотреть идеи
+          +icon('imagine__idea_arrow', 'assets/images/icons/arrows/arrow-imagine2.svg#icon')
+      +img-lazy('imagine__emoji emoji-5 emoji observe', 'assets/images/icons/emoji/bottle.svg', '')
+      +img-lazy('imagine__emoji emoji-6 emoji observe', 'assets/images/icons/emoji/tumbler.svg', '')
+      +img-lazy('imagine__emoji emoji-7 emoji observe', 'assets/images/icons/emoji/shampanglasses.svg', '')

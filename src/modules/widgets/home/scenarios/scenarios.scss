@@ -21,8 +21,8 @@
     flex-direction: column;
     gap: 0.8rem;
     & .section-title__subtitle_icon {
-      color: var(--clr-title-underline, #7560dfw);
-      height: 120%;
+      color: var(--clr-title-underline, #7560df);
+      // height: 120%;
       width: 120%;
 
       @include breakpoint($md-bp) {
