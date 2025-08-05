@@ -149,9 +149,16 @@
   }
 
   &__text {
+    position: relative;
+    display: inline-flex;
     max-width: 50rem;
     color: var(--onBack-light, #3d3d3d);
     @include font-h3;
+
+    & .footer__map_title_underline.icon-wrap {
+      bottom: 2rem;
+      top: auto;
+    }
   }
 
   & #map {
