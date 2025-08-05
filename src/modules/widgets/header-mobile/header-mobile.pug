@@ -1,91 +1,95 @@
-.header-m.expand(id="mobile-navigation")
+#mobile-navigation.header-m.expand
   .header-m__wrap
     nav.header-m__nav
       ul.header-m__menu
         li.header-m__menu_item
-          .header-m__menu_link.expand-opener(aria-controls="header-m-nav-children", aria-expanded="false")
+          .header-m__menu_link.expand-opener(
+            aria-controls='header-m-nav-children',
+            aria-expanded='false'
+          )
             | Праздники для детей
             +icon('header-m__menu_link_icon', 'assets/images/icons/arrow-small.svg#icon')
           .expand-wrapper
-            .header-m__menu_item_content.expand(id="header-m-nav-children")
+            #header-m-nav-children.header-m__menu_item_content.expand
               ul
                 li
-                  a(href="/children-occasions.html") День рождения
+                  a(href='/children-occasions.html') День рождения
                 li
-                  a(href="/children-occasions.html") Выпускной
+                  a(href='/children-occasions.html') Выпускной
                 li
-                  a(href="/children-occasions.html") Новый год
+                  a(href='/children-occasions.html') Новый год
                 li
-                  a(href="/children-occasions.html") Квест для школьного класса
-                li
-                  a(href="/children-scenarios-razvod.html") Все сценарии
-                li
-                  a(href="/locations.html") Места для праздников
+                  a(href='/children-occasions.html') Квест для школьного класса
         li.header-m__menu_item
-          .header-m__menu_link.expand-opener(aria-controls="header-m-nav-adults", aria-expanded="false")
+          .header-m__menu_link.expand-opener(
+            aria-controls='header-m-nav-adults',
+            aria-expanded='false'
+          )
             | Праздники для взрослых
             +icon('header-m__menu_link_icon', 'assets/images/icons/arrow-small.svg#icon')
           .expand-wrapper
-            .header-m__menu_item_content.expand(id="header-m-nav-adults")
+            #header-m-nav-adults.header-m__menu_item_content.expand
               ul
                 li
-                  a(href="/adult-occasions.html") День рождения
+                  a(href='/adult-occasions.html') День рождения
                 li
-                  a(href="/adult-occasions.html") Корпоротив
+                  a(href='/adult-occasions.html') Корпоротив
                 li
-                  a(href="/adult-occasions.html") Тимбилдинг
-                li
-                  a(href="/children-scenarios-razvod.html") Все сценарии
-                li
-                  a(href="/locations.html") Места для праздников
+                  a(href='/adult-occasions.html') Тимбилдинг
         li.header-m__menu_item
-          .header-m__menu_link.expand-opener(aria-controls="header-m-nav-price", aria-expanded="false")
+          .header-m__menu_link.expand-opener(
+            aria-controls='header-m-nav-price',
+            aria-expanded='false'
+          )
             | Сценарии и шоу
             +icon('header-m__menu_link_icon', 'assets/images/icons/arrow-small.svg#icon')
           .expand-wrapper
-            .header-m__menu_item_content.expand(id="header-m-nav-price")
+            #header-m-nav-price.header-m__menu_item_content.expand
               ul
                 li
-                  a(href="/children-scenarios.html") Форт Боярд
+                  a(href='/adult-scenarios.html') Форт Боярд
                 li
-                  a(href="/children-scenarios.html") Я первый
+                  a(href='/children-scenarios.html') Я первый
                 li
-                  a(href="/adult-scenarios.html") Мафия Форта
+                  a(href='/adult-scenarios.html') Мафия Форта
                 li
-                  a(href="/adult-scenarios.html") Казино. Город грехов
+                  a(href='/adult-scenarios.html') Казино. Город грехов
                 li
-                  a(href="/adult-scenarios.html") На ножах
+                  a(href='/adult-scenarios.html') На ножах
                 li
-                  a(href="/children-scenarios.html") Игра в кальмара
+                  a(href='/children-scenarios.html') Игра в кальмара
         li.header-m__menu_item
-          a.header-m__menu_link.link(href="/locations.html")
+          a.header-m__menu_link.link(href='/locations.html')
             | Где можно провести праздник
             +icon('header-m__menu_link_icon', 'assets/images/icons/arrow-small.svg#icon')
         li.header-m__menu_item
-          a.header-m__menu_link.link(href="/price.html")
+          a.header-m__menu_link.link(href='/price.html')
             | Цены
             +icon('header-m__menu_link_icon', 'assets/images/icons/arrow-small.svg#icon')
         li.header-m__menu_item
-          .header-m__menu_link.expand-opener(aria-controls="header-m-nav-about", aria-expanded="false")
+          .header-m__menu_link.expand-opener(
+            aria-controls='header-m-nav-about',
+            aria-expanded='false'
+          )
             | О нас
             +icon('header-m__menu_link_icon', 'assets/images/icons/arrow-small.svg#icon')
           .expand-wrapper
-            .header-m__menu_item_content.expand(id="header-m-nav-about")
+            #header-m-nav-about.header-m__menu_item_content.expand
               ul
                 li
-                  a(href="/reviews.html") Отзывы
+                  a(href='/reviews.html') Отзывы
                 li
-                  a(href="/cooperation.html") Сотрудничество
+                  a(href='/cooperation.html') Сотрудничество
                 li
-                  a(href="/contacts.html") Контакты
+                  a(href='/contacts.html') Контакты
     .header-m__info
       .header-m__social
-        a.header-m__whatsapp(href="https://whatsapp.com/")
-          +icon("header-m__whatsapp_icon", "assets/images/icons/socials/whatsapp.svg#icon")
-        a.header-m__telegram(href="https://t.me/")
-          +icon("header-m__telegram_icon", "assets/images/icons/socials/telegram.svg#icon")
+        a.header-m__whatsapp(href='https://whatsapp.com/')
+          +icon('header-m__whatsapp_icon', 'assets/images/icons/socials/whatsapp.svg#icon')
+        a.header-m__telegram(href='https://t.me/')
+          +icon('header-m__telegram_icon', 'assets/images/icons/socials/telegram.svg#icon')
       .header-m__worktime пн-пт: 09:00-18:00
-      a.header-m__phone(href="tel:+79993454455") +7 999 345 44 55
+      a.header-m__phone(href='tel:+79993454455') +7 999 345 44 55
       button.header-m__btn.btn.big-md.secondary
-        +icon("header-m__btn_icon", "assets/images/icons/prize.svg#icon")
+        +icon('header-m__btn_icon', 'assets/images/icons/prize.svg#icon')
         span Написать нам
