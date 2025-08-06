@@ -15,6 +15,7 @@
 
   @include breakpoint($sm-bp) {
     overflow: hidden;
+    border-radius: 0rem 0rem;
   }
 
   &.timer-orange {
@@ -118,14 +119,17 @@
 
   &__back_2 {
     position: absolute;
-    bottom: 0;
-    left: 0;
-    height: 120%;
+    bottom: -25%;
+    left: -15%;
+    width: 80rem;
+    height: 80rem;
+    border-radius: 50%;
+    overflow: hidden;
     @include breakpoint($sm-bp) {
-      height: 80%;
-      width: 80%;
-      right: 0;
-      bottom: -25%;
+      width: 49.3rem;
+      height: 49rem;
+      right: -30%;
+      bottom: -50%;
       left: auto;
       transform: scale(-1, 1);
     }

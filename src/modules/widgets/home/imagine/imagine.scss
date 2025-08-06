@@ -3,6 +3,8 @@
   overflow: hidden;
   border-radius: 2.4rem 2.4rem 0rem 0rem;
   background: var(--Surface, #fff);
+  position: relative;
+  z-index: 1;
 
   &.imagine-orange {
     --clr-title-underline: var(--Quaternary, #e2b275);
