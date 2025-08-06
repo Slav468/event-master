@@ -5,6 +5,8 @@
   border-radius: 3.2rem 3.2rem 0rem 0rem;
   background: var(--Surface, #fff);
   overflow: hidden;
+  position: relative;
+  z-index: 2;
 
   @include breakpoint($sm-bp) {
     padding-bottom: 3rem;
