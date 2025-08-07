@@ -301,10 +301,10 @@
 
   &__arrow {
     position: absolute;
-    width: 6.2rem;
-    height: 9.9rem;
-    left: 46rem;
-    bottom: 8rem;
+    width: 9.9rem;
+    height: 6.2rem;
+    left: 48rem;
+    bottom: 10rem;
     color: var(--onSurface, #221080);
     @include breakpoint($md-bp) {
       left: 30rem;
@@ -353,7 +353,7 @@
       width: 30rem;
       height: 30rem;
       top: 3rem;
-      right: 20rem;
+      right: -5rem;
       z-index: 2;
       overflow: hidden;
 
