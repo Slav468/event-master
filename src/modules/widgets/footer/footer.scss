@@ -12,6 +12,13 @@
 
   &.footer-orange {
     --clr-title-underline: var(--Quaternary, #e2b275);
+    & .footer__text {
+      & .footer__map_title_underline.icon-wrap {
+        & svg {
+          color: var(--Quaternary, #e2b275);
+        }
+      }
+    }
   }
 
   &__wrap {
