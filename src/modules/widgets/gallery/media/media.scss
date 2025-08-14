@@ -212,6 +212,10 @@
   }
 }
 
+.media__content {
+  overflow: hidden;
+}
+
 .media__content .media__section .swiper-slide.media-slide__item {
   display: none;
   position: absolute;
