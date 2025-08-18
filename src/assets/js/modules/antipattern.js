@@ -11,17 +11,17 @@ const startInactivityTimer = () => {
       dialogBeforeQuit?.showModal();
       sessionStorage.setItem('exitDialogShownTimer', 'true');
     } else {
-      document.removeEventListener("mousemove", startInactivityTimer);
-      document.removeEventListener("keydown", startInactivityTimer);
-      document.removeEventListener("scroll", startInactivityTimer);
+      document.removeEventListener('mousemove', startInactivityTimer);
+      document.removeEventListener('keydown', startInactivityTimer);
+      document.removeEventListener('scroll', startInactivityTimer);
     }
-  }, 30000); // 30 секунд
+  }, 1); // 30 секунд
 };
 
 // Сбрасываем таймер при активности
-document.addEventListener("mousemove", startInactivityTimer);
-document.addEventListener("keydown", startInactivityTimer);
-document.addEventListener("scroll", startInactivityTimer);
+document.addEventListener('mousemove', startInactivityTimer);
+document.addEventListener('keydown', startInactivityTimer);
+document.addEventListener('scroll', startInactivityTimer);
 
 // Запускаем таймер при загрузке страницы
 startInactivityTimer();

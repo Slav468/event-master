@@ -19,7 +19,9 @@ dialog#dialog-before-quit.dialog.dialog-form(aria-labelledby='dialog-before-quit
                 fill='#7560DF'
               )
       .dialog-content__links
-        a.wow__cta_btn.btn.secondary.big-md(href="https://t.me/eventmasterpro_info_bot?utm_source=web&utm_medium=exit_pop_up")
+        a.wow__cta_btn.btn.secondary.big-md(
+          href='https://t.me/eventmasterpro_info_bot?utm_source=web&utm_medium=exit_pop_up'
+        )
           +icon('wow__cta_btn_icon', 'assets/images/icons/prize.svg#icon')
           | Получить презентацию с точными ценами
         span.form__policy
@@ -28,11 +30,7 @@ dialog#dialog-before-quit.dialog.dialog-form(aria-labelledby='dialog-before-quit
           | на обработку&nbsp;
           a(href='/personal.html') Персональных данных
         span.dialog-img__icon_lighting
-          svg#icon.arrow.observe(
-            viewBox='0 0 205 58',
-            fill='none',
-            xmlns='http://www.w3.org/2000/svg'
-          )
+          svg#icon.arrow(viewBox='0 0 205 58', fill='none', xmlns='http://www.w3.org/2000/svg')
             path(
               d='M203.29 9.55548C183.232 21.338 118.144 5.24282 118.144 5.24282C106.752 1.27185 100.52 1.11098 96.7673 3.62181C86.5358 10.468 108.406 26.6676 112.066 30.862C121.477 41.6467 121.581 51.7419 97.7866 53.2065C72.1196 54.7863 39.8405 51.8353 17.0983 45.8606C11.0819 44.28 -5.66505 45.1724 7.77807 42.0681C12.6048 40.9535 34.325 34.5107 18.9426 39.4744C17.5719 39.9167 1.70242 43.2508 1.81832 43.7528C2.09887 44.9676 10.2741 47.9159 11.7294 49.3031C14.2518 51.7072 16.8459 52.9809 17.5844 56.1788',
               stroke='url(#paint0_linear_63_1692)',

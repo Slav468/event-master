@@ -15,14 +15,16 @@
   }
 
   &__underline {
+    display: inline-flex;
     position: relative;
     @include font-h4;
     &_icon {
       position: absolute;
-      top: 86%;
-      left: -2.5%;
-      width: 105%;
-      height: 3rem;
+      top: 70%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      height: 2rem;
       color: var(--onSurface, #221080);
     }
   }

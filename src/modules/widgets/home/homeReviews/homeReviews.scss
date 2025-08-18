@@ -2,6 +2,10 @@
   --clr-title-underline: var(--onSurface, #221080);
   overflow: hidden;
 
+  @include breakpoint($sm-bp) {
+    padding: 0;
+  }
+
   &.homeReviews-orange {
     --clr-title-underline: var(--Quaternary, #e2b275);
   }
@@ -9,12 +13,12 @@
   &__title {
     &.section-title {
       @include breakpoint($sm-bp) {
-        padding-block: 4.8rem 2.4rem;
+        padding-block: 0 3.4rem;
       }
     }
 
     & .section-title__subtitle_icon {
-      width: 70%;
+      // width: 70%;
       color: var(--clr-title-underline, #221080);
     }
   }
@@ -129,6 +133,10 @@
       gap: 2.2rem;
     }
 
+    @include breakpoint($sm-bp) {
+      padding-bottom: 4.6rem;
+    }
+
     &_title {
       display: flex;
       max-width: 65.7rem;
@@ -181,7 +189,7 @@
       }
 
       @include breakpoint($sm-bp) {
-        max-height: 29.6rem;
+        max-height: 75.6rem;
       }
 
       & .badge.badge {

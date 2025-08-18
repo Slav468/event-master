@@ -150,6 +150,7 @@
 #dialog-before-quit {
   position: relative;
   max-width: 160rem;
+  width: 92%;
   flex-direction: column;
   overflow: hidden;
 
@@ -166,6 +167,10 @@
         & svg {
           color: var(--Primary, #b06a02);
         }
+      }
+      @include breakpoint($sm-bp) {
+        right: 1.5rem;
+        top: 1.5rem;
       }
     }
 
@@ -192,7 +197,8 @@
         padding: 4.8rem 1.6rem 50% 1.6rem;
       }
       @include breakpoint($sm-bp) {
-        padding: 4.8rem 1.6rem 100% 1.6rem;
+        padding: 4.8rem 0rem 92.5% 0rem;
+        gap: 2.4rem;
       }
       &__text,
       &__links {
@@ -203,6 +209,12 @@
         gap: 1.6rem;
         @include breakpoint($sm-bp) {
           text-align: center;
+        }
+      }
+
+      &__text {
+        @include breakpoint($sm-bp) {
+          padding-inline: 1.6rem;
         }
       }
       &__underline {
@@ -276,6 +288,11 @@
             left: 7rem;
             top: -13.5rem;
           }
+          @include breakpoint($sm-bp) {
+            width: 10rem;
+            height: 10rem;
+            top: -5.5rem;
+          }
         }
         &_gift {
           transform: rotate(-5deg);
@@ -285,6 +302,14 @@
             right: auto;
             left: -6rem;
             top: 1.5rem;
+          }
+
+          @include breakpoint($sm-bp) {
+            width: 10rem;
+            height: 10rem;
+            transform: rotate(45deg);
+            left: -3rem;
+            top: 0.5rem;
           }
         }
         &_lighting {
@@ -311,9 +336,15 @@
 
           @include breakpoint($sm-bp) {
             transform: rotate(-55deg);
-            right: -50%;
+            right: -7rem;
             bottom: auto;
-            top: -18.5rem;
+            top: -11.5rem;
+            width: 50%;
+            & svg {
+              & path {
+                stroke-width: 4;
+              }
+            }
           }
         }
       }
@@ -337,7 +368,7 @@
           transform: translateX(-50%);
         }
         @include breakpoint($sm-bp) {
-          bottom: -13rem;
+          bottom: -15rem;
         }
       }
 

@@ -142,14 +142,43 @@
     }
   }
 
+  &__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__bottom {
+    &_arrow {
+      display: block;
+      width: 21rem;
+      height: 6.3rem;
+      position: absolute;
+      top: 50%;
+      right: -10rem;
+      color: var(--clr-scenarios, #bce503);
+
+      @include breakpoint($md-bp) {
+        width: 7rem;
+        height: 3rem;
+        top: auto;
+        bottom: -3.2rem;
+        right: -3.5rem;
+        transform: rotate(30deg);
+      }
+    }
+  }
+
   &__cta {
     position: relative;
+    width: fit-content;
     display: flex;
     padding: 4.8rem 0 9.2rem 0;
     flex-direction: column;
     align-items: center;
     gap: 0.4rem;
     background: var(--Surface, #fff);
+
     @include breakpoint($sm-bp) {
       padding: 4.8rem 0 0 0;
     }

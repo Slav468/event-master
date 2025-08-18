@@ -2,8 +2,7 @@
   --bg: rgba(255, 255, 255, 0.15);
   position: absolute;
   width: 100%;
-  top: min(68vh, 61.7rem);
-  top: min(68dvh, 61.7rem);
+  top: min(75dvh, 61.7rem);
   left: 0;
   display: flex;
   justify-content: center;
@@ -12,8 +11,8 @@
   z-index: 98;
 
   @include breakpoint($sm-bp) {
-    top: min(75vh, 61.7rem);
-    top: min(75dvh, 61.7rem);
+    top: auto;
+    bottom: min(15dvh, 61.7rem);
   }
 
   &__menu {

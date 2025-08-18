@@ -28,6 +28,9 @@
     & > h2 > span {
       position: relative;
       display: inline-block;
+      @include breakpoint($sm-bp) {
+        // margin-block-start: 1.6rem;
+      }
     }
     & .types__title_underline {
       position: absolute;
@@ -60,10 +63,10 @@
           display: none;
           @include breakpoint($sm-bp) {
             display: inline-block;
-            width: 140%;
-            margin-top: 0;
-            height: 280%;
-            top: 125%;
+            top: 60%;
+            // width: 140%;
+            // margin-top: 0;
+            // height: 280%;
           }
         }
       }
