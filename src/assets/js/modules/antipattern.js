@@ -15,7 +15,7 @@ const startInactivityTimer = () => {
       document.removeEventListener('keydown', startInactivityTimer);
       document.removeEventListener('scroll', startInactivityTimer);
     }
-  }, 1); // 30 секунд
+  }, 30000); // 30 секунд
 };
 
 // Сбрасываем таймер при активности
