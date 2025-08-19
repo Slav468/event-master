@@ -11,8 +11,9 @@
   z-index: 98;
 
   @include breakpoint($sm-bp) {
+    position: fixed;
     top: auto;
-    bottom: min(15dvh, 61.7rem);
+    bottom: 5vh;
   }
 
   &__menu {
@@ -35,7 +36,6 @@
     }
 
     &.mob {
-      position: fixed;
       display: none;
       will-change: scroll-position;
       z-index: 98;

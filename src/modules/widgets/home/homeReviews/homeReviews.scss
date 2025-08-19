@@ -13,13 +13,17 @@
   &__title {
     &.section-title {
       @include breakpoint($sm-bp) {
-        padding-block: 0 3.4rem;
+        padding-block: 0 1.7rem;
       }
     }
 
     & .section-title__subtitle_icon {
       // width: 70%;
       color: var(--clr-title-underline, #221080);
+
+      &.mob {
+        height: 120%;
+      }
     }
   }
 

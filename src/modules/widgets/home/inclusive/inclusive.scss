@@ -9,7 +9,13 @@
     &.inclusive__title {
       gap: 2.4rem;
       @include breakpoint($sm-bp) {
-        padding-top: 9.2rem;
+        padding-top: 5rem;
+      }
+    }
+
+    & .section-title__subtitle {
+      @include breakpoint($sm-bp) {
+        padding: 0;
       }
     }
   }
@@ -19,6 +25,7 @@
     position: relative;
     @include font-h4;
     &_icon {
+      display: inline-flex;
       position: absolute;
       top: 70%;
       left: 50%;
@@ -174,9 +181,9 @@
       @include breakpoint($sm-bp) {
         width: 9rem;
         height: 9rem;
-        top: 3.5rem;
-        right: -4.5rem;
-        transform: rotate(30deg);
+        top: 0.5rem;
+        right: -2.5rem;
+        rotate: 30deg;
       }
     }
     &.emoji-5 {

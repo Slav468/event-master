@@ -18,6 +18,12 @@
     & .section-title__subtitle_icon {
       color: var(--clr-title-underline, #221080);
     }
+
+    &.section-title {
+      @include breakpoint($sm-bp) {
+        gap: 1rem;
+      }
+    }
   }
 
   &__content {
@@ -262,8 +268,8 @@
       height: 26rem;
 
       @include breakpoint($md-bp) {
-        top: -2rem;
-        right: -6rem;
+        top: 0rem;
+        right: -4rem;
         left: auto;
         width: 15rem;
         height: 15rem;

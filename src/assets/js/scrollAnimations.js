@@ -105,8 +105,8 @@ const instMsgs = gsap.utils.toArray('.example__msg');
 const tlInst = gsap.timeline({
   scrollTrigger: {
     trigger: '.example__dialog',
-    start: 'top-=5% 50%',
-    end: 'bottom 40%',
+    start: 'top bottom',
+    end: 'bottom 80%',
     scrub: 1, // Плавное следование за скроллом
     markers: false,
     pin: false // Фиксируем контейнер во время анимации

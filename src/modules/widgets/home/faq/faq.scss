@@ -20,7 +20,8 @@
   &__title {
     &.section-title {
       @include breakpoint($sm-bp) {
-        padding-block: 3.2rem 2.4rem;
+        padding-block: 3.2rem 0rem;
+        gap: 0rem;
       }
     }
   }
@@ -28,12 +29,15 @@
   & .section-title__subtitle_icon {
     // width: 90%;
     color: var(--clr-title-underline, #221080);
+    &.mob {
+      height: 120%;
+    }
   }
 
   &__content {
     padding: 2.6rem 0 2rem 0;
     @include breakpoint($sm-bp) {
-      padding: 1.6rem 0 2rem 0;
+      padding: 1rem 0 2rem 0;
     }
   }
 
@@ -184,7 +188,9 @@
       }
 
       @include breakpoint($sm-bp) {
-        display: none;
+        left: -1rem;
+        top: 34rem;
+        z-index: 0;
       }
     }
     &.emoji-2 {

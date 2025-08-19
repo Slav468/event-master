@@ -163,8 +163,12 @@
         height: 3rem;
         top: auto;
         bottom: -3.2rem;
-        right: -3.5rem;
+        right: -2.7rem;
         transform: rotate(30deg);
+
+        & path {
+          stroke-width: 7px;
+        }
       }
     }
   }

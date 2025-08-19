@@ -28,6 +28,12 @@
         padding: 3.2rem 0 3.2rem;
         gap: 2.4rem;
       }
+
+      & .section-title__subtitle {
+        @include breakpoint($sm-bp) {
+          padding: 0;
+        }
+      }
     }
 
     & .section-title__subtitle:has(.example__title_accent_icon) {
@@ -39,6 +45,10 @@
       display: inline-block;
       color: var(--Back, #efefef) !important;
       z-index: 1;
+
+      @include breakpoint($sm-bp) {
+        margin-block-start: 1rem;
+      }
 
       &_icon {
         position: absolute;
@@ -201,7 +211,7 @@
     @include breakpoint($md-bp) {
       bottom: 12rem;
       top: auto;
-      left: 3rem;
+      left: 1rem;
     }
 
     // @include breakpoint($sm-bp) {
@@ -236,7 +246,7 @@
     @include font-btn-primary;
     &:nth-of-type(2n) {
       margin-left: 19.8rem;
-      border-radius: 1.6rem 1.6rem 1.6rem 0rem;
+      border-radius: 1.6rem 1.6rem 0rem 1.6rem;
       transform-origin: right bottom;
       @include breakpoint($md-bp) {
         margin-left: 11rem;
