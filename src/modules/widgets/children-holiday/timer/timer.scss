@@ -10,11 +10,10 @@
   gap: 1.6rem;
 
   @include breakpoint($md-bp) {
-    padding: 4.8rem 0 9.6rem;
+    padding: 4.8rem 0 10.6rem;
   }
 
   @include breakpoint($sm-bp) {
-    overflow: hidden;
     border-radius: 0rem 0rem;
   }
 
@@ -43,7 +42,7 @@
       z-index: 2;
 
       @include breakpoint($md-bp) {
-        padding: 6.4rem 2rem;
+        padding: 6.4rem 0rem;
       }
     }
 
@@ -52,6 +51,10 @@
       display: inline-block;
       color: var(--clr-title-bold, #efefef);
       z-index: 1;
+
+      @include breakpoint($sm-bp) {
+        margin-block-start: 1rem;
+      }
 
       & b {
         position: relative;
@@ -89,10 +92,11 @@
           display: none;
           @include breakpoint($sm-bp) {
             display: inline-block;
-            top: -16%;
-            left: -26%;
-            width: 153%;
-            height: 185%;
+            top: 70%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 145%;
+            height: 230%;
           }
         }
       }
@@ -141,11 +145,10 @@
     right: 1rem;
     overflow: hidden;
     z-index: 3;
+    transform: rotate(-13deg);
 
     & img {
-      width: 89%;
-      height: 89%;
-      transform: rotate(-13deg);
+      object-fit: contain;
     }
 
     &.timer2 {
@@ -232,11 +235,11 @@
     }
 
     @include breakpoint($md-bp) {
-      right: 1rem;
+      right: 2.1rem;
     }
 
     @include breakpoint($sm-bp) {
-      bottom: -13rem;
+      bottom: -14rem;
     }
 
     &_wrap {
@@ -268,7 +271,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      transform: rotate(-13deg);
+      // transform: rotate(-13deg);
 
       @include breakpoint($md-bp) {
         top: 11.5rem;
@@ -276,7 +279,7 @@
       }
 
       @include breakpoint($sm-bp) {
-        top: 9rem;
+        top: 9.4rem;
         left: 6.5rem;
       }
 
@@ -299,11 +302,22 @@
     }
   }
 
+  &__btn {
+    padding: 2rem 3.7rem;
+    & svg {
+      @include breakpoint($md-bp) {
+        width: 2.4rem;
+        height: 2.4rem;
+        max-width: none;
+      }
+    }
+  }
+
   &__arrow {
     position: absolute;
     width: 9.9rem;
     height: 6.2rem;
-    left: 48rem;
+    left: 45rem;
     bottom: 10rem;
     color: var(--onSurface, #221080);
     @include breakpoint($md-bp) {
@@ -312,8 +326,9 @@
     }
 
     @include breakpoint($sm-bp) {
-      left: 2rem;
-      bottom: 4rem;
+      left: -2rem;
+      bottom: 6rem;
+      transform: rotate(20deg);
     }
   }
 
@@ -333,8 +348,11 @@
       transform: scale(-1, 1) rotate(7deg);
 
       @include breakpoint($sm-bp) {
-        top: 33rem;
-        left: 0rem;
+        top: 0;
+        left: -3rem;
+        width: 10rem;
+        height: 10rem;
+        transform: rotate(-35deg);
       }
     }
 
@@ -344,21 +362,24 @@
       transform: rotate(13deg);
 
       @include breakpoint($sm-bp) {
-        top: -3rem;
-        right: 1rem;
+        top: -8rem;
+        right: 2rem;
+        width: 10rem;
+        height: 10rem;
+        transform: rotate(35deg);
       }
     }
 
     &.emoji-3 {
-      width: 30rem;
-      height: 30rem;
-      top: 3rem;
-      right: -5rem;
+      width: 8.3rem;
+      height: 8.3rem;
+      top: -12rem;
+      right: 34rem;
       z-index: 2;
       overflow: hidden;
 
       & img {
-        transform: rotate(30deg);
+        object-fit: contain;
       }
 
       @include breakpoint($md-bp) {
@@ -371,17 +392,25 @@
       @include breakpoint($sm-bp) {
         width: 8rem;
         height: 9rem;
-        top: -3rem;
+        top: 8rem;
         right: 1rem;
+        z-index: 0;
       }
     }
     &.emoji-4 {
+      width: 8.3rem;
+      height: 8.3rem;
       top: -14rem;
-      left: 27rem;
+      left: 33rem;
       transform: scale(-1, 1) rotate(-36.54deg);
+      & img {
+        object-fit: contain;
+      }
 
       @include breakpoint($sm-bp) {
-        display: none;
+        // display: none;
+        top: -10rem;
+        left: 1rem;
       }
     }
   }

@@ -6,7 +6,7 @@
   background: var(--Surface, #fff);
   overflow: hidden;
   position: relative;
-  z-index: 2;
+  z-index: 3;
 
   @include breakpoint($sm-bp) {
     padding-bottom: 3rem;

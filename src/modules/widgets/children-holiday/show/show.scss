@@ -18,21 +18,46 @@
     background-image: url('../images/show/show-back-dark.webp');
   }
 
+  &__wrap {
+  }
+
   &__title {
     &.show__title h2,
     &.show__title .section-title__subtitle {
       color: var(--clr-text, #3d3d3d);
 
       & b {
+        display: inline-block;
         position: relative;
         color: var(--clr-text-underline, #7560df);
         & > span {
+          display: inline-block;
           position: absolute;
           top: 90%;
           left: -10%;
           height: 100%;
           width: 125%;
         }
+      }
+
+      &_icon.mob {
+        @include breakpoint($sm-bp) {
+          width: 109%;
+        }
+      }
+    }
+
+    & .section-title__subtitle {
+      @include breakpoint($sm-bp) {
+        padding-block: 0;
+        margin-block: 8rem;
+      }
+    }
+
+    &.section-title {
+      @include breakpoint($sm-bp) {
+        padding: 0;
+        gap: 0;
       }
     }
   }

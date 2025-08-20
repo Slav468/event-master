@@ -143,9 +143,10 @@
       }
 
       @include breakpoint($sm-bp) {
-        top: -17rem;
-        left: auto;
-        right: -4rem;
+        width: 15rem;
+        height: 15rem;
+        top: -26rem;
+        left: -6rem;
       }
     }
 
@@ -156,7 +157,9 @@
         left: -1rem;
       }
       @include breakpoint($sm-bp) {
-        top: 20rem;
+        width: 10rem;
+        height: 10rem;
+        top: 28.7rem;
         left: -3rem;
       }
     }
@@ -168,7 +171,9 @@
         right: -2rem;
       }
       @include breakpoint($sm-bp) {
-        top: 51rem;
+        width: 10rem;
+        height: 10rem;
+        top: 70rem;
         right: -3rem;
       }
     }

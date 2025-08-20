@@ -54,7 +54,7 @@
       color: var(--Back, #efefef);
       z-index: 1;
       @include breakpoint($sm-bp) {
-        margin-block-start: 1rem;
+        margin-block-end: 2rem;
       }
       &_icon {
         position: absolute;
