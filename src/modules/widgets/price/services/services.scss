@@ -6,6 +6,41 @@
     --clr-title-icon: var(--Quaternary, #e2b275);
     --clr-services: var(--gradient, linear-gradient(90deg, #e2b275 0.03%, #bf834d 99.97%));
     --clr-services-text: var(--onBack, #2a2a2a);
+
+    @include breakpoint($sm-bp) {
+      & .icon-wrap.section-title__subtitle_icon.mob {
+        width: 115%;
+        height: 115%;
+      }
+
+      gap: 0;
+      padding: 2rem 0 4rem 0;
+
+      & .section-title {
+        padding: 3rem 0;
+        height: 120%;
+      }
+
+      & .services__love {
+        width: 12rem;
+        height: 12rem;
+        left: -5rem;
+      }
+
+      & .services__cocktail {
+        opacity: 1;
+      }
+
+      & .services__party {
+        width: 12rem;
+        height: 12rem;
+        opacity: 1 !important;
+        left: auto;
+        right: -4.5rem;
+        bottom: 107rem;
+        transform: scale(-1, 1) !important;
+      }
+    }
   }
 
   & .section-title {
@@ -17,7 +52,8 @@
     & .section-title__subtitle_icon {
       color: var(--clr-title-icon, #7560df);
       @include breakpoint($sm-bp) {
-        width: 110%;
+        width: 135%;
+        height: 135%;
       }
     }
   }
@@ -35,6 +71,7 @@
     gap: 0.8rem;
     flex-direction: column;
     position: relative;
+    margin-inline: 1.6rem;
   }
 
   &__icons {
@@ -57,6 +94,14 @@
       right: -7%;
       top: -4%;
     }
+    @include breakpoint($sm-bp) {
+      right: auto;
+      left: -5rem;
+      top: auto;
+      bottom: -5rem;
+      width: 15rem;
+      height: 15rem;
+    }
   }
 
   &__bottle {
@@ -65,13 +110,20 @@
     right: -5%;
     top: -8%;
     z-index: -1;
+
+    & img {
+      transform: rotate(30deg);
+    }
     @include breakpoint($md-bp) {
       right: -7%;
       top: -4%;
     }
 
-    & img {
-      transform: rotate(30deg);
+    @include breakpoint($sm-bp) {
+      right: -7rem;
+      top: -4%;
+      opacity: 1 !important;
+      z-index: 1;
     }
   }
 

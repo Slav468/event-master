@@ -1,12 +1,24 @@
-section.types.types-orange(id="types")
+section#types.types.types-orange
   .types__wrap.wrapper
     .types__title.section-title
       h2
-        span Мероприятия и праздники
+        span Мероприятия
           span.types__title_underline.icon-wrap
-            svg(viewBox="0 0 506 20" fill="none" xmlns="http://www.w3.org/2000/svg")
-              path(d="M239.283 0.904676C133.662 2.53567 36.19 8.77182 8.92292 15.8714C-9.88194 20.6685 1.40098 21.3401 39.3241 17.5984C111.723 10.6906 269.997 5.41389 415.421 5.22201C465.568 5.22201 506.312 5.03013 505.998 4.83825C500.984 3.39914 336.441 -0.438496 297.264 0.0412083C291.309 0.0412083 265.296 0.424973 239.283 0.904676Z" fill="currentcolor")
-        |  – наша специализация.
+            svg(viewBox='0 0 506 20', fill='none', xmlns='http://www.w3.org/2000/svg')
+              path(
+                d='M239.283 0.904676C133.662 2.53567 36.19 8.77182 8.92292 15.8714C-9.88194 20.6685 1.40098 21.3401 39.3241 17.5984C111.723 10.6906 269.997 5.41389 415.421 5.22201C465.568 5.22201 506.312 5.03013 505.998 4.83825C500.984 3.39914 336.441 -0.438496 297.264 0.0412083C291.309 0.0412083 265.296 0.424973 239.283 0.904676Z',
+                fill='currentcolor'
+              )
+        | &nbsp; и
+        span праздники
+          span.types__title_underline.icon-wrap
+            svg(viewBox='0 0 506 20', fill='none', xmlns='http://www.w3.org/2000/svg')
+              path(
+                d='M239.283 0.904676C133.662 2.53567 36.19 8.77182 8.92292 15.8714C-9.88194 20.6685 1.40098 21.3401 39.3241 17.5984C111.723 10.6906 269.997 5.41389 415.421 5.22201C465.568 5.22201 506.312 5.03013 505.998 4.83825C500.984 3.39914 336.441 -0.438496 297.264 0.0412083C291.309 0.0412083 265.296 0.424973 239.283 0.904676Z',
+                fill='currentcolor'
+              )
+        |
+        | – наша специализация.
         br
         | Выберите свой:
       p.section-title__subtitle
@@ -18,83 +30,86 @@ section.types.types-orange(id="types")
         .types__card_header
           h3
             | День рождения
-            +icon("types__card_header_icon", "assets/images/icons/underline-heading.svg#icon")
+            +icon('types__card_header_icon', 'assets/images/icons/underline-heading.svg#icon')
           p
             b 5 квест-шоу программ,
-            |  на нашей тематической площадке или в любом другом месте
-          a.btn(href="/adult-holiday.html") Подобрать праздник
-          +icon("types__card_arrow", "assets/images/icons/arrows/arrow-type.svg#icon")
+            |
+            | на нашей тематической площадке или в любом другом месте
+          a.btn(href='/adult-holiday.html') Подобрать праздник
+          +icon('types__card_arrow', 'assets/images/icons/arrows/arrow-type.svg#icon')
         .types__card_slider.swiper
           .swiper-wrapper
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type8.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type8.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type9.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type9.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type10.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type10.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type9.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type9.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type8.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type8.webp', '')
           .types__card_slider_controls
-            button.types__card_slider_btn.prev(aria-label="Предыдущий слайд")
-              +icon("types__card_slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+            button.types__card_slider_btn.prev(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
             .types__card_slider_pagination
-            button.types__card_slider_btn.next(aria-label="Предыдущий слайд")
-              +icon("types__card_slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+            button.types__card_slider_btn.next(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
       .types__card
         .types__card_header
           h3
             | Корпоратив
-            +icon("types__card_header_icon", "assets/images/icons/underline-heading.svg#icon")
+            +icon('types__card_header_icon', 'assets/images/icons/underline-heading.svg#icon')
           p
             b 6 квест-шоу программ,
-            |  на нашей тематической площадке или в любом другом месте
-          a.btn(href="/adult-holiday.html") Подобрать праздник
-          +icon("types__card_arrow", "assets/images/icons/arrows/arrow-type.svg#icon")
+            |
+            | на нашей тематической площадке или в любом другом месте
+          a.btn(href='/adult-holiday.html') Подобрать праздник
+          +icon('types__card_arrow', 'assets/images/icons/arrows/arrow-type.svg#icon')
         .types__card_slider.swiper
           .swiper-wrapper
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type9.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type9.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type8.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type8.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type10.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type10.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type9.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type9.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type8.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type8.webp', '')
           .types__card_slider_controls
-            button.types__card_slider_btn.prev(aria-label="Предыдущий слайд")
-              +icon("types__card_slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+            button.types__card_slider_btn.prev(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
             .types__card_slider_pagination
-            button.types__card_slider_btn.next(aria-label="Предыдущий слайд")
-              +icon("types__card_slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+            button.types__card_slider_btn.next(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
       .types__card
         .types__card_header
           h3
             | Тимбилдинг
-            +icon("types__card_header_icon", "assets/images/icons/underline-heading.svg#icon")
+            +icon('types__card_header_icon', 'assets/images/icons/underline-heading.svg#icon')
           p
             b 6 квест-шоу программ,
-            |  на нашей тематической площадке или в любом другом месте
-          a.btn(href="/adult-holiday.html") Подобрать праздник
-          +icon("types__card_arrow", "assets/images/icons/arrows/arrow-type.svg#icon")
+            |
+            | на нашей тематической площадке или в любом другом месте
+          a.btn(href='/adult-holiday.html') Подобрать праздник
+          +icon('types__card_arrow', 'assets/images/icons/arrows/arrow-type.svg#icon')
         .types__card_slider.swiper
           .swiper-wrapper
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type10.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type10.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type9.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type9.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type8.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type8.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type9.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type9.webp', '')
             .types__card_slide.swiper-slide
-              +img-lazy("types__card_slide_img", "assets/images/type/type10.webp", "")
+              +img-lazy('types__card_slide_img', 'assets/images/type/type10.webp', '')
           .types__card_slider_controls
-            button.types__card_slider_btn.prev(aria-label="Предыдущий слайд")
-              +icon("types__card_slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+            button.types__card_slider_btn.prev(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
             .types__card_slider_pagination
-            button.types__card_slider_btn.next(aria-label="Предыдущий слайд")
-              +icon("types__card_slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+            button.types__card_slider_btn.next(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')

@@ -5,6 +5,20 @@
 
   &.quiz-orange {
     --clr-quiz: var(--Quaternary, #e2b275);
+
+    background: var(--Back, #efefef);
+
+    & .quiz__underline {
+      & svg {
+        color: var(--Quaternary, #e2b275);
+      }
+    }
+  }
+
+  &__wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
   }
 
   &__title {

@@ -31,6 +31,19 @@
       background: var(--clr-when-back, #7560df);
       z-index: -1;
     }
+
+    & .when__emoji.emoji-4 {
+      @include breakpoint($sm-bp) {
+        width: 12rem;
+        height: 12rem;
+        top: -4rem;
+        left: -5rem;
+      }
+    }
+
+    @include breakpoint($sm-bp) {
+      padding-top: 0;
+    }
   }
 
   @include breakpoint($sm-bp) {

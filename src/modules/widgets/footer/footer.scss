@@ -137,11 +137,14 @@
       & b {
         position: relative;
         color: var(--clr-title-underline, #7560df);
+        display: inline-block;
       }
 
       &_underline {
         position: absolute;
-        top: 2rem;
+        display: inline-block;
+        top: auto;
+        bottom: 1.5rem;
         left: -2rem;
         width: 100%;
         height: 0.8rem;

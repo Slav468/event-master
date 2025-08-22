@@ -9,7 +9,7 @@
   z-index: 3;
 
   @include breakpoint($sm-bp) {
-    padding-bottom: 3rem;
+    padding-bottom: 8rem;
   }
 
   &.scenarios-orange {

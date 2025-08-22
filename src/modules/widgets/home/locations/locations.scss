@@ -9,6 +9,16 @@
   &.locations-orange {
     --clr-locations: var(--Quaternary, #e2b275);
     --clr-title-icon: var(--Quaternary, #e2b275);
+
+    @include breakpoint($sm-bp) {
+      border-radius: 3.2rem 3.2rem 0 0;
+    }
+
+    & .icon-wrap.section-title__subtitle_icon.mob {
+      @include breakpoint($sm-bp) {
+        width: 250%;
+      }
+    }
   }
 
   &__title {

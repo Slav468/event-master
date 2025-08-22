@@ -16,6 +16,22 @@
     --clr-text-underline: var(--Quaternary, #e2b275);
     background-color: var(--clr-show, #3d3d3d);
     background-image: url('../images/show/show-back-dark.webp');
+
+    & .section-title__subtitle {
+      margin: 3rem 0;
+    }
+
+    @include breakpoint($sm-bp) {
+      padding-bottom: 8rem;
+      border-radius: 2.4rem 2.4rem 0rem 0rem;
+      margin-top: -2.5rem;
+      position: relative;
+      z-index: 3;
+
+      & .show__card:last-of-type {
+        margin-bottom: 0;
+      }
+    }
   }
 
   &__wrap {
@@ -33,9 +49,10 @@
         & > span {
           display: inline-block;
           position: absolute;
-          top: 90%;
-          left: -10%;
-          height: 100%;
+          top: 85%;
+          left: 40%;
+          transform: translateX(-50%);
+          height: 62%;
           width: 125%;
         }
       }
@@ -59,6 +76,9 @@
         padding: 0;
         gap: 0;
       }
+    }
+
+    &_underline {
     }
   }
 

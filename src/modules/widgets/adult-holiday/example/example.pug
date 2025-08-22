@@ -4,8 +4,8 @@ section.example.example-orange
       h2
         | Примеры наших мероприятий
       p.section-title__subtitle
-        +icon("example__title_accent_icon", "assets/images/icons/borders/border-fill.svg#icon")
-        +icon("example__title_accent_icon mob", "assets/images/icons/borders/border-fill-mob.svg#icon")
+        +icon('example__title_accent_icon', 'assets/images/icons/borders/border-fill.svg#icon')
+        +icon('example__title_accent_icon mob', 'assets/images/icons/borders/border-fill-mob.svg#icon')
         | Живые фото, видео и эмоции наших героев,
         br
         | в которых легко представить свой праздник.
@@ -15,33 +15,33 @@ section.example.example-orange
           .swiper-slide
             .example__inst_slider.swiper
               .swiper-wrapper
-                +img-lazy("example__inst_slider_img swiper-slide", "assets/images/example/example2.webp", "")
-                +img-lazy("example__inst_slider_img swiper-slide", "assets/images/example/example1.webp", "")
-                +img-lazy("example__inst_slider_img swiper-slide", "assets/images/example/example1.webp", "")
-                +img-lazy("example__inst_slider_img swiper-slide", "assets/images/example/example1.webp", "")
-                +img-lazy("example__inst_slider_img swiper-slide", "assets/images/example/example1.webp", "")
-                +img-lazy("example__inst_slider_img swiper-slide", "assets/images/example/example1.webp", "")
+                +img-lazy('example__inst_slider_img swiper-slide', 'assets/images/example/example2.webp', '')
+                +img-lazy('example__inst_slider_img swiper-slide', 'assets/images/example/example1.webp', '')
+                +img-lazy('example__inst_slider_img swiper-slide', 'assets/images/example/example1.webp', '')
+                +img-lazy('example__inst_slider_img swiper-slide', 'assets/images/example/example1.webp', '')
+                +img-lazy('example__inst_slider_img swiper-slide', 'assets/images/example/example1.webp', '')
+                +img-lazy('example__inst_slider_img swiper-slide', 'assets/images/example/example1.webp', '')
               .example__inst_slider_pagination
               .example__inst_slider_name Форт Боярд
-              +icon("example__inst_slider_icon", "assets/images/icons/examples-inst.svg#icon")
+              +icon('example__inst_slider_icon', 'assets/images/icons/examples-inst.svg#icon')
           .swiper-slide
             .example__inst_slider.swiper
               .swiper-wrapper
-                +img-lazy("example__inst_slider_img swiper-slide", "assets/images/example/example1.webp", "")
-                +img-lazy("example__inst_slider_img swiper-slide", "assets/images/example/example2.webp", "")
-                +img-lazy("example__inst_slider_img swiper-slide", "assets/images/example/example2.webp", "")
+                +img-lazy('example__inst_slider_img swiper-slide', 'assets/images/example/example1.webp', '')
+                +img-lazy('example__inst_slider_img swiper-slide', 'assets/images/example/example2.webp', '')
+                +img-lazy('example__inst_slider_img swiper-slide', 'assets/images/example/example2.webp', '')
               .example__inst_slider_pagination
               .example__inst_slider_name Казино «Город Грехов»
-              +icon("example__inst_slider_icon", "assets/images/icons/examples-inst.svg#icon")
+              +icon('example__inst_slider_icon', 'assets/images/icons/examples-inst.svg#icon')
           .swiper-slide
             .example__inst_slider.swiper
               .swiper-wrapper
-                +img-lazy("example__inst_slider_img swiper-slide", "assets/images/example/example2.webp", "")
-                +img-lazy("example__inst_slider_img swiper-slide", "assets/images/example/example1.webp", "")
-                +img-lazy("example__inst_slider_img swiper-slide", "assets/images/example/example2.webp", "")
+                +img-lazy('example__inst_slider_img swiper-slide', 'assets/images/example/example2.webp', '')
+                +img-lazy('example__inst_slider_img swiper-slide', 'assets/images/example/example1.webp', '')
+                +img-lazy('example__inst_slider_img swiper-slide', 'assets/images/example/example2.webp', '')
               .example__inst_slider_pagination
               .example__inst_slider_name Форт Боярд
-              +icon("example__inst_slider_icon", "assets/images/icons/examples-inst.svg#icon")
+              +icon('example__inst_slider_icon', 'assets/images/icons/examples-inst.svg#icon')
       .example__inst_filter
       .example__dialog
         .example__dialog_wrap
@@ -53,14 +53,23 @@ section.example.example-orange
           .example__msg.msg3 15 человек. Закрытая локация. Неон. Ставки. И никакого права на ошибку.
           .example__msg.msg4 Сценарий? Только азарт, только острое, только как в кино.
           .example__msg.msg5 Расслабились даже те, кто никогда не выключается!
-          +img-lazy("example__emoji emoji-1 emoji observe", "assets/images/icons/emoji/smiling-hearts.svg#icon", "")
-          +img-lazy("example__emoji emoji-2 emoji observe", "assets/images/icons/emoji/fire.svg#icon", "")
-          +img-lazy("example__emoji emoji-3 emoji observe", "assets/images/icons/emoji/cowboy.svg#icon", "")
-          +img-lazy("example__emoji emoji-4 emoji observe", "assets/images/icons/emoji/heart-growing.svg#icon", "")
+          +img-lazy('example__emoji emoji-1 emoji observe', 'assets/images/icons/emoji/smiling-hearts.svg#icon', '')
+          +img-lazy('example__emoji emoji-2 emoji observe', 'assets/images/icons/emoji/fire.svg#icon', '')
+          +img-lazy('example__emoji emoji-3 emoji observe', 'assets/images/icons/emoji/cowboy.svg#icon', '')
+          +img-lazy('example__emoji emoji-4 emoji observe', 'assets/images/icons/emoji/heart-growing.svg#icon', '')
       .example__cta
         span.example__cta_arrow
-          svg.arrow.observe(id="icon" viewBox="0 0 103 65" fill="none" xmlns="http://www.w3.org/2000/svg")
-            path(d="M3.59898 1.93333C0.80384 12.7488 -2.25784 30.8165 19.6806 31.2962C25.8943 31.4321 35.8689 24.3859 32.2593 17.1079C27.4459 7.40274 15.2781 17.6955 13.9125 24.3638C10.315 41.9307 28.7145 57.5438 43.9717 61.7354C56.7844 65.2555 70.7379 62.0829 82.7722 57.3984C88.4174 55.201 92.2339 50.897 97.5497 48.4769C105.773 44.733 96.8398 53.7545 94.9221 58.248C91.0035 67.4294 99.5201 51.743 100.89 48.5853C103.15 43.3751 86.3258 41.922 81.1239 40.2856" stroke="currentcolor" stroke-width="2" stroke-linecap="round")
+          svg#icon.arrow.observe(
+            viewBox='0 0 103 65',
+            fill='none',
+            xmlns='http://www.w3.org/2000/svg'
+          )
+            path(
+              d='M3.59898 1.93333C0.80384 12.7488 -2.25784 30.8165 19.6806 31.2962C25.8943 31.4321 35.8689 24.3859 32.2593 17.1079C27.4459 7.40274 15.2781 17.6955 13.9125 24.3638C10.315 41.9307 28.7145 57.5438 43.9717 61.7354C56.7844 65.2555 70.7379 62.0829 82.7722 57.3984C88.4174 55.201 92.2339 50.897 97.5497 48.4769C105.773 44.733 96.8398 53.7545 94.9221 58.248C91.0035 67.4294 99.5201 51.743 100.89 48.5853C103.15 43.3751 86.3258 41.922 81.1239 40.2856',
+              stroke='currentcolor',
+              stroke-width='2',
+              stroke-linecap='round'
+            )
         button.example__cta_btn.btn.big.secondary.arrow
-          +icon("example__cta_btn_icon arrow", "assets/images/icons/arrow-long.svg#icon")
+          +icon('example__cta_btn_icon arrow', 'assets/images/icons/arrow-long.svg#icon')
           span Следующая история

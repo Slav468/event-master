@@ -10,6 +10,10 @@
     --clr-example: var(--Quaternary, #e2b275);
     --clr-title-underline: var(--Quaternary, #e2b275);
     --clr-title-text: var(--onBack-light, #3d3d3d);
+
+    & .icon-wrap.example__title_accent_icon.mob {
+      width: 200%;
+    }
   }
 
   @include breakpoint($md-bp) {

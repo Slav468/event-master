@@ -12,7 +12,7 @@ const observer = new IntersectionObserver(
   },
   {
     root: null, // наблюдает за viewport
-    rootMargin: '1000px', // расширяет область наблюдения на 1000px во всех направлениях
+    rootMargin: '200px', // расширяет область наблюдения на 200px во всех направлениях
     threshold: 0.7
   }
 );

@@ -4,6 +4,13 @@
 
   &.media-orange {
     --clr-title-underline: var(--Quaternary, #e2b275);
+    @include breakpoint($sm-bp) {
+      gap: 2.3rem;
+
+      & .section-title__subtitle_icon {
+        height: 160%;
+      }
+    }
   }
 
   & .section-title__subtitle_icon {

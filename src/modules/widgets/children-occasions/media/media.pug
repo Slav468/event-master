@@ -2,7 +2,8 @@ section.services
   .section-title.wrapper
     h2 Фото наших праздников
     +img-lazy('section-title__subtitle_icon', 'assets/images/icons/borders/border-img.svg', '')
-    +img-lazy('section-title__subtitle_icon mob', 'assets/images/icons/borders/border-mob.svg', '')
+    +icon('section-title__subtitle_icon mob', 'assets/images/icons/borders/border-mob-2.svg#icon')
+
   .media
     .media__content
       .media__categories.wrapper
@@ -10,15 +11,15 @@ section.services
         #media-categories.swiper.media-categories
           .swiper-wrapper
             .swiper-slide
-              button.tags__link.active(data-group="children-holiday") Детские праздники
+              button.tags__link.active(data-group='children-holiday') Детские праздники
             .swiper-slide
-              button.tags__link(data-group="fort-boyard") Форт Боярд
+              button.tags__link(data-group='fort-boyard') Форт Боярд
         .media-categories__control
           button.media-categories__prev(aria-label='Предыдущий слайд')
             +icon('', 'assets/images/icons/arrow.svg#icon')
           button.media-categories__next(aria-label='Следующий слайд')
             +icon('', 'assets/images/icons/arrow.svg#icon')
-      .media__section(data-group="children-holiday")
+      .media__section(data-group='children-holiday')
         .media-slider-1.swiper.media-slider
           .swiper-wrapper.media-slider__wrapper
             .swiper-slide.media-slide__item.video
@@ -55,50 +56,50 @@ section.services
                 +img-lazy('video__media', 'assets/images/gallery/slider1-3.png', 'image')
               button.video__button(aria-label='button play')
                 img(src='/assets/images/icons/play.svg', alt='image')
-      .media__section(data-group="children-holiday")
+      .media__section(data-group='children-holiday')
         .media-slider-2.swiper.media-slider
           .swiper-wrapper.media-slider__wrapper
-            .swiper-slide.media-slide__item.video(data-group="children-holiday")
+            .swiper-slide.media-slide__item.video(data-group='children-holiday')
               a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
                 +img-lazy('video__media', 'assets/images/gallery/slider2-0.png', 'image')
               button.video__button(aria-label='button play')
                 img(src='/assets/images/icons/play.svg', alt='image')
-            .swiper-slide.media-slide__item(data-group="children-holiday")
+            .swiper-slide.media-slide__item(data-group='children-holiday')
               a(
                 href='assets/images/gallery/slider2-1.png',
                 data-fancybox='children-holiday',
                 data-caption='Single image'
               )
                 img(src='/assets/images/gallery/slider2-1.png', alt='image')
-            .swiper-slide.media-slide__item(data-group="children-holiday")
+            .swiper-slide.media-slide__item(data-group='children-holiday')
               a(
                 href='assets/images/gallery/slider2-2.png',
                 data-fancybox='children-holiday',
                 data-caption='Single image'
               )
                 img(src='/assets/images/gallery/slider2-2.png', alt='image')
-            .swiper-slide.media-slide__item(data-group="children-holiday")
+            .swiper-slide.media-slide__item(data-group='children-holiday')
               a(
                 href='assets/images/gallery/slider2-1.png',
                 data-fancybox='children-holiday',
                 data-caption='Single image'
               )
                 img(src='/assets/images/gallery/slider2-1.png', alt='image')
-            .swiper-slide.media-slide__item(data-group="children-holiday")
+            .swiper-slide.media-slide__item(data-group='children-holiday')
               a(
                 href='assets/images/gallery/slider2-2.png',
                 data-fancybox='children-holiday',
                 data-caption='Single image'
               )
                 img(src='/assets/images/gallery/slider2-2.png', alt='image')
-            .swiper-slide.media-slide__item(data-group="children-holiday")
+            .swiper-slide.media-slide__item(data-group='children-holiday')
               a(
                 href='assets/images/gallery/slider2-3.png',
                 data-fancybox='children-holiday',
                 data-caption='Single image'
               )
                 img(src='/assets/images/gallery/slider2-3.png', alt='image')
-      .media__section(data-group="fort-boyard")
+      .media__section(data-group='fort-boyard')
         .media-slider-1.swiper.media-slider
           .swiper-wrapper.media-slider__wrapper
             .swiper-slide.media-slide__item.video
@@ -135,43 +136,43 @@ section.services
                 +img-lazy('video__media', 'assets/images/gallery/slider1-3.png', 'image')
               button.video__button(aria-label='button play')
                 img(src='/assets/images/icons/play.svg', alt='image')
-      .media__section(data-group="fort-boyard")
+      .media__section(data-group='fort-boyard')
         .media-slider-2.swiper.media-slider
           .swiper-wrapper.media-slider__wrapper
-            .swiper-slide.media-slide__item.video(data-group="children-holiday")
+            .swiper-slide.media-slide__item.video(data-group='children-holiday')
               a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
                 +img-lazy('video__media', 'assets/images/gallery/slider2-0.png', 'image')
               button.video__button(aria-label='button play')
                 img(src='/assets/images/icons/play.svg', alt='image')
-            .swiper-slide.media-slide__item(data-group="children-holiday")
+            .swiper-slide.media-slide__item(data-group='children-holiday')
               a(
                 href='assets/images/gallery/slider2-1.png',
                 data-fancybox='children-holiday',
                 data-caption='Single image'
               )
                 img(src='/assets/images/gallery/slider2-1.png', alt='image')
-            .swiper-slide.media-slide__item(data-group="children-holiday")
+            .swiper-slide.media-slide__item(data-group='children-holiday')
               a(
                 href='assets/images/gallery/slider2-2.png',
                 data-fancybox='children-holiday',
                 data-caption='Single image'
               )
                 img(src='/assets/images/gallery/slider2-2.png', alt='image')
-            .swiper-slide.media-slide__item(data-group="children-holiday")
+            .swiper-slide.media-slide__item(data-group='children-holiday')
               a(
                 href='assets/images/gallery/slider2-1.png',
                 data-fancybox='children-holiday',
                 data-caption='Single image'
               )
                 img(src='/assets/images/gallery/slider2-1.png', alt='image')
-            .swiper-slide.media-slide__item(data-group="children-holiday")
+            .swiper-slide.media-slide__item(data-group='children-holiday')
               a(
                 href='assets/images/gallery/slider2-2.png',
                 data-fancybox='children-holiday',
                 data-caption='Single image'
               )
                 img(src='/assets/images/gallery/slider2-2.png', alt='image')
-            .swiper-slide.media-slide__item(data-group="children-holiday")
+            .swiper-slide.media-slide__item(data-group='children-holiday')
               a(
                 href='assets/images/gallery/slider2-3.png',
                 data-fancybox='children-holiday',

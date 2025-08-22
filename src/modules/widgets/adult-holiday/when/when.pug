@@ -4,45 +4,51 @@ section.when.when-orange
     .when__title.section-title
       h2 Когда у вас планируется праздник?
       .section-title__subtitle
-        +img-lazy("section-title__subtitle_icon", "assets/images/icons/borders/border-img.svg", "")
-        +img-lazy("section-title__subtitle_icon mob", "assets/images/icons/borders/border-mob.svg", "")
+        +img-lazy('section-title__subtitle_icon', 'assets/images/icons/borders/border-img.svg', '')
+        span.section-title__subtitle_icon.mob
+          <svg id="icon" viewBox="0 0 1119 285" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M453.606 23.5332C531.8 20.302 610.149 21.4196 688.436 25.9053C750.785 29.4756 809.872 33.7111 863.047 42.4238L865.574 42.8418C969.172 60.1659 1023.13 84.3994 1051.97 112.174C1057.99 117.971 1062.15 122.568 1065.01 128.025C1067.85 133.428 1069.43 139.735 1070.18 148.983L1070.18 149.13C1069.47 174.287 1053.86 208 1004.01 224.642L1002.82 225.031C941.885 244.821 867.24 252.823 782.447 256.133C697.651 259.443 602.806 258.058 501.435 259.105C444.961 259.687 395.118 253.759 346.517 248.653C303.244 244.108 251.691 244.814 204.486 244.294C180.87 244.034 158.338 243.467 138.441 241.787C118.535 240.107 101.32 237.315 88.3154 232.629C69.8303 225.967 57.6487 215.342 49.9932 202.686C42.3296 190.016 39.1703 175.258 38.8311 160.298C38.1522 130.359 48.771 99.7875 56.8457 84.0498C60.0151 77.8725 65.147 74.202 72.3682 71.8984C79.6273 69.5828 88.9338 68.6694 100.365 67.9912C123.186 66.6374 154.218 66.2317 193.28 57.1934C267.406 40.0413 351.171 27.7652 453.606 23.5332Z" stroke="currentcolor" stroke-width="1.6"/>
+            <path d="M449.98 3.01074C534.64 -0.841284 619.469 0.490393 704.23 5.83789C772.808 10.1617 837.74 15.3045 896.019 26.0293C1007.3 46.5194 1065.69 75.1181 1097.12 107.923L1097.85 108.698C1110.39 122.001 1115.13 135.612 1117.45 151.624C1117.5 152.077 1117.56 152.542 1117.62 153.019C1119.92 171.647 1115.43 189.328 1103.51 204.816C1091.77 220.077 1072.79 233.253 1045.9 243.067L1044.62 243.532C978.641 267.124 897.822 276.664 806.018 280.609C714.209 284.555 611.519 282.904 501.764 284.152C440.62 284.845 386.656 277.78 334.035 271.693C287.183 266.275 231.365 267.115 180.256 266.495C154.686 266.185 130.292 265.509 108.75 263.507C87.1986 261.504 68.5596 258.177 54.4785 252.59C14.513 236.731 1.56963 201.929 0.833984 166.212C0.0979618 130.471 11.6085 93.9904 20.3594 75.2109C27.3323 60.2468 42.3785 51.0471 66.7646 44.8164C91.1479 38.5865 124.662 35.3757 168.29 32.2314L168.312 32.2305L168.335 32.2275C250.134 21.7471 339.063 8.0564 449.98 3.01074Z" stroke="currentcolor" stroke-width="1.6"/>
+            <path d="M453.287 12.2363C534.618 8.68061 616.11 9.91053 697.539 14.8467C763.42 18.8379 825.799 23.5836 881.786 33.4834C989.537 52.5467 1045.66 79.2136 1075.67 109.786C1087.7 122.043 1092.24 134.579 1094.47 149.326C1094.53 149.757 1094.58 150.2 1094.64 150.654C1096.85 167.824 1092.54 184.124 1081.11 198.407C1069.66 212.708 1051.03 225.031 1024.54 234.134C961.16 255.911 883.52 264.715 795.325 268.357C707.126 272 608.474 270.476 503.034 271.629C444.295 272.268 392.453 265.746 341.9 260.128C296.89 255.126 243.267 255.903 194.168 255.33C169.604 255.044 146.168 254.42 125.474 252.571C104.769 250.722 86.8641 247.651 73.3379 242.494C54.1117 235.163 41.4306 223.468 33.457 209.521C25.4751 195.56 22.1852 179.298 21.832 162.82C21.1253 129.847 32.1787 96.1862 40.582 78.8584C47.2685 65.0708 61.706 56.5781 85.1396 50.8252C108.564 45.0746 140.76 42.1114 182.673 39.209L182.694 39.208L182.716 39.2051C261.299 29.5308 346.731 16.8938 453.287 12.2363Z" stroke="currentcolor" stroke-width="1.6"/>
+          </svg>
         p
           | Пришлем свободные даты вам
           br.desk
-          |  в WhatsApp за 5 минут
+          |
+          | в WhatsApp за 5 минут
     .when__content
       .when__card
         h3.when__card_title
           | Ближайшие
           b
             | 10 дней
-            +icon("when__card_title_underline", "assets/images/icons/underline-when.svg#icon")
+            +icon('when__card_title_underline', 'assets/images/icons/underline-when.svg#icon')
         .when__card_content
-          +icon("when__card_arrow", "assets/images/icons/arrows/arrow-when.svg#icon")
+          +icon('when__card_arrow', 'assets/images/icons/arrows/arrow-when.svg#icon')
           button.btn.when__card_btn(data-dialog-open='dialog5', aria-expanded='false')
-            +icon("when__card_btn_icon", "assets/images/icons/prize.svg#icon")
+            +icon('when__card_btn_icon', 'assets/images/icons/prize.svg#icon')
             span Выбрать
       .when__card
         h3.when__card_title
           | Ближайшие
           b
             | 20 дней
-            +icon("when__card_title_underline", "assets/images/icons/underline-when.svg#icon")
+            +icon('when__card_title_underline', 'assets/images/icons/underline-when.svg#icon')
         .when__card_content
-          +icon("when__card_arrow", "assets/images/icons/arrows/arrow-when.svg#icon")
+          +icon('when__card_arrow', 'assets/images/icons/arrows/arrow-when.svg#icon')
           button.btn.when__card_btn(data-dialog-open='dialog5', aria-expanded='false')
-            +icon("when__card_btn_icon", "assets/images/icons/prize.svg#icon")
+            +icon('when__card_btn_icon', 'assets/images/icons/prize.svg#icon')
             span Выбрать
       .when__card
         h3.when__card_title
           | Ближайшие
           b
             | 30 дней
-            +icon("when__card_title_underline", "assets/images/icons/underline-when.svg#icon")
+            +icon('when__card_title_underline', 'assets/images/icons/underline-when.svg#icon')
         .when__card_content
-          +icon("when__card_arrow", "assets/images/icons/arrows/arrow-when.svg#icon")
+          +icon('when__card_arrow', 'assets/images/icons/arrows/arrow-when.svg#icon')
           button.btn.when__card_btn(data-dialog-open='dialog5', aria-expanded='false')
-            +icon("when__card_btn_icon", "assets/images/icons/prize.svg#icon")
+            +icon('when__card_btn_icon', 'assets/images/icons/prize.svg#icon')
             span Выбрать
-      +img-lazy("when__emoji emoji-3 emoji observe", "assets/images/icons/emoji/fire.svg#icon")
-      +img-lazy("when__emoji emoji-4 emoji observe", "assets/images/icons/emoji/shampanglasses.svg#icon")
+      +img-lazy('when__emoji emoji-3 emoji observe', 'assets/images/icons/emoji/fire.svg#icon')
+      +img-lazy('when__emoji emoji-4 emoji observe', 'assets/images/icons/emoji/shampanglasses.svg#icon')

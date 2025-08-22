@@ -3,19 +3,20 @@ section.faq
     .faq__title.section-title
       h2 Часто задаваемые вопросы про организацию праздников
       .section-title__subtitle
-        +img-lazy("section-title__subtitle_icon", "assets/images/icons/borders/border-img.svg", "")
-        +img-lazy("section-title__subtitle_icon mob", "assets/images/icons/borders/border-mob.svg", "")
+        +icon('section-title__subtitle_icon', 'assets/images/icons/borders/border.svg#icon')
+        +icon('section-title__subtitle_icon mob', 'assets/images/icons/borders/border-mob-2.svg#icon')
         p
           b 99% клиентов
-          |  приходят с этими вопросами. Ответим и вам — заранее.
+          |
+          | приходят с этими вопросами. Ответим и вам — заранее.
     .faq__content
       .faq__slider.swiper
         .faq__slider_controls.slider-controls
-          button.faq__slider_btn.slider-btn.prev(aria-label="Предыдущий слайд")
-            +icon("faq__slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+          button.faq__slider_btn.slider-btn.prev(aria-label='Предыдущий слайд')
+            +icon('faq__slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
           .faq__slider_pagination.slider-pagination.swiper-pagination
-          button.faq__slider_btn.slider-btn.next(aria-label="Следующий слайд")
-            +icon("faq__slider_btn_icon", "assets/images/icons/arrow.svg#icon")
+          button.faq__slider_btn.slider-btn.next(aria-label='Следующий слайд')
+            +icon('faq__slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
         .swiper-wrapper
           .faq__card.swiper-slide
             .faq__card_question
@@ -27,10 +28,10 @@ section.faq
             .faq__card_answer
               .faq__card_chips.light Ответ!
               p В будние дни от 30 тыс. рублей, в выходные – от 50 тыс.
-              button.faq__card_btn.btn.big-md(data-dialog-open="dialog1")
-                +icon("faq__card_btn_icon", "assets/images/icons/stars.svg#icon")
+              button.faq__card_btn.btn.big-md(data-dialog-open='dialog1')
+                +icon('faq__card_btn_icon', 'assets/images/icons/stars.svg#icon')
                 span Подробнее
-              +icon("faq__card_arrow", "assets/images/icons/arrows/arrow-faq.svg#icon")
+              +icon('faq__card_arrow', 'assets/images/icons/arrows/arrow-faq.svg#icon')
           .faq__card.swiper-slide
             .faq__card_question
               .faq__card_chips Вопрос?
@@ -41,10 +42,10 @@ section.faq
                 | От длительности, количества гостей
                 br
                 | и дополнительных шоу
-              button.faq__card_btn.btn.big(data-dialog-open="dialog2")
-                +icon("faq__card_btn_icon", "assets/images/icons/stars.svg#icon")
+              button.faq__card_btn.btn.big(data-dialog-open='dialog2')
+                +icon('faq__card_btn_icon', 'assets/images/icons/stars.svg#icon')
                 span Подробнее
-              +icon("faq__card_arrow", "assets/images/icons/arrows/arrow-faq.svg#icon")
+              +icon('faq__card_arrow', 'assets/images/icons/arrows/arrow-faq.svg#icon')
           .faq__card.swiper-slide.empty
           .faq__card.swiper-slide
             .faq__card_question
@@ -56,10 +57,10 @@ section.faq
                 | На нашей тематической площадке
                 br
                 | или в любом месте Москвы и области
-              button.faq__card_btn.btn.big(data-dialog-open="dialog2")
-                +icon("faq__card_btn_icon", "assets/images/icons/stars.svg#icon")
+              button.faq__card_btn.btn.big(data-dialog-open='dialog2')
+                +icon('faq__card_btn_icon', 'assets/images/icons/stars.svg#icon')
                 span Подробнее
-              +icon("faq__card_arrow", "assets/images/icons/arrows/arrow-faq.svg#icon")
+              +icon('faq__card_arrow', 'assets/images/icons/arrows/arrow-faq.svg#icon')
           .faq__card.swiper-slide.empty
           .faq__card.swiper-slide
             .faq__card_question
@@ -68,10 +69,10 @@ section.faq
             .faq__card_answer
               .faq__card_chips.light Ответ!
               p Да, закуски и напитки входят в стоимость
-              button.faq__card_btn.btn.big(data-dialog-open="dialog1")
-                +icon("faq__card_btn_icon", "assets/images/icons/stars.svg#icon")
+              button.faq__card_btn.btn.big(data-dialog-open='dialog1')
+                +icon('faq__card_btn_icon', 'assets/images/icons/stars.svg#icon')
                 span Подробнее
-              +icon("faq__card_arrow", "assets/images/icons/arrows/arrow-faq.svg#icon")
+              +icon('faq__card_arrow', 'assets/images/icons/arrows/arrow-faq.svg#icon')
           .faq__card.swiper-slide
             .faq__card_question
               .faq__card_chips Вопрос?
@@ -82,22 +83,22 @@ section.faq
                 | Это зависит от наполнения программы,
                 br
                 | но среднем, да, дороже
-              button.faq__card_btn.btn.big(data-dialog-open="dialog3")
-                +icon("faq__card_btn_icon", "assets/images/icons/stars.svg#icon")
+              button.faq__card_btn.btn.big(data-dialog-open='dialog3')
+                +icon('faq__card_btn_icon', 'assets/images/icons/stars.svg#icon')
                 span Подробнее
-              +icon("faq__card_arrow", "assets/images/icons/arrows/arrow-faq.svg#icon")
+              +icon('faq__card_arrow', 'assets/images/icons/arrows/arrow-faq.svg#icon')
           .faq__card.swiper-slide
             .faq__card_question
               .faq__card_chips Вопрос?
-              .faq__card_title Что нужно для бронирования? 
+              .faq__card_title Что нужно для бронирования?
             .faq__card_answer
               .faq__card_chips.light Ответ!
               p Только предоплат 5 000 рублей, остальная сумма – в день праздника
-              button.faq__card_btn.btn.big(data-dialog-open="dialog4")
-                +icon("faq__card_btn_icon", "assets/images/icons/stars.svg#icon")
+              button.faq__card_btn.btn.big(data-dialog-open='dialog4')
+                +icon('faq__card_btn_icon', 'assets/images/icons/stars.svg#icon')
                 span Подробнее
-              +icon("faq__card_arrow", "assets/images/icons/arrows/arrow-faq.svg#icon")
-    +img-lazy("faq__emoji emoji-1 emoji observe", "assets/images/icons/emoji/smile-symbol1.svg", "")
-    +img-lazy("faq__emoji emoji-2 emoji observe", "assets/images/icons/emoji/smile-symbol2.svg", "")
-    +img-lazy("faq__emoji emoji-3 emoji observe", "assets/images/icons/emoji/smile-symbol3.svg", "")
-    +img-lazy("faq__emoji emoji-4 emoji observe", "assets/images/icons/emoji/smile-symbol4.svg", "")
+              +icon('faq__card_arrow', 'assets/images/icons/arrows/arrow-faq.svg#icon')
+    +img-lazy('faq__emoji emoji-1 emoji observe', 'assets/images/icons/emoji/smile-symbol1.svg', '')
+    +img-lazy('faq__emoji emoji-2 emoji observe', 'assets/images/icons/emoji/smile-symbol2.svg', '')
+    +img-lazy('faq__emoji emoji-3 emoji observe', 'assets/images/icons/emoji/smile-symbol3.svg', '')
+    +img-lazy('faq__emoji emoji-4 emoji observe', 'assets/images/icons/emoji/smile-symbol4.svg', '')
