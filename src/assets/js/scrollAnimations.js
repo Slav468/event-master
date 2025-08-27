@@ -3,10 +3,10 @@ gsap.registerPlugin(ScrollTrigger);
 gsap.fromTo(
   '.header__wrap',
   {
-    backgroundColor: 'rgba(255, 255, 255, 0.15)'
+    backgroundColor: 'rgba(255, 255, 255, 1)'
   },
   {
-    backgroundColor: 'rgba(255, 255, 255, 1)',
+    backgroundColor: 'rgba(255, 255, 255, 0.8)',
     duration: 0.5,
     force3D: true,
     scrollTrigger: {
@@ -21,7 +21,7 @@ gsap.fromTo(
 gsap.fromTo(
   '.header__wrap',
   {
-    color: 'rgb(255, 255, 255)'
+    color: 'rgb(61, 61, 61)'
   },
   {
     color: 'rgb(61, 61, 61)',

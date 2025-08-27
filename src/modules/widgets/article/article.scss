@@ -1,7 +1,7 @@
 .article {
-  // & .section-title__subtitle_icon {
-  //   top: 13%;
-  // }
+  & .section-title {
+    width: 100%;
+  }
   &__content {
     display: flex;
     flex-direction: column;

@@ -1,7 +1,9 @@
 .locations {
   --clr-locations: var(--Secondary, #e8ff40);
   --clr-title-icon: var(--Secondary, #e8ff40);
-  border-radius: 3.2rem;
+  position: relative;
+  z-index: 3;
+  border-radius: 2.4rem;
   background: var(--onBack-light, #3d3d3d);
   color: var(--Back, #efefef);
   overflow: hidden;
@@ -11,7 +13,8 @@
     --clr-title-icon: var(--Quaternary, #e2b275);
 
     @include breakpoint($sm-bp) {
-      border-radius: 3.2rem 3.2rem 0 0;
+      border-radius: 2.4rem;
+      margin-top: -3rem;
     }
 
     & .icon-wrap.section-title__subtitle_icon.mob {
@@ -48,7 +51,7 @@
         top: 49%;
         color: var(--clr-title-icon, #e8ff40);
         @include breakpoint($sm-bp) {
-          width: 330%;
+          width: 360%;
           top: 50%;
           height: 350%;
         }

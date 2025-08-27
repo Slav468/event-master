@@ -7,21 +7,58 @@
   background-color: var(--Surface, #ffffff);
   overflow: hidden;
 
+  @include breakpoint($sm-bp) {
+    border-radius: 2.4rem 2.4rem 0 0;
+    overflow: hidden;
+  }
+
   &.tariffs-orange-invert {
     --clr-tariffs: var(--gradient, linear-gradient(90deg, #e2b275 0.03%, #bf834d 99.97%));
     --clr-tariffs-card: var(--gradient, linear-gradient(90deg, #e2b275 0.03%, #bf834d 99.97%));
     --clr-tariffs-card-active: var(--onBack-light, #3d3d3d);
     --clr-tariffs-msg: var(--gradient, linear-gradient(90deg, #e2b275 0.03%, #bf834d 99.97%));
     --clr-title-underline: var(--Quaternary, #e2b275);
+
+    & .section-title__subtitle_icon {
+      color: var(--Quaternary);
+    }
+
+    & .tariffs__subtitle {
+      background: var(--clr-title-underline, linear-gradient(90deg, #e2b275 0.03%, #bf834d 99.97%));
+      color: var(--Surface, #fff);
+    }
   }
+
   &__title {
     position: relative;
+    z-index: 2;
 
     &_msg {
       position: absolute;
       display: flex;
       justify-content: center;
       align-items: center;
+
+      @include breakpoint($sm-bp) {
+        position: static;
+        width: 100%;
+        transform: rotate(0deg) !important;
+        & .tariffs__title_msg_wrap {
+          width: 100%;
+          z-index: 1;
+          position: relative;
+        }
+
+        & .tariffs__title_msg_emoji.emoji-2 {
+          top: 12rem;
+          z-index: 3;
+        }
+
+        & .tariffs__title_msg_emoji.emoji-3 {
+          top: -12rem;
+          z-index: -1;
+        }
+      }
 
       & p {
         padding: 1.6rem;
@@ -72,6 +109,21 @@
     }
   }
 
+  &__subtitle {
+    width: 100%;
+    display: flex;
+    padding: 0.8rem 0;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    align-self: stretch;
+    border-radius: 1.6rem;
+    background-color: var(--Surface, #ffffff);
+    text-align: center;
+
+    @include font-primary-1;
+  }
+
   &__content {
     position: relative;
     width: 100%;
@@ -84,6 +136,8 @@
   }
 
   &__card {
+    position: relative;
+    z-index: 0;
     display: flex;
     height: 100%;
     width: 35%;

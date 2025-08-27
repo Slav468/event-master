@@ -8,16 +8,16 @@
     --clr-services-text: var(--onBack, #2a2a2a);
 
     @include breakpoint($sm-bp) {
+      gap: 0;
+      padding: 2rem 0 8rem 0;
+
       & .icon-wrap.section-title__subtitle_icon.mob {
         width: 115%;
         height: 115%;
       }
 
-      gap: 0;
-      padding: 2rem 0 4rem 0;
-
       & .section-title {
-        padding: 3rem 0;
+        padding: 5rem 0;
         height: 120%;
       }
 
@@ -71,7 +71,6 @@
     gap: 0.8rem;
     flex-direction: column;
     position: relative;
-    margin-inline: 1.6rem;
   }
 
   &__icons {
@@ -82,6 +81,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    pointer-events: none;
+    user-select: none;
   }
 
   &__cocktail {
@@ -130,7 +131,7 @@
   &__gift {
     width: 20rem;
     height: 20rem;
-    transform: rotate(36.54deg);
+    // transform: rotate(36.54deg);
     aspect-ratio: 1/1;
     right: -5%;
     top: -8%;
@@ -150,8 +151,8 @@
 
     @include breakpoint($md-bp) {
       top: 14%;
-      width: 8rem;
-      height: 8rem;
+      width: 10rem;
+      height: 10rem;
     }
   }
   &__party {
@@ -162,8 +163,8 @@
       left: -8%;
       right: auto;
       top: auto;
-      width: 8rem;
-      height: 8rem;
+      width: 10rem;
+      height: 10rem;
     }
   }
 
@@ -173,16 +174,16 @@
     @include breakpoint($md-bp) {
       right: -6%;
       bottom: 32%;
-      width: 8rem;
-      height: 8rem;
+      width: 10rem;
+      height: 10rem;
     }
   }
   &__brain {
     left: 60%;
     top: 55%;
     @include breakpoint($md-bp) {
-      width: 8rem;
-      height: 8rem;
+      width: 10rem;
+      height: 10rem;
       left: auto;
       right: -9%;
       top: 31%;

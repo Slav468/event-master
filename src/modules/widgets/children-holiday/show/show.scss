@@ -4,10 +4,23 @@
   --clr-card-pin: var(--Surface, #fff);
   --clr-text-underline: var(--Primary, #7560df);
   background-image: url('../images/show/show-back.webp');
+  background-color: var(--Back, #efefef);
+
   background-repeat: repeat-y;
   background-size: contain;
   padding-bottom: 10rem;
   overflow: hidden;
+  @include breakpoint($sm-bp) {
+    margin-top: -3rem;
+    position: relative;
+    z-index: 3;
+    border-radius: 2.4rem 2.4rem 0rem 0rem;
+
+    & .subtitle_higher {
+      width: 165% !important;
+      height: 165% !important;
+    }
+  }
 
   &.show-dark {
     --clr-show: var(--onBack-light, #3d3d3d);
@@ -24,7 +37,7 @@
     @include breakpoint($sm-bp) {
       padding-bottom: 8rem;
       border-radius: 2.4rem 2.4rem 0rem 0rem;
-      margin-top: -2.5rem;
+      margin-top: -4.3rem;
       position: relative;
       z-index: 3;
 

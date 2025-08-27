@@ -7,6 +7,11 @@
 
   &.faq-orange {
     --clr-title-underline: var(--Quaternary, #e2b275);
+    @include breakpoint($sm-bp) {
+      margin-top: -2.4rem;
+      position: relative;
+      z-index: 3;
+    }
   }
 
   @include breakpoint($sm-bp) {

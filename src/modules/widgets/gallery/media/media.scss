@@ -6,6 +6,9 @@
     --clr-title-underline: var(--Quaternary, #e2b275);
     @include breakpoint($sm-bp) {
       gap: 2.3rem;
+      position: relative;
+      z-index: 3;
+      border-radius: 2.4rem 2.4rem 0 0;
 
       & .section-title__subtitle_icon {
         height: 160%;

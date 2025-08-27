@@ -117,6 +117,7 @@
     &_sep {
       width: 1.6rem;
       height: 12.1rem;
+      margin-inline: -0.2rem;
       color: var(--clr-wow-card-sep, #7560df);
 
       @include breakpoint($sm-bp) {
@@ -126,7 +127,7 @@
       &.mob {
         display: none;
         @include breakpoint($sm-bp) {
-          margin-block: -1px;
+          margin-block: -2px;
           width: 12.1rem;
           height: 1.6rem;
           display: inline-block;
@@ -244,7 +245,7 @@
       top: -2rem;
 
       @include breakpoint($sm-bp) {
-        right: -30%;
+        right: -20%;
         top: 115%;
         transform: rotate(15deg);
       }

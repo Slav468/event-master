@@ -10,12 +10,16 @@
 
   @include breakpoint($sm-bp) {
     padding-bottom: 8rem;
+    margin-top: -2.4rem;
   }
 
   &.scenarios-orange {
     --clr-scenarios: var(--Quaternary, #e2b275);
     --clr-title-bold: var(--Quaternary, #e2b275);
     --clr-title-underline: var(--Quaternary, #e2b275);
+    @include breakpoint($sm-bp) {
+      margin-top: -3rem;
+    }
   }
 
   & .section-title__subtitle {
@@ -24,7 +28,7 @@
     gap: 0.8rem;
     & .section-title__subtitle_icon {
       color: var(--clr-title-underline, #7560df);
-      // height: 120%;
+      height: 160%;
       width: 120%;
 
       @include breakpoint($md-bp) {

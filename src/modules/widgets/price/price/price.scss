@@ -1,11 +1,10 @@
 .price {
   display: flex;
   flex-direction: column;
-  gap: 50px;
-  padding-bottom: 92px;
+  gap: 2.4rem;
+  padding-bottom: 9.2rem;
   border-radius: 3.2rem 3.2rem 0rem 0rem;
   background: var(--Surface, #fff);
-
   overflow: hidden;
 
   &__party {
@@ -25,7 +24,9 @@
 
   & .section-title {
     position: relative;
+    width: 100%;
     @include breakpoint($sm-bp) {
+      padding: 5.5rem 0;
       // overflow: hidden;
     }
 
