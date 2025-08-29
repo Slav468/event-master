@@ -4,7 +4,11 @@
   --clr-title-text: var(--Back, #efefef);
   padding-bottom: 6.2rem;
   border-radius: 3.2rem 3.2rem 0rem 0rem;
-  overflow-x: hidden;
+  overflow: hidden;
+  margin-top: -3.2rem;
+  position: relative;
+  z-index: 3;
+  background: var(--Back, #efefef);
 
   &.example-orange {
     --clr-example: var(--Quaternary, #e2b275);

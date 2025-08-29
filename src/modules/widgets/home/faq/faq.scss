@@ -4,6 +4,9 @@
   border-radius: 3.2rem 3.2rem 0rem 0rem;
   background: var(--Tertiary, #dedbee);
   overflow: hidden;
+  margin-top: -2.4rem;
+  position: relative;
+  z-index: 3;
 
   &.faq-orange {
     --clr-title-underline: var(--Quaternary, #e2b275);

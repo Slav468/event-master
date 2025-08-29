@@ -2,10 +2,15 @@
   --clr-title-icon: var(--Primary, #7560df);
   --clr-services: var(--Secondary, linear-gradient(88deg, #e8ff40 0%, #bce503 43.07%));
   --clr-services-text: var(--onSurface, #221080);
+
   &.services-orange {
     --clr-title-icon: var(--Quaternary, #e2b275);
     --clr-services: var(--gradient, linear-gradient(90deg, #e2b275 0.03%, #bf834d 99.97%));
     --clr-services-text: var(--onBack, #2a2a2a);
+
+    & .section-title {
+      width: 83%;
+    }
 
     @include breakpoint($sm-bp) {
       gap: 0;
@@ -55,6 +60,12 @@
         width: 135%;
         height: 135%;
       }
+    }
+  }
+
+  &:has(.media) {
+    .icon-wrap.section-title__subtitle_icon {
+      width: 170%;
     }
   }
 

@@ -5,6 +5,10 @@
   background: var(--Surface, #fff);
   position: relative;
   z-index: 1;
+  padding-bottom: 8rem;
+  margin-top: -3rem;
+  position: relative;
+  z-index: 3;
 
   @include breakpoint($sm-bp) {
     margin-top: -3rem;
@@ -39,6 +43,14 @@
       top: auto;
       bottom: 0rem;
       z-index: 0;
+    }
+
+    & .imagine__title_underline {
+      position: absolute;
+      bottom: -2.5rem;
+      left: 0;
+      width: 100%;
+      height: 100%;
     }
 
     @include breakpoint($sm-bp) {
@@ -135,7 +147,7 @@
           width: 7rem;
           height: 13rem;
           @include breakpoint($sm-bp) {
-            bottom: -3rem;
+            bottom: -1rem;
             width: 5rem;
             transform: rotate(30deg);
             left: 12rem;
@@ -187,15 +199,14 @@
     display: flex;
     padding: 2rem 2.4rem 1.6rem 4.4rem;
     flex-direction: column;
-    gap: 2.4rem;
+    // gap: 2.4rem;
     z-index: 1;
-    aspect-ratio: 350 / 235;
+    // aspect-ratio: 350 / 235;
 
     @include breakpoint($sm-bp) {
       width: 100%;
       max-width: 100%;
       padding: 1.6rem 2.4rem 1.6rem 1.6rem;
-      gap: 2.4rem;
       height: 24rem;
     }
 
@@ -224,8 +235,12 @@
       position: absolute;
       top: -1rem;
       left: -2rem;
-      width: 114%;
+      width: 112%;
       height: 110%;
+
+      & img {
+        object-fit: contain;
+      }
       @include breakpoint($md-bp) {
         width: 110%;
       }
@@ -247,6 +262,9 @@
 
     &_text {
       position: relative;
+      margin-bottom: 2.4rem;
+      @include breakpoint($sm-bp) {
+      }
     }
 
     &_arrow {
@@ -256,7 +274,7 @@
       width: 7rem;
       height: 13rem;
       @include breakpoint($sm-bp) {
-        bottom: -3rem;
+        bottom: -1rem;
         width: 5rem;
         transform: rotate(30deg);
         left: 12rem;

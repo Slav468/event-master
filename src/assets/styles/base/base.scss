@@ -67,10 +67,11 @@ button {
 }
 
 main {
-  /* overflow-x: hidden; */
-
   /* Имя для View Transition */
   view-transition-name: main-content;
+  @include breakpoint(1880px) {
+    overflow: hidden;
+  }
 }
 
 section {

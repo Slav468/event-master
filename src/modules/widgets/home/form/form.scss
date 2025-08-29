@@ -4,6 +4,9 @@
   padding-bottom: 0.5rem;
   border-radius: 2.4rem;
   overflow: hidden;
+  margin-top: -2.4rem;
+  position: relative;
+  z-index: 3;
 
   &__back {
     position: absolute;

@@ -6,6 +6,10 @@
   --clr-title-underline: var(--Primary, #7560df);
   background-color: var(--Surface, #ffffff);
   overflow: hidden;
+  border-radius: 2.4rem 2.4rem 0rem 0rem;
+  margin-top: -3rem;
+  position: relative;
+  z-index: 3;
 
   @include breakpoint($sm-bp) {
     border-radius: 2.4rem 2.4rem 0 0;
@@ -70,16 +74,16 @@
       }
       &.msg-1 {
         top: 3.9rem;
-        left: -15rem;
+        left: -24rem;
         transform: rotate(-6.561deg);
       }
       &.msg-2 {
         top: 16.9rem;
-        left: -11.4rem;
+        left: -13.4rem;
       }
       &.msg-3 {
         top: 13rem;
-        right: -19rem;
+        right: -28rem;
         transform: rotate(6.561deg);
       }
 

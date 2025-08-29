@@ -5,16 +5,18 @@
   --clr-text-underline: var(--Primary, #7560df);
   background-image: url('../images/show/show-back.webp');
   background-color: var(--Back, #efefef);
-
   background-repeat: repeat-y;
   background-size: contain;
   padding-bottom: 10rem;
   overflow: hidden;
+  border-radius: 2.4rem 2.4rem 0rem 0rem;
+  margin-top: -3rem;
+  position: relative;
+  z-index: 3;
+
   @include breakpoint($sm-bp) {
-    margin-top: -3rem;
     position: relative;
     z-index: 3;
-    border-radius: 2.4rem 2.4rem 0rem 0rem;
 
     & .subtitle_higher {
       width: 165% !important;
@@ -29,6 +31,10 @@
     --clr-text-underline: var(--Quaternary, #e2b275);
     background-color: var(--clr-show, #3d3d3d);
     background-image: url('../images/show/show-back-dark.webp');
+
+    & .section-title {
+      gap: 0;
+    }
 
     & .section-title__subtitle {
       margin: 3rem 0;
@@ -133,6 +139,8 @@
     }
 
     &_img {
+      border-radius: 0.8rem;
+      overflow: hidden;
       width: 100%;
       aspect-ratio: 657/338;
     }
@@ -187,6 +195,7 @@
       & .show__card_arrow {
         top: 13rem;
         right: -32rem;
+
         @include breakpoint($md-bp) {
           top: 18rem;
           right: -20rem;
@@ -287,6 +296,12 @@
       }
 
       &.turn-r {
+      }
+    }
+
+    &:last-child {
+      & .show__card_arrow {
+        top: 45rem;
       }
     }
   }

@@ -6,12 +6,12 @@
   --clr-underline: var(--Primary, #7560df);
   position: relative;
   color: var(--Back, #efefef);
-  border-radius: 3.2rem 3.2rem 0rem 0rem;
+  border-radius: 2.4rem 2.4rem 0rem 0rem;
   background-color: var(--clr-when-back, #7560df);
   background-image: url('../images/show/show-back.webp');
   background-repeat: repeat-y;
   background-size: contain;
-  padding-bottom: 9.2rem;
+  padding-bottom: 12.2rem;
   overflow: hidden;
 
   &.when-orange {

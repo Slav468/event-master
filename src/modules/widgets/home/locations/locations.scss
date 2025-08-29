@@ -7,6 +7,7 @@
   background: var(--onBack-light, #3d3d3d);
   color: var(--Back, #efefef);
   overflow: hidden;
+  margin-top: -3rem;
 
   &.locations-orange {
     --clr-locations: var(--Quaternary, #e2b275);
@@ -14,7 +15,6 @@
 
     @include breakpoint($sm-bp) {
       border-radius: 2.4rem;
-      margin-top: -3rem;
     }
 
     & .icon-wrap.section-title__subtitle_icon.mob {

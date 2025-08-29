@@ -1,7 +1,7 @@
-section.services
+section.media
   .section-title.wrapper
     h2 Фото наших праздников
-    +img-lazy('section-title__subtitle_icon', 'assets/images/icons/borders/border-img.svg', '')
+    +icon('section-title__subtitle_icon', 'assets/images/icons/borders/border-lg.svg#icon')
     +icon('section-title__subtitle_icon mob', 'assets/images/icons/borders/border-mob-2.svg#icon')
 
   .media
@@ -14,6 +14,12 @@ section.services
               button.tags__link.active(data-group='children-holiday') Детские праздники
             .swiper-slide
               button.tags__link(data-group='fort-boyard') Форт Боярд
+            .swiper-slide
+              button.tags__link(data-group='fort-boyard') Я первый
+            .swiper-slide
+              button.tags__link(data-group='fort-boyard') Игра в кальмара
+            .swiper-slide
+              button.tags__link(data-group='fort-boyard') Мафия форта,
         .media-categories__control
           button.media-categories__prev(aria-label='Предыдущий слайд')
             +icon('', 'assets/images/icons/arrow.svg#icon')

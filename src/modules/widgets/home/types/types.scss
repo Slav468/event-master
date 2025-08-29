@@ -1,12 +1,16 @@
 .types {
   --clr-title-underline: var(--Primary, #7560df);
+
   &.types-orange {
     --clr-title-underline: var(--Quaternary, #e2b275);
   }
-  padding-bottom: 9.2rem;
-  border-radius: 3.2rem 3.2rem 0rem 0rem;
+
+  padding-bottom: 12rem;
   background: var(--Surface, #fff);
   overflow: hidden;
+  border-radius: 3.2rem 3.2rem 0rem 0rem;
+  margin-top: -3rem;
+  z-index: 3;
 
   @include breakpoint($md-bp) {
     padding-bottom: 6.4rem;
@@ -14,9 +18,18 @@
 
   @include breakpoint($sm-bp) {
     position: relative;
-    padding-bottom: 3.2rem;
+    padding-bottom: 6.2rem;
     margin-top: -3rem;
     z-index: 3;
+  }
+
+  &.children-holiday {
+    & .section-title {
+      gap: 0;
+    }
+    & .types__title_accent {
+      margin-bottom: 2rem;
+    }
   }
 
   & .section-title {

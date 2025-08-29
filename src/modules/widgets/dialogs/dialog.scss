@@ -148,7 +148,7 @@
 }
 
 #dialog-before-quit {
-  position: relative;
+  // position: relative;
   max-width: 160rem;
   width: 92%;
   flex-direction: column;
@@ -282,6 +282,11 @@
         &_cat {
           top: 4rem;
           left: -5.5rem;
+          rotate: -26deg;
+
+          & img {
+            object-fit: contain;
+          }
           @include breakpoint($md-bp) {
             transform: rotate(90deg);
             right: auto;

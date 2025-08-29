@@ -2,6 +2,7 @@
   --clr-quiz: var(--onSurface, #221080);
   border-radius: 2.4rem 2.4rem 2.4rem 2.4rem;
   background: var(--Surface, #fff);
+  padding-bottom: 8rem;
 
   &.quiz-orange {
     --clr-quiz: var(--Quaternary, #e2b275);
