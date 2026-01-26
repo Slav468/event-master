@@ -27,8 +27,7 @@ header.header
             +icon('header__menu_link_icon', 'assets/images/icons/arrow-small.svg#icon')
         li.header__menu_item
           a.header__menu_link.link(href='/locations.html') Где можно провести праздник
-        li.header__menu_item
-          a.header__menu_link.link(href='/price.html') Цены
+
         li.header__menu_item
           button.header__menu_link.link.expand-opener(
             aria-controls='header-nav-about',
@@ -36,12 +35,23 @@ header.header
           )
             span О нас
             +icon('header__menu_link_icon', 'assets/images/icons/arrow-small.svg#icon')
-    a.btn.header__connect(href='#popup:marquiz_687deeecc49fbc001ac4145a')
-      +icon('header__connect_icon', 'assets/images/icons/party.svg#icon')
-      span Узнать стоимость
-    a.btn.small.header__connect.mob(href='#popup:marquiz_687deeecc49fbc001ac4145a')
-      +icon('header__connect_icon', 'assets/images/icons/party.svg#icon')
-      span Узнать стоимость
+    .social
+      .social__list
+        .social__item.tg
+          a.social__link(href='https://t.me/+79600906584', target='_blank')
+            span.social__icon
+              +img('social__img', 'assets/images/social/tg.png')
+        .social__item.max
+          a.social__link(
+            href='https://max.ru/u/f9LHodD0cOKahwYXIefpB_BeL5QCeTk43smjoc-tbHT91g409KAQdQUTAGk',
+            target='_blank'
+          )
+            span.social__icon
+              +img('social__img', 'assets/images/social/max.png')
+    a.btn.header__connect(href='tel:+79993454455')
+      span +7 999 345 44 55
+    a.btn.small.header__connect.mob(href='tel:+79993454455')
+      span +7 999 345 44 55
     button.burger.expand-opener(
       aria-label='Мобильное меню',
       aria-controls='mobile-navigation',

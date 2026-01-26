@@ -20,11 +20,9 @@
     transform: translateZ(0);
     will-change: scroll-position;
     @include breakpoint($md-bp) {
-      margin: 0.8rem 1.6rem;
+      margin: 0.8rem 0rem;
       padding: 0.7rem 0.8rem 0.7rem 1.2rem;
-      width: calc(100% - 3.2rem);
       border-radius: 1.2rem;
-      justify-content: flex-start;
       gap: 1.6rem;
     }
 
@@ -107,7 +105,7 @@
     white-space: nowrap;
     transition: none;
     @include breakpoint($md-bp) {
-      margin-left: auto;
+      // margin-left: auto;
     }
     @include breakpoint($sm-bp) {
       display: none;
@@ -177,12 +175,12 @@
 
 .burger .line.line-top {
   --rotation: -45deg;
-  transform-origin: 80px 40px;
+  transform-origin: 8rem 4rem;
 }
 
 .burger .line.line-bottom {
   --rotation: 45deg;
-  transform-origin: 80px 65px;
+  transform-origin: 8rem 6.5rem;
 }
 
 @keyframes to-close-icon {
@@ -221,4 +219,56 @@
 body:has(.header-menu[open]) .header__wrap {
   color: #3d3d3d !important;
   background-color: var(--Surface, #fff) !important;
+}
+
+.social {
+  display: flex;
+
+  // .social__list
+  &__list {
+    display: flex;
+    gap: 1rem;
+  }
+
+  // .social__item
+  &__item {
+    overflow: hidden;
+    display: flex;
+    aspect-ratio: 1;
+    width: 6rem;
+    border-radius: 0.8rem;
+    transition: scale 0.3s ease 0s;
+
+    @media (max-width: 76.8rem) {
+      width: 3.7rem;
+    }
+
+    &.max {
+      & .social__icon {
+        background: transparent;
+      }
+    }
+
+    @media (any-hover: hover), (pointer: fine) {
+      &:hover {
+        scale: 0.95;
+      }
+    }
+  }
+
+  &__link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+  }
+
+  // .social__icon
+  &__icon {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    background-color: var(--white, #ffffff);
+  }
 }

@@ -67,6 +67,27 @@
     mask-composite: exclude;
   }
 
+  &[href*='#popup'] {
+    animation: pulse-button 2s ease 0s infinite;
+    &::after {
+      content: '';
+      position: absolute;
+      inset: -4px; // чуть больше кнопки
+      border-radius: inherit;
+      background: inherit;
+      z-index: -1;
+      animation: pulse 2s ease 0s infinite;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    @media (any-hover: hover) {
+      &:hover {
+        animation: none;
+      }
+    }
+  }
+
   & svg {
     min-width: 2.4rem;
     max-width: 2.4rem;

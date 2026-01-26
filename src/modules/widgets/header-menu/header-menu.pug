@@ -73,6 +73,9 @@ dialog#header-nav-about.header-menu
     +img-lazy('header-menu__back', 'assets/images/header-menu-back.webp', '')
     +img-lazy('header-menu__face', 'assets/images/icons/emoji/smile-symbol1.svg', '')
     .header-menu__list
+      a.header-menu__card(href='/price.html')
+        | Цены
+        +icon('header-menu__card_icon', 'assets/images/icons/arrow-small.svg#icon')
       a.header-menu__card(href='/reviews.html')
         | Отзывы
         +icon('header-menu__card_icon', 'assets/images/icons/arrow-small.svg#icon')
