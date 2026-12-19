@@ -1,0 +1,77 @@
+---
+permalink: adult-occasions.html
+title: Шаблонная страница для взрослых поводов/День рождения
+order: 14
+---
+extends ./modules/layouts/base
+
+block meta
+  - var seotitle = 'Праздник для взрослых';
+  - var seodescription = 'Описание';
+  - var seokeywords = '';
+
+block head
+  link(rel='stylesheet', href='assets/styles/swiper.min.css')
+
+block scripts
+  script(defer, src="https://api-maps.yandex.ru/2.1/?apikey=вашAPI-ключ&lang=ru_RU" type="text/javascript")
+  script(defer, src='assets/js/swiper.js')
+  script(defer, src='assets/js/sliders.js')
+  script(defer, src='assets/js/gsap.js')
+  script(defer, src='assets/js/scrollTrigger.js')
+  script(defer, src='assets/js/scrollAnimations.js')
+  script.
+    (function(w, d, s, o){
+    var j = d.createElement(s); j.async = true; j.src = '//script.marquiz.ru/v2.js';j.onload = function() {
+    if (document.readyState !== 'loading') Marquiz.init(o);
+    else document.addEventListener("DOMContentLoaded", function() {
+    Marquiz.init(o);
+    });
+    };
+    d.head.insertBefore(j, d.head.firstElementChild);
+    })(window, document, 'script', {
+    host: '//quiz.marquiz.ru',
+    region: 'ru',
+    id: '687e3bbd6333ad00192872d3',
+    autoOpen: false,
+    autoOpenFreq: 'once',
+    openOnExit: false,
+    disableOnMobile: false
+    }
+    );
+
+block header
+  include ./modules/widgets/adult-occasions/header/header
+  include ./modules/widgets/header-mobile/header-mobile
+  include ./modules/widgets/header-menu/header-menu
+  include ./modules/widgets/bottom/bottom
+
+block main
+  include ./modules/widgets/adult-occasions/promo/promo
+  include ./modules/widgets/adult-holiday/services/services
+  include ./modules/widgets/adult-occasions/quiz/quiz
+  include ./modules/widgets/adult-occasions/imagine/imagine
+  include ./modules/widgets/adult-holiday/show/show
+  include ./modules/widgets/adult-holiday/timer/timer
+  include ./modules/widgets/adult-occasions/scenarios/scenarios
+  include ./modules/widgets/adult-holiday/example/example
+  include ./modules/widgets/adult-occasions/locations/locations
+  include ./modules/widgets/adult-holiday/media/media
+  include ./modules/widgets/adult-holiday/when/when
+  include ./modules/widgets/adult-holiday/team/team
+  include ./modules/widgets/adult-occasions/homeReviews/homeReviews
+  include ./modules/widgets/adult-holiday/faq/faq
+  include ./modules/widgets/adult-holiday/form/form
+
+block footer
+  include ./modules/widgets/footer/footer2
+
+block modals
+  include ./modules/widgets/dialogs/dialog
+  include ./modules/widgets/dialogs/dialog2
+  include ./modules/widgets/dialogs/dialog3
+  include ./modules/widgets/dialogs/dialog4
+  include ./modules/widgets/dialogs/dialog5
+  include ./modules/widgets/dialogs/dialogThanks
+  include ./modules/widgets/dialogs/dialogThanks2
+  include ./modules/widgets/dialogs/dialogBeforeQuit

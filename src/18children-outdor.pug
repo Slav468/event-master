@@ -1,0 +1,77 @@
+---
+permalink: children-outdor.html
+title: Шаблонная страница повод + сценарий + место/выездной дети
+order: 18
+---
+extends ./modules/layouts/base
+
+block meta
+  - var seotitle = 'Шаблонная страница повод + сценарий + место/выездной дети';
+  - var seodescription = 'Описание';
+  - var seokeywords = '';
+
+block head
+  link(rel='stylesheet', href='assets/styles/swiper.min.css')
+
+block scripts
+  script(defer, src="https://api-maps.yandex.ru/2.1/?apikey=вашAPI-ключ&lang=ru_RU" type="text/javascript")
+  script(defer, src='assets/js/swiper.js')
+  script(defer, src='assets/js/sliders.js')
+  script(defer, src='assets/js/fancybox.js')
+  script(defer, src='assets/js/gsap.js')
+  script(defer, src='assets/js/scrollTrigger.js')
+  script(defer, src='assets/js/scrollAnimations.js')
+  script.
+    (function(w, d, s, o){
+    var j = d.createElement(s); j.async = true; j.src = '//script.marquiz.ru/v2.js';j.onload = function() {
+    if (document.readyState !== 'loading') Marquiz.init(o);
+    else document.addEventListener("DOMContentLoaded", function() {
+    Marquiz.init(o);
+    });
+    };
+    d.head.insertBefore(j, d.head.firstElementChild);
+    })(window, document, 'script', {
+    host: '//quiz.marquiz.ru',
+    region: 'ru',
+    id: '687e4750e62d9e001969321a',
+    autoOpen: false,
+    autoOpenFreq: 'once',
+    openOnExit: false,
+    disableOnMobile: false
+    }
+    );
+
+block header
+  include ./modules/widgets/children-outdor/header/header
+  include ./modules/widgets/header-mobile/header-mobile
+  include ./modules/widgets/header-menu/header-menu
+  include ./modules/widgets/bottom/bottom
+
+block main
+  include ./modules/widgets/children-outdor/promo/promo
+  include ./modules/widgets/children-scenarios/wow/wow
+  include ./modules/widgets/children-outdor/quiz/quiz
+  include ./modules/widgets/children-scenarios/services/services
+  include ./modules/widgets/children-holiday/when/when
+  include ./modules/widgets/children-outdor/show/show
+  include ./modules/widgets/children-holiday/timer/timer
+  include ./modules/widgets/children-outdor/imagine/imagine
+  include ./modules/widgets/children-outdor/example/example
+  include ./modules/widgets/children-outdor/media/media
+  include ./modules/widgets/children-outdor/team/team
+  include ./modules/widgets/children-occasions/homeReviews/homeReviews
+  include ./modules/widgets/home/faq/faq
+  include ./modules/widgets/children-holiday/form/form
+
+block footer
+  include ./modules/widgets/footer/footer
+
+block modals
+  include ./modules/widgets/dialogs/dialog
+  include ./modules/widgets/dialogs/dialog2
+  include ./modules/widgets/dialogs/dialog3
+  include ./modules/widgets/dialogs/dialog4
+  include ./modules/widgets/dialogs/dialog5
+  include ./modules/widgets/dialogs/dialogThanks
+  include ./modules/widgets/dialogs/dialogThanks2
+  include ./modules/widgets/dialogs/dialogBeforeQuit

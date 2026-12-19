@@ -1,0 +1,129 @@
+.promo {
+  --clr-promo: var(--Secondary, #e8ff40);
+  --clr-title-back: var(--Secondary, #e8ff40);
+  padding-top: var(--main-pd-top, 12rem);
+  position: relative;
+  width: 100%;
+  min-height: 71.7rem;
+  border-radius: 0 0 3.2rem 3.2rem;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0) 0.22%, rgba(0, 0, 0, 0.8) 50.72%);
+
+  @include breakpoint($sm-bp) {
+    min-height: 71.7rem;
+  }
+
+  &.promo-orange {
+    --clr-promo: #e2b275;
+    --clr-title-back: var(--gradient, linear-gradient(90deg, #e2b275 0.03%, #bf834d 99.97%));
+
+    & h1 b {
+      color: var(--Back, #efefef);
+    }
+  }
+
+  &__back {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    border-radius: 0 0 3.2rem 3.2rem;
+
+    & img {
+      border-radius: 0 0 3.2rem 3.2rem;
+    }
+  }
+
+  &__content {
+    padding-block: 6.4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+    color: var(--Back, #efefef);
+    text-align: center;
+
+    @include breakpoint($sm-bp) {
+      padding-block: 3.2rem;
+      gap: 3.2rem;
+    }
+
+    & h1 {
+      width: fit-content;
+      margin-inline: auto;
+      & b {
+        display: inline-block;
+        color: var(--onBack, #2a2a2a);
+        border-radius: 1.6rem;
+        background: var(--clr-title-back, #e8ff40);
+        @include breakpoint($sm-bp) {
+          padding: 0.3rem 1rem;
+          line-height: 110%;
+        }
+      }
+    }
+
+    & p {
+      @include font-h5;
+    }
+  }
+
+  &__text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    & p {
+      @include font-h5;
+    }
+    @include breakpoint($sm-bp) {
+      order: 2;
+      flex-direction: column;
+      & p {
+        @include font-h5-desk;
+      }
+    }
+  }
+
+  &__underline {
+    position: relative;
+    @include font-h3;
+    &_icon {
+      position: absolute;
+      top: 86%;
+      left: -2.5%;
+      width: 105%;
+      height: 3rem;
+      color: var(--clr-promo, #e8ff40);
+
+      @include breakpoint($sm-bp) {
+        width: 150%;
+        height: 2rem;
+        top: 90%;
+        left: -20%;
+        z-index: -1;
+      }
+    }
+  }
+
+  &__cta {
+    position: relative;
+    width: fit-content;
+    margin-inline: auto;
+    &_icon {
+      position: absolute;
+      top: 0rem;
+      left: -17rem;
+      width: 17rem;
+      height: 6rem;
+      color: var(--clr-promo, #e8ff40);
+
+      @include breakpoint($sm-bp) {
+        top: 150%;
+        left: -6rem;
+        width: 11rem;
+        height: 4rem;
+        transform: scale(1, -1) rotate(45deg);
+      }
+    }
+  }
+}

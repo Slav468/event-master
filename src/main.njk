@@ -1,0 +1,43 @@
+---
+permalink: /main.html
+layout: false
+eleventyExcludeFromCollections: true
+---
+
+<style>
+.wrap {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 0;
+  position: relative;
+  z-index: 10;
+}
+
+.wrap__list {
+  font-size: 1.6rem;
+}
+
+.wrap__list li:not(:last-child) {
+  margin-bottom: 0.8rem;
+}
+
+.wrap__list a {
+  color: currentColor;
+  text-decoration: none;
+}
+</style>
+
+<div class="wrap">
+  <ol class="wrap__list">
+  {% for page in collections.filteredForSitemap | sortByOrder %}
+    <li>
+      <a href="{{ siteDomain }}{{ page.url | url }}">
+        {% if page.data.title %}{{ page.data.title }}{% else %}{{ page.url | url }}{% endif %}
+      </a>
+    </li>
+  {% endfor %}
+  </ol>
+</div>

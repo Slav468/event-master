@@ -1,0 +1,35 @@
+section#contacts.contacts.contacts-orange
+  .contacts__wrap.wrapper
+    .contacts__title.section-title
+      h2 Наш адрес и контакты
+      .section-title__subtitle
+        +icon('section-title__subtitle_icon', 'assets/images/icons/borders/border.svg#icon')
+        +icon('section-title__subtitle_icon mob', 'assets/images/icons/borders/border-mob-2.svg#icon')
+        p
+          | Проведем вам &nbsp;
+          b индивидуальную экскурсию &nbsp;
+          | по нашей площадки
+          br
+          | Звоните, пишите и приезжайте
+    .footer__contacts
+      .footer__info
+        .footer__social
+          a.footer__whatsapp(href='/')
+            +icon('footer__whatsapp_icon', 'assets/images/icons/socials/whatsapp.svg#icon')
+          a.footer__telegram(href='/')
+            +icon('footer__telegram_icon', 'assets/images/icons/socials/telegram.svg#icon')
+        .footer__worktime пн-пт: 09:00-18:00
+        a.footer__phone(href='tel:+79993454455') +7 999 345 44 55
+        a.footer__email(href='mailto:corp@eventmaster.pro') corp@eventmaster.pro
+        button.footer__btn.btn.big-md.secondary
+          +icon('footer__btn_icon', 'assets/images/icons/prize.svg#icon')
+          span Написать нам
+      .footer__map
+        iframe#map2(
+          src='https://yandex.ru/map-widget/v1/?um=constructor%3Ad1304856343bbba876e6f9134bd05b1e10fb15459a9863898e116c093f68c4ce&amp;source=constructor',
+          width='100%',
+          height='450',
+          frameborder='0',
+          allowfullscreen='true',
+          loading='lazy'
+        )

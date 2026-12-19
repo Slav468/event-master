@@ -1,0 +1,225 @@
+.scenarios {
+  --clr-scenarios: var(--onSecondary, #bce503);
+  --clr-title-bold: var(--onSurface, #221080);
+  --clr-title-underline: var(--Primary, #7560df);
+  border-radius: 3.2rem 3.2rem 0rem 0rem;
+  background: var(--Surface, #fff);
+  overflow: hidden;
+  position: relative;
+  z-index: 3;
+  margin-top: -2.4rem;
+
+  @include breakpoint($sm-bp) {
+    padding-bottom: 8rem;
+    margin-top: -2.4rem;
+  }
+
+  &.scenarios-orange {
+    --clr-scenarios: var(--Quaternary, #e2b275);
+    --clr-title-bold: var(--Quaternary, #e2b275);
+    --clr-title-underline: var(--Quaternary, #e2b275);
+    @include breakpoint($sm-bp) {
+      margin-top: -3rem;
+    }
+  }
+
+  & .section-title__subtitle {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    & .section-title__subtitle_icon {
+      color: var(--clr-title-underline, #7560df);
+      height: 160%;
+      width: 120%;
+
+      @include breakpoint($md-bp) {
+        width: 200%;
+      }
+
+      &.mob {
+        width: 400%;
+        top: 50%;
+        left: 50%;
+        height: 100%;
+      }
+    }
+
+    & p b {
+      color: var(--clr-title-bold, #221080);
+    }
+  }
+
+  &__list {
+    margin-top: 3rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.6rem;
+    @include breakpoint($sm-bp) {
+      margin-top: -0.5rem;
+      margin-left: -0.8rem;
+      width: calc(100% + 1.6rem);
+    }
+  }
+
+  &__card {
+    max-width: calc(33.3% - 1.1rem);
+    position: relative;
+    padding: 1.6rem 1.6rem 2.4rem 1.6rem;
+    width: 52.3rem;
+    height: 41.7rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+    border-radius: 2.4rem 2.4rem 2.4rem 9.2rem;
+    background: var(--Back, #efefef);
+    text-decoration: none;
+
+    @include breakpoint($md-bp) {
+      max-width: calc(50% - 0.8rem);
+    }
+
+    @include breakpoint($sm-bp) {
+      max-width: 100%;
+      height: 45.95rem;
+    }
+
+    &:hover {
+      & .scenarios__card_arrow {
+        width: 12.7rem;
+        height: 12.7rem;
+        border-radius: 10rem;
+        /* transform: scale(1.72); */
+      }
+    }
+
+    &_title {
+      color: var(--onBack-light, #3d3d3d);
+      @include font-h5;
+    }
+
+    &_img {
+      height: 100%;
+      border-radius: 1.6rem 1.6rem 1.6rem 8.4rem;
+      overflow: hidden;
+
+      & img {
+        border-radius: 1.6rem 1.6rem 1.6rem 8.4rem;
+      }
+    }
+
+    &_list {
+      padding: 0.8rem;
+      position: absolute;
+      top: 6rem;
+      right: 1.6rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      z-index: 1;
+    }
+
+    &_item {
+      min-width: 15.8rem;
+      display: flex;
+      padding: 0.8rem 1.6rem;
+      justify-content: center;
+      align-items: center;
+      gap: 0.8rem;
+      border-radius: 3.2rem;
+      color: var(--Surface, #fff);
+      border: 1px solid var(--Surface, #fff);
+      background: var(--onPrimary, #a598ea);
+      @include font-secondary-2;
+    }
+
+    &_arrow {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 7.4rem;
+      height: 7.4rem;
+      color: var(--Surface, #efefef);
+      border: 1px solid var(--Surface, #efefef);
+      background-color: var(--onSecondary, #bce503);
+      border-radius: 5rem;
+      transition: 300ms ease-in-out;
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__bottom {
+    &_arrow {
+      display: block;
+      width: 21rem;
+      height: 6.3rem;
+      position: absolute;
+      top: 50%;
+      right: -10rem;
+      color: var(--clr-scenarios, #bce503);
+
+      @include breakpoint($md-bp) {
+        width: 7rem;
+        height: 3rem;
+        top: auto;
+        bottom: -3.2rem;
+        right: -2.7rem;
+        transform: rotate(30deg);
+
+        & path {
+          stroke-width: 7px;
+        }
+      }
+    }
+  }
+
+  &__cta {
+    position: relative;
+    width: fit-content;
+    display: flex;
+    padding: 4.8rem 0 9.2rem 0;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    background: var(--Surface, #fff);
+
+    @include breakpoint($sm-bp) {
+      padding: 4.8rem 0 0 0;
+    }
+
+    &_arrow {
+      position: absolute;
+      top: 8rem;
+      right: 32rem;
+      width: 23rem;
+      height: 10rem;
+      color: var(--clr-scenarios, #bce503);
+      @include breakpoint($md-bp) {
+        top: 10rem;
+        right: 7rem;
+        width: 17rem;
+        height: 6rem;
+      }
+      @include breakpoint($sm-bp) {
+        display: none;
+      }
+    }
+
+    & p {
+      text-align: center;
+      & b {
+        color: var(--clr-scenarios, #bce503);
+        @include font-h5;
+      }
+    }
+
+    &_btn {
+      margin-top: 2rem;
+    }
+  }
+}

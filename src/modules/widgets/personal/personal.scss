@@ -1,0 +1,33 @@
+.text-data {
+  margin-block-start: 16rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6.4rem;
+
+  @include breakpoint($sm-bp) {
+    margin-block-start: 9.6rem;
+    gap: 3.2rem;
+  }
+  &__title {
+    text-align: center;
+    @include font-h2;
+  }
+
+  &__description {
+    display: flex;
+    flex-direction: column;
+    max-width: 106.1rem;
+    width: 100%;
+    @include font-primary-1;
+    & ul,
+    ol {
+      list-style-position: inside;
+    }
+    ol {
+      list-style-type: decimal; /* Устанавливаем тип нумерации (десятичный) */
+      li::marker {
+        content: counters(list-item, '.') ' '; /* Добавляем точку после номера */
+      }
+    }
+  }
+}

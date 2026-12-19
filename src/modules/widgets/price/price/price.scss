@@ -1,0 +1,119 @@
+.price {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  padding-bottom: 9.2rem;
+  border-radius: 3.2rem 3.2rem 0rem 0rem;
+  background: var(--Surface, #fff);
+  overflow: hidden;
+
+  &__party {
+    width: 20rem;
+    height: 20rem;
+    aspect-ratio: 1/1;
+
+    position: absolute;
+    left: 23%;
+    top: -2.8rem;
+    @include breakpoint($sm-bp) {
+      width: 12rem;
+      height: 12rem;
+      left: -7%;
+    }
+  }
+
+  & .section-title {
+    position: relative;
+    width: 100%;
+    @include breakpoint($sm-bp) {
+      padding: 5.5rem 0;
+      // overflow: hidden;
+    }
+
+    // &__subtitle_icon {
+    //   width: 70%;
+    //   height: 100%;
+    //   top: 5%;
+    //   left: 50%;
+    //   transform: translateX(-50%);
+    // }
+
+    // &__subtitle_icon.mob {
+    //   overflow: hidden;
+    //   width: 100%;
+    //   height: 100%;
+    //   top: 55%;
+    //   left: 50%;
+    //   transform: translate(-50%, -50%);
+    // }
+  }
+
+  &__content {
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.6rem;
+  }
+
+  &__item {
+    position: relative;
+    width: calc((100% - (2 * 1.6rem)) / 3);
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+    align-items: center;
+    padding: 1.6rem;
+    border-radius: 2.4rem;
+    background: var(--Back, #efefef);
+    box-shadow: 0px 4px 32px 0px rgba(163, 163, 163, 0.11);
+
+    @include breakpoint($md-bp) {
+      width: calc(50% - 0.8rem);
+    }
+
+    @include breakpoint($sm-bp) {
+      width: 100%;
+    }
+  }
+
+  &__title {
+    width: 100%;
+    padding: 1.6rem;
+    background-color: var(--Surface, #fff);
+    border-radius: 1.6rem;
+    box-shadow: 0px 4px 32px 0px rgba(163, 163, 163, 0.24);
+
+    color: var(--onBack, #2a2a2a);
+    text-align: center;
+    @include font-h5;
+
+    &_colored {
+      background: var(--onTertiary, rgba(117, 96, 223, 0.18));
+    }
+  }
+
+  &__cost {
+    position: absolute;
+    right: -1.6rem;
+    bottom: 7.2rem;
+    display: flex;
+    transform: rotate(11.403deg);
+    padding: 1.6rem;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 2.4rem;
+    background: var(--Secondary, #e8ff40);
+    box-shadow: 0px 4px 32px 0px rgba(163, 163, 163, 0.24);
+    @include font-h6;
+    @include breakpoint($sm-bp) {
+      right: 0.711px;
+      bottom: 22%;
+    }
+  }
+
+  &__img {
+    width: 100%;
+  }
+}

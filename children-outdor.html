@@ -1,0 +1,1786 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <title>Шаблонная страница повод + сценарий + место/выездной дети</title>
+    <meta name="description" content="Описание">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <link rel="icon" href="assets/images/icons/favicon.ico" sizes="32x32">
+    <link rel="icon" href="assets/images/icons/favicon-icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/images/icons/apple-touch-icon.png">
+    <link rel="preload" href="assets/styles/styles.css" as="style" fetchpriority="high">
+    <link rel="preload" href="assets/js/index.js" as="script" fetchpriority="high">
+    <link rel="stylesheet" href="assets/styles/styles.css">
+    <link rel="stylesheet" href="assets/styles/swiper.min.css">
+    <script defer="" src="assets/js/index.js"></script>
+    <!--script(defer, src='assets/js/gsap.js')-->
+    <!--script(defer, src='assets/js/scrollTrigger.js')-->
+    <!--script(defer, src='assets/js/scrollSmoother.js')-->
+    <style type="text/css">
+      @view-transition {
+        navigation: auto;
+      }
+    </style>
+    <script defer="" src="https://api-maps.yandex.ru/2.1/?apikey=вашAPI-ключ&amp;lang=ru_RU" type="text/javascript"></script>
+    <script defer="" src="assets/js/swiper.js"></script>
+    <script defer="" src="assets/js/sliders.js"></script>
+    <script defer="" src="assets/js/fancybox.js"></script>
+    <script defer="" src="assets/js/gsap.js"></script>
+    <script defer="" src="assets/js/scrollTrigger.js"></script>
+    <script defer="" src="assets/js/scrollAnimations.js"></script>
+    <script>
+      (function(w, d, s, o){
+      var j = d.createElement(s); j.async = true; j.src = '//script.marquiz.ru/v2.js';j.onload = function() {
+      if (document.readyState !== 'loading') Marquiz.init(o);
+      else document.addEventListener("DOMContentLoaded", function() {
+      Marquiz.init(o);
+      });
+      };
+      d.head.insertBefore(j, d.head.firstElementChild);
+      })(window, document, 'script', {
+      host: '//quiz.marquiz.ru',
+      region: 'ru',
+      id: '687e4750e62d9e001969321a',
+      autoOpen: false,
+      autoOpenFreq: 'once',
+      openOnExit: false,
+      disableOnMobile: false
+      }
+      );
+      
+    </script>
+  </head>
+  <body><a class="visually-hidden" href="#main">Перейти к контенту</a>
+    <header class="header">
+      <div class="header__wrap"><a class="header__logo" href="/event-master/">
+              <div class="header__logo_icon"><img loading="eager" decoding="sync" src="assets/images/logo.webp"></div></a>
+        <nav class="header__nav">
+          <ul class="header__menu">
+            <li class="header__menu_item">
+              <button class="header__menu_link link expand-opener" aria-controls="header-nav-children" aria-expanded="false"><span>Праздники для детей</span><span class="icon-wrap header__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span>
+              </button>
+            </li>
+            <li class="header__menu_item">
+              <button class="header__menu_link link expand-opener" aria-controls="header-nav-adults" aria-expanded="false"><span>Праздники для взрослых</span><span class="icon-wrap header__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span>
+              </button>
+            </li>
+            <li class="header__menu_item">
+              <button class="header__menu_link link expand-opener" aria-controls="header-nav-shows" aria-expanded="false"><span>Сценарии и шоу</span><span class="icon-wrap header__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span>
+              </button>
+            </li>
+            <li class="header__menu_item"><a class="header__menu_link link" href="/event-master/locations.html">Где можно провести праздник</a></li>
+            <li class="header__menu_item"><a class="header__menu_link link" href="/event-master/price.html">Цены</a></li>
+            <li class="header__menu_item">
+              <button class="header__menu_link link expand-opener" aria-controls="header-nav-about" aria-expanded="false"><span>О нас</span><span class="icon-wrap header__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span>
+              </button>
+            </li>
+          </ul>
+        </nav><a class="btn header__connect" href="#popup:marquiz_687e4750e62d9e001969321a"><span class="icon-wrap header__connect_icon">
+                <svg>
+                  <use href="assets/images/icons/party.svg#icon"></use>
+                </svg></span><span>Узнать стоимость</span></a><a class="btn small header__connect mob" href="#popup:marquiz_687e4750e62d9e001969321a"><span class="icon-wrap header__connect_icon">
+                <svg>
+                  <use href="assets/images/icons/party.svg#icon"></use>
+                </svg></span><span>Узнать стоимость</span></a>
+        <button class="burger expand-opener" aria-label="Мобильное меню" aria-controls="mobile-navigation" aria-expanded="false">
+          <svg viewBox="0 0 100 100">
+            <line class="line line-top" x1="95" x2="5" y1="25" y2="25" stroke="currentColor" stroke-width="7" stroke-dasharray="90" stroke-dashoffset="0"></line>
+            <line class="line line-middle" x1="5" x2="95" y1="50" y2="50" stroke="currentColor" stroke-width="7" stroke-dasharray="90" stroke-dashoffset="0"></line>
+            <line class="line line-bottom" x1="5" x2="95" y1="75" y2="75" stroke="currentColor" stroke-width="7" stroke-dasharray="90" stroke-dashoffset="0"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <div class="header-m expand" id="mobile-navigation">
+      <div class="header-m__wrap">
+        <nav class="header-m__nav">
+          <ul class="header-m__menu">
+            <li class="header-m__menu_item">
+              <div class="header-m__menu_link expand-opener" aria-controls="header-m-nav-children" aria-expanded="false">Праздники для детей<span class="icon-wrap header-m__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span>
+              </div>
+              <div class="expand-wrapper">
+                <div class="header-m__menu_item_content expand" id="header-m-nav-children">
+                  <ul>
+                    <li><a href="/event-master/children-occasions.html">День рождения</a></li>
+                    <li><a href="/event-master/children-occasions.html">Выпускной</a></li>
+                    <li><a href="/event-master/children-occasions.html">Новый год</a></li>
+                    <li><a href="/event-master/children-occasions.html">Квест для школьного класса</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="header-m__menu_item">
+              <div class="header-m__menu_link expand-opener" aria-controls="header-m-nav-adults" aria-expanded="false">Праздники для взрослых<span class="icon-wrap header-m__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span>
+              </div>
+              <div class="expand-wrapper">
+                <div class="header-m__menu_item_content expand" id="header-m-nav-adults">
+                  <ul>
+                    <li><a href="/event-master/adult-occasions.html">День рождения</a></li>
+                    <li><a href="/event-master/adult-occasions.html">Корпоротив</a></li>
+                    <li><a href="/event-master/adult-occasions.html">Тимбилдинг</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="header-m__menu_item">
+              <div class="header-m__menu_link expand-opener" aria-controls="header-m-nav-price" aria-expanded="false">Сценарии и шоу<span class="icon-wrap header-m__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span>
+              </div>
+              <div class="expand-wrapper">
+                <div class="header-m__menu_item_content expand" id="header-m-nav-price">
+                  <ul>
+                    <li><a href="/event-master/children-scenarios-razvod.html">Форт Боярд</a></li>
+                    <li><a href="/event-master/children-scenarios.html">Я первый</a></li>
+                    <li><a href="/event-master/adult-scenarios.html">Мафия Форта</a></li>
+                    <li><a href="/event-master/adult-scenarios.html">Казино. Город грехов</a></li>
+                    <li><a href="/event-master/adult-scenarios.html">На ножах</a></li>
+                    <li><a href="/event-master/children-scenarios.html">Игра в кальмара</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="header-m__menu_item"><a class="header-m__menu_link link" href="/event-master/locations.html">Где можно провести праздник<span class="icon-wrap header-m__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span></a></li>
+            <li class="header-m__menu_item"><a class="header-m__menu_link link" href="/event-master/price.html">Цены<span class="icon-wrap header-m__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span></a></li>
+            <li class="header-m__menu_item">
+              <div class="header-m__menu_link expand-opener" aria-controls="header-m-nav-about" aria-expanded="false">О нас<span class="icon-wrap header-m__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span>
+              </div>
+              <div class="expand-wrapper">
+                <div class="header-m__menu_item_content expand" id="header-m-nav-about">
+                  <ul>
+                    <li><a href="/event-master/reviews.html">Отзывы</a></li>
+                    <li><a href="/event-master/cooperation.html">Сотрудничество</a></li>
+                    <li><a href="/event-master/contacts.html">Контакты</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="header-m__info">
+          <div class="header-m__social"><a class="header-m__whatsapp" href="https://whatsapp.com/"><span class="icon-wrap header-m__whatsapp_icon">
+                    <svg>
+                      <use href="assets/images/icons/socials/whatsapp.svg#icon"></use>
+                    </svg></span></a><a class="header-m__telegram" href="https://t.me/"><span class="icon-wrap header-m__telegram_icon">
+                    <svg>
+                      <use href="assets/images/icons/socials/telegram.svg#icon"></use>
+                    </svg></span></a></div>
+          <div class="header-m__worktime">пн-пт: 09:00-18:00</div><a class="header-m__phone" href="tel:+79993454455">+7 999 345 44 55</a>
+          <button class="header-m__btn btn big-md secondary"><span class="icon-wrap header-m__btn_icon">
+                  <svg>
+                    <use href="assets/images/icons/prize.svg#icon"></use>
+                  </svg></span><span>Написать нам</span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <dialog class="header-menu" id="header-nav-children">
+      <div class="header-menu__backdrop_wrap">
+        <div class="header-menu__backdrop"></div>
+      </div>
+      <button class="header-menu__close visually-hidden"></button>
+      <div class="header-menu__wrap wrapper">
+            <div class="header-menu__back"><img loading="lazy" decoding="async" src="assets/images/header-menu-back.webp" alt=""></div>
+            <div class="header-menu__face"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smile-symbol1.svg" alt=""></div>
+        <div class="header-menu__list"><a class="header-menu__card" href="/event-master/children-occasions.html">День рождения<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/children-occasions.html">Выпускной<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/children-occasions.html">Новый год<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/children-occasions.html">Квест для школьного класса<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a></div>
+      </div>
+    </dialog>
+    <dialog class="header-menu" id="header-nav-adults">
+      <div class="header-menu__backdrop_wrap">
+        <div class="header-menu__backdrop"></div>
+      </div>
+      <button class="header-menu__close visually-hidden"></button>
+      <div class="header-menu__wrap wrapper">
+            <div class="header-menu__back"><img loading="lazy" decoding="async" src="assets/images/header-menu-back.webp" alt=""></div>
+            <div class="header-menu__face"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smile-symbol1.svg" alt=""></div>
+        <div class="header-menu__list"><a class="header-menu__card" href="/event-master/adult-occasions.html">День рождения<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/adult-occasions.html">Корпоратив<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/adult-occasions.html">Тимбилдинг<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a></div>
+      </div>
+    </dialog>
+    <dialog class="header-menu" id="header-nav-shows">
+      <div class="header-menu__backdrop_wrap">
+        <div class="header-menu__backdrop"></div>
+      </div>
+      <button class="header-menu__close visually-hidden"></button>
+      <div class="header-menu__wrap wrapper">
+            <div class="header-menu__back"><img loading="lazy" decoding="async" src="assets/images/header-menu-back.webp" alt=""></div>
+            <div class="header-menu__face"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smile-symbol1.svg" alt=""></div>
+        <div class="header-menu__list"><a class="header-menu__card" href="/event-master/children-scenarios-razvod.html">Форт Боярд<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/children-scenarios.html">Я первый<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/adult-scenarios.html">Мафия Форта<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/adult-scenarios.html">Казино. Город грехов<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/adult-scenarios.html">На ножах<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/children-scenarios.html">Вид сверху<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/children-scenarios.html">Игра в кальмара<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a></div>
+      </div>
+    </dialog>
+    <dialog class="header-menu" id="header-nav-about">
+      <div class="header-menu__backdrop_wrap">
+        <div class="header-menu__backdrop"></div>
+      </div>
+      <button class="header-menu__close visually-hidden"></button>
+      <div class="header-menu__wrap wrapper">
+            <div class="header-menu__back"><img loading="lazy" decoding="async" src="assets/images/header-menu-back.webp" alt=""></div>
+            <div class="header-menu__face"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smile-symbol1.svg" alt=""></div>
+        <div class="header-menu__list"><a class="header-menu__card" href="/event-master/price.html">Цены<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/reviews.html">Отзывы<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/cooperation.html">Сотрудничество<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/contacts.html">Контакты<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/gallery.html">Фото и видео<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a></div>
+      </div>
+    </dialog>
+    <div class="bottom">
+      <div class="bottom__menu"><a class="bottom__item btn chip active-2" href="/event-master/#types">Поводы для праздников</a><a class="bottom__item btn chip active-2" href="/event-master/scenarios.html">Тематики праздников</a><a class="bottom__item btn chip active-2" href="/event-master/locations.html">Где проводим</a><a class="bottom__item btn chip active-2" href="/event-master/reviews.html">Наши кейсы и отзывы</a></div>
+      <div class="bottom__menu mob"><a class="bottom__item" href="/event-master/scenarios.html">Сценарии<span class="icon-wrap bottom__item_icon">
+                <svg>
+                  <use href="assets/images/icons/stars.svg#icon"></use>
+                </svg></span></a><a class="bottom__item" href="/event-master/locations.html">Места<span class="icon-wrap bottom__item_icon">
+                <svg>
+                  <use href="assets/images/icons/planet.svg#icon"></use>
+                </svg></span></a><a class="bottom__item" href="/event-master/#types">Поводы<span class="icon-wrap bottom__item_icon">
+                <svg>
+                  <use href="assets/images/icons/party.svg#icon"></use>
+                </svg></span></a><a class="bottom__item" href="#popup:marquiz_6937a5219db7ef00193e6b8b">Стоимость<span class="icon-wrap bottom__item_icon">
+                <svg>
+                  <use href="assets/images/icons/wallet.svg#icon"></use>
+                </svg></span></a></div>
+    </div>
+    <!--#smooth-wrapper-->
+    <!--  #smooth-content-->
+    <main id="main">
+      <section class="promo">
+            <div class="promo__back"><img loading="eager" decoding="sync" src="assets/images/promo/promo-back8.webp" alt=""></div>
+        <div class="promo__wrap">
+          <div class="promo__content wrapper">
+            <h1>Выездной праздник под ключ<br>в Форте Боярд –<b>&nbsp;EventMaster.Pro&nbsp;</b></h1>
+            <p>Говорят, это незаконно – организовывать такие праздники для детей.</p><span class="promo__text"><span class="promo__underline">1 минута,<br class="mob">
+                5 вопросов<span class="icon-wrap promo__underline_icon">
+                      <svg>
+                        <use href="assets/images/icons/underline2.svg#icon"></use>
+                      </svg></span></span>
+              <p>&nbsp;и у вас идея, которая ломает шаблоны.</p></span>
+            <div class="promo__cta"><span class="icon-wrap promo__cta_icon">
+                    <svg>
+                      <use href="assets/images/icons/arrows/arrow-promo.svg#icon"></use>
+                    </svg></span><a class="promo__cta_btn btn big" href="#popup:marquiz_687e4750e62d9e001969321a"><span class="icon-wrap promo__cta_btn_icon">
+                      <svg>
+                        <use href="assets/images/icons/stars.svg#icon"></use>
+                      </svg></span>Подобрать праздник</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="wow wrapper">
+        <div class="wow__title section-title">
+          <h2>Форт Боярд для детских праздников –<br>когда важно не просто весело, а незабываемо!</h2>
+          <div class="section-title__subtitle">
+                <div class="section-title__subtitle_icon"><img loading="lazy" decoding="async" src="assets/images/icons/borders/border-img.svg" alt=""></div>
+                <div class="section-title__subtitle_icon mob"><img loading="lazy" decoding="async" src="assets/images/icons/borders/border-mob.svg" alt=""></div>Вы получаете &nbsp;<b>драматичные моменты, искренний смех и праздник,</b><br>который останется в памяти каждого гостя.
+          </div>
+        </div>
+        <div class="wow__content">
+          <div class="wow__example">
+            <div class="wow__example_title">
+              <h3>Когда близкие и друзья в сборе, радуются и смеются</h3>
+              <p>это мы</p>
+            </div>
+            <div class="wow__example_sep">
+              <svg viewBox="0 0 16 122" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 121.5V0.500122C16 0.500122 11.5146 3.80187 8 3.99988C4.15493 4.2165 0 0.500122 0 0.500122V121.5C6.28936 116.62 9.84424 117.013 16 121.5Z" fill="#7560DF"></path>
+              </svg>
+            </div>
+            <div class="wow__example_sep mob">
+              <svg viewBox="0 0 121 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M121 0L0 0C0 0 3.30175 4.48543 3.49976 8C3.71638 11.8451 0 16 0 16L121 16C116.12 9.71064 116.513 6.15576 121 0Z" fill="#7560DF"></path>
+              </svg>
+            </div>
+            <div class="wow__example_preview">
+                  <div class="wow__example_img"><img loading="lazy" decoding="async" src="assets/images/wow/wow17.webp" alt=""></div>
+                  <div class="wow__example_img"><img loading="lazy" decoding="async" src="assets/images/wow/wow6.webp" alt=""></div>
+            </div>
+          </div>
+          <div class="wow__why">
+            <div class="wow__why_card">Праздник без головной боли — вы празднуете, мы пашем за кулисами.</div>
+            <div class="wow__why_card">Эмоции, которые обсуждают за кофе, у кулеров и в чатах!</div>
+            <div class="wow__why_card">Локации? Наши тематические, старинные лофты или полный open air – все реально!</div>
+          </div>
+          <div class="wow__example reverse">
+            <div class="wow__example_title">
+              <h3>Когда ребенок говорит: это был лучший день рождения!</h3>
+              <p>это мы</p>
+            </div>
+            <div class="wow__example_sep">
+              <svg viewBox="0 0 16 122" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 121.5V0.500122C16 0.500122 11.5146 3.80187 8 3.99988C4.15493 4.2165 0 0.500122 0 0.500122V121.5C6.28936 116.62 9.84424 117.013 16 121.5Z" fill="#7560DF"></path>
+              </svg>
+            </div>
+            <div class="wow__example_sep mob">
+              <svg viewBox="0 0 121 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M121 0L0 0C0 0 3.30175 4.48543 3.49976 8C3.71638 11.8451 0 16 0 16L121 16C116.12 9.71064 116.513 6.15576 121 0Z" fill="#7560DF"></path>
+              </svg>
+            </div>
+            <div class="wow__example_preview">
+                  <div class="wow__example_img"><img loading="lazy" decoding="async" src="assets/images/wow/wow3.webp" alt=""></div>
+                  <div class="wow__example_img"><img loading="lazy" decoding="async" src="assets/images/wow/wow4.webp" alt=""></div>
+            </div>
+          </div>
+          <div class="wow__why">
+            <div class="wow__why_card">Сценарии — как у Гая Ричи.<br class="mob">
+              Стильно – как в Pinterest
+            </div>
+            <div class="wow__why_card">Персональный менеджер, который отвечает быстрее, чем чат-бот</div>
+          </div>
+          <div class="wow__example">
+            <div class="wow__example_title">
+              <h3>Когда у взрослых наворачиваются слезы на празднике</h3>
+              <p>это мы</p>
+            </div>
+            <div class="wow__example_sep">
+              <svg viewBox="0 0 16 122" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 121.5V0.500122C16 0.500122 11.5146 3.80187 8 3.99988C4.15493 4.2165 0 0.500122 0 0.500122V121.5C6.28936 116.62 9.84424 117.013 16 121.5Z" fill="#7560DF"></path>
+              </svg>
+            </div>
+            <div class="wow__example_sep mob">
+              <svg viewBox="0 0 121 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M121 0L0 0C0 0 3.30175 4.48543 3.49976 8C3.71638 11.8451 0 16 0 16L121 16C116.12 9.71064 116.513 6.15576 121 0Z" fill="#7560DF"></path>
+              </svg>
+            </div>
+            <div class="wow__example_preview">
+                  <div class="wow__example_img"><img loading="lazy" decoding="async" src="assets/images/wow/wow15.webp" alt=""></div>
+                  <div class="wow__example_img"><img loading="lazy" decoding="async" src="assets/images/wow/wow16.webp" alt=""></div>
+            </div>
+          </div>
+        </div>
+        <div class="wow__cta"><span class="wow__cta_icon">
+            <svg class="arrow observe" id="icon" viewBox="0 0 205 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M203.29 9.55548C183.232 21.338 118.144 5.24282 118.144 5.24282C106.752 1.27185 100.52 1.11098 96.7673 3.62181C86.5358 10.468 108.406 26.6676 112.066 30.862C121.477 41.6467 121.581 51.7419 97.7866 53.2065C72.1196 54.7863 39.8405 51.8353 17.0983 45.8606C11.0819 44.28 -5.66505 45.1724 7.77807 42.0681C12.6048 40.9535 34.325 34.5107 18.9426 39.4744C17.5719 39.9167 1.70242 43.2508 1.81832 43.7528C2.09887 44.9676 10.2741 47.9159 11.7294 49.3031C14.2518 51.7072 16.8459 52.9809 17.5844 56.1788" stroke="url(#paint0_linear_63_1692)" stroke-width="2" stroke-linecap="round"></path>
+              <defs>
+                <linearGradient id="paint0_linear_63_1692" x1="207.715" y1="28.7179" x2="117.993" y2="36.2996" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#A598EA"></stop>
+                  <stop offset="1" stop-color="#7560DF"></stop>
+                </linearGradient>
+              </defs>
+            </svg></span><a class="wow__cta_btn btn secondary big-md" href="#popup:marquiz_687e460ee62d9e00196931b4"><span class="icon-wrap wow__cta_btn_icon">
+                  <svg>
+                    <use href="assets/images/icons/prize.svg#icon"></use>
+                  </svg></span>Подобрать программу и место праздника</a></div>
+            <div class="wow__emoji emoji-1 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/party.svg#icon" alt=""></div>
+            <div class="wow__emoji emoji-2 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/gift.svg#icon" alt=""></div>
+            <div class="wow__emoji emoji-3 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/party-smile.svg#icon" alt=""></div>
+            <div class="wow__emoji emoji-4 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smile-wow.webp" alt=""></div>
+            <div class="wow__emoji emoji-5 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/brainoff.svg#icon" alt=""></div>
+            <div class="wow__emoji emoji-6 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/love-smile.svg#icon" alt=""></div>
+            <div class="wow__emoji emoji-7 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smiling.svg#icon" alt=""></div>
+      </section>
+      <section class="quiz" id="quiz">
+        <div class="quiz__wrap wrapper">
+          <div class="quiz__title">
+            <h2>У нас есть формула создания идеального праздника</h2>
+            <p>Вы хотите, чтобы праздник запомнился.<br>Мы хотим, чтобы вы потом сказали: “именно так я это и представлял”.</p>
+            <p>Ответьте на &nbsp;<b>4 вопроса<span class="icon-wrap quiz__underline line-1">
+                      <svg>
+                        <use href="assets/images/icons/underline.svg#icon"></use>
+                      </svg></span></b>
+              — и мы подберём &nbsp;<b>2–3 идеи,<span class="icon-wrap quiz__underline line-2">
+                      <svg>
+                        <use href="assets/images/icons/underline.svg#icon"></use>
+                      </svg></span></b>
+              которые попадут в точку.
+            </p>
+          </div>
+          <div class="quiz__content">
+            <div data-marquiz-id="687e4750e62d9e001969321a"></div>
+            <script>
+              (function (t, p) {
+                window.Marquiz
+                  ? Marquiz.add([t, p])
+                  : document.addEventListener('marquizLoaded', function () {
+                      Marquiz.add([t, p]);
+                    });
+              })('Inline', { id: '687e4750e62d9e001969321a', buttonText: '«Старт»', bgColor: '#d34085', textColor: '#ffffff', rounded: true, shadow: 'rgba(211, 64, 133, 0.5)', blicked: true, fixed: false, buttonOnMobile: false, disableOnMobile: false, fullWidth: false });
+            </script>
+          </div>
+        </div>
+      </section>
+      <section class="services">
+        <div class="wrapper">
+          <div class="section-title">
+            <h2>Игровое шоу "Форт Боярд" – это:<span class="icon-wrap section-title__subtitle_icon">
+                    <svg>
+                      <use href="assets/images/icons/borders/border-lg.svg#icon"></use>
+                    </svg></span><span class="icon-wrap section-title__subtitle_icon mob subtitle_higher">
+                    <svg>
+                      <use href="assets/images/icons/borders/border-mob-2.svg#icon"></use>
+                    </svg></span>
+            </h2>
+          </div>
+          <div class="services__content"><span class="icon-wrap services__icons services__gift ">
+                  <svg>
+                    <use href="assets/images/icons/gift.svg"></use>
+                  </svg></span><span class="icon-wrap services__icons services__love ">
+                  <svg>
+                    <use href="assets/images/icons/emoji/love-smile.svg"></use>
+                  </svg></span><span class="icon-wrap services__icons services__party ">
+                  <svg>
+                    <use href="assets/images/icons/emoji/party-smile.svg"></use>
+                  </svg></span><span class="icon-wrap services__icons services__smiling ">
+                  <svg>
+                    <use href="assets/images/icons/emoji/smiling.svg"></use>
+                  </svg></span><span class="icon-wrap services__icons services__brain ">
+                  <svg>
+                    <use href="assets/images/icons/emoji/brainoff.svg"></use>
+                  </svg></span>
+            <div class="services-item__wrap">
+              <div class="services-item services-item_big">
+                    <div class="services-item__img"><img loading="lazy" decoding="async" src="assets/images/services/service13.webp" alt=" image"></div>
+                <div class="services-item__content">
+                  <h3 class="services-item__title">🔑 Праздник под ключ</h3>
+                  <p class="services-item__text">На нас лежит вся организация, вы просто празднуете и отдыхаете</p>
+                </div>
+              </div>
+              <div class="services-item">
+                    <div class="services-item__img"><img loading="lazy" decoding="async" src="assets/images/services/service14.webp" alt=" image"></div>
+                <div class="services-item__content">
+                  <h3 class="services-item__title">🎭 7 уникальных шоу-сценариев</h3>
+                  <p class="services-item__text">На нас лежит вся организация, вы просто празднуете и отдыхаете</p>
+                </div>
+              </div>
+            </div>
+            <div class="services-item__wrap">
+              <div class="services-item">
+                    <div class="services-item__img"><img loading="lazy" decoding="async" src="assets/images/services/service15.webp" alt=" image"></div>
+                <div class="services-item__content">
+                  <h3 class="services-item__title">🏛 Наша площадка в Москве — праздник только для вас</h3>
+                  <p class="services-item__text">На нас лежит вся организация, вы просто празднуете и отдыхаете</p>
+                </div>
+              </div>
+              <div class="services-item services-item_big">
+                    <div class="services-item__img"><img loading="lazy" decoding="async" src="assets/images/services/service16.webp" alt=" image"></div>
+                <div class="services-item__content">
+                  <h3 class="services-item__title">🚐 Выездной праздник где угодно</h3>
+                  <p class="services-item__text">На нас лежит вся организация, вы просто празднуете и отдыхаете</p>
+                </div>
+              </div>
+            </div>
+            <div class="services-item__wrap">
+              <div class="services-item services-item_big">
+                    <div class="services-item__img"><img loading="lazy" decoding="async" src="assets/images/services/service17.webp" alt=" image"></div>
+                <div class="services-item__content">
+                  <h3 class="services-item__title">🌟 Дополнительные шоу и услуги</h3>
+                  <p class="services-item__text">Игровая зона, банкетный зал, профессиональный свет и звук. На площадке — только вы и ваши гости.</p>
+                </div>
+              </div>
+              <div class="services-item">
+                    <div class="services-item__img"><img loading="lazy" decoding="async" src="assets/images/services/service18.webp" alt=" image"></div>
+                <div class="services-item__content">
+                  <h3 class="services-item__title">📸 Фото и видео, которые хочется пересматривать</h3>
+                  <p class="services-item__text">Профессиональная съёмка с монтажом. Финальные титры — это ваши эмоции.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="when">
+        <div class="when__wrap wrapper">
+          <div class="when__title section-title">
+            <h2>Когда у вас планируется праздник?</h2>
+            <div class="section-title__subtitle"><span class="icon-wrap section-title__subtitle_icon">
+                    <svg>
+                      <use href="assets/images/icons/borders/border.svg#icon"></use>
+                    </svg></span><span class="icon-wrap section-title__subtitle_icon mob">
+                    <svg>
+                      <use href="assets/images/icons/borders/border-mob-2.svg#icon"></use>
+                    </svg></span>
+              <p>Пришлем свободные даты вам<br class="desk">
+                в WhatsApp за 5 минут
+              </p>
+            </div>
+          </div>
+          <div class="when__content">
+            <div class="when__card">
+              <h3 class="when__card_title">Ближайшие<b>10 дней<span class="icon-wrap when__card_title_underline">
+                        <svg>
+                          <use href="assets/images/icons/underline-when.svg#icon"></use>
+                        </svg></span></b></h3>
+              <div class="when__card_content"><span class="icon-wrap when__card_arrow">
+                      <svg>
+                        <use href="assets/images/icons/arrows/arrow-when.svg#icon"></use>
+                      </svg></span>
+                <button class="btn secondary when__card_btn" data-dialog-open="dialog5" aria-expanded="false"><span class="icon-wrap when__card_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/prize.svg#icon"></use>
+                        </svg></span><span>Выбрать</span>
+                </button>
+              </div>
+            </div>
+            <div class="when__card">
+              <h3 class="when__card_title">Ближайшие<b>20 дней<span class="icon-wrap when__card_title_underline">
+                        <svg>
+                          <use href="assets/images/icons/underline-when.svg#icon"></use>
+                        </svg></span></b></h3>
+              <div class="when__card_content"><span class="icon-wrap when__card_arrow">
+                      <svg>
+                        <use href="assets/images/icons/arrows/arrow-when.svg#icon"></use>
+                      </svg></span>
+                <button class="btn secondary when__card_btn" data-dialog-open="dialog5" aria-expanded="false"><span class="icon-wrap when__card_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/prize.svg#icon"></use>
+                        </svg></span><span>Выбрать</span>
+                </button>
+              </div>
+            </div>
+            <div class="when__card">
+              <h3 class="when__card_title">Ближайшие<b>30 дней<span class="icon-wrap when__card_title_underline">
+                        <svg>
+                          <use href="assets/images/icons/underline-when.svg#icon"></use>
+                        </svg></span></b></h3>
+              <div class="when__card_content"><span class="icon-wrap when__card_arrow">
+                      <svg>
+                        <use href="assets/images/icons/arrows/arrow-when.svg#icon"></use>
+                      </svg></span>
+                <button class="btn secondary when__card_btn" data-dialog-open="dialog5" aria-expanded="false"><span class="icon-wrap when__card_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/prize.svg#icon"></use>
+                        </svg></span><span>Выбрать</span>
+                </button>
+              </div>
+            </div>
+                <div class="when__emoji emoji-1 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/star.svg#icon"></div>
+                <div class="when__emoji emoji-2 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/heart-growing.svg#icon"></div>
+                <div class="when__emoji emoji-3 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/fire.svg#icon"></div>
+          </div>
+        </div>
+      </section>
+      <section class="show">
+        <div class="show__wrap wrapper">
+          <div class="show__title section-title">
+            <h2>Каждый наш праздник – тематическое игровое шоу</h2>
+            <div class="section-title__subtitle">
+                  <div class="section-title__subtitle_icon"><img loading="lazy" decoding="async" src="assets/images/icons/borders/border-img.svg" alt=""></div><span class="icon-wrap section-title__subtitle_icon mob subtitle_higher">
+                    <svg>
+                      <use href="assets/images/icons/borders/border-high-mob.svg#icon"></use>
+                    </svg></span>Каждый этап — это шаг к&nbsp;<b>эмоциям,</b>
+              которые останутся в памяти
+            </div>
+          </div>
+          <div class="show__content">
+            <div class="show__list">
+              <div class="show__card left turn-l purple">
+                <div class="show__card_hole"></div>
+                <h3 class="show__card_title">Заранее готовим место проведения для шоу</h3>
+                    <div class="show__card_img"><img loading="lazy" decoding="async" src="assets/images/show/show28.webp" alt=""></div>
+                    <div class="show__card_emoji emoji observe top left"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/party-smile.svg" alt=""></div><span class="icon-wrap show__card_arrow purple">
+                  <svg>
+                    <use href="assets/images/icons/arrows/arrow-show.svg#icon"></use>
+                  </svg></span>
+              </div>
+              <div class="show__card right turn-r green">
+                <div class="show__card_hole"></div>
+                <h3 class="show__card_title">Организовываем все с нуля или встраиваемся в вашу программу праздника</h3>
+                    <div class="show__card_img"><img loading="lazy" decoding="async" src="assets/images/show/show32.webp" alt=""></div>
+                    <div class="show__card_emoji pbottom left"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/brainoff.svg" alt=""></div><span class="icon-wrap show__card_arrow green">
+                  <svg>
+                    <use href="assets/images/icons/arrows/arrow-show.svg#icon"></use>
+                  </svg></span>
+              </div>
+              <div class="show__card left turn-r green">
+                <div class="show__card_hole"></div>
+                <h3 class="show__card_title">Делим участников на равные команды и погружаем в легенду шоу</h3>
+                    <div class="show__card_img"><img loading="lazy" decoding="async" src="assets/images/show/show33.webp" alt=""></div><span class="icon-wrap show__card_arrow blue">
+                  <svg>
+                    <use href="assets/images/icons/arrows/arrow-show.svg#icon"></use>
+                  </svg></span>
+              </div>
+              <div class="show__card right turn-l blue">
+                <div class="show__card_hole"></div>
+                <h3 class="show__card_title">Вместе с Паспарту проходим 12 испытаний Форта, отвечаем на загадки Старца, соревнуемся с Мэром Теней, чтобы добраться до золота Форта</h3>
+                    <div class="show__card_img"><img loading="lazy" decoding="async" src="assets/images/show/show34.webp" alt=""></div>
+                    <div class="show__card_emoji pbottom right"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/heart-growing.svg" alt=""></div><span class="icon-wrap show__card_arrow purple">
+                  <svg>
+                    <use href="assets/images/icons/arrows/arrow-show.svg#icon"></use>
+                  </svg></span>
+              </div>
+              <div class="show__card left turn-l purple">
+                <div class="show__card_hole"></div>
+                <h3 class="show__card_title">Объединяем команды в финале и начинаем самую волшебную часть – поздравление изменника в кругу близких и друзей</h3>
+                    <div class="show__card_img"><img loading="lazy" decoding="async" src="assets/images/show/show30.webp" alt=""></div>
+                    <div class="show__card_emoji top right"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smiling.svg" alt=""></div><span class="icon-wrap show__card_arrow purple">
+                  <svg>
+                    <use href="assets/images/icons/arrows/arrow-show.svg#icon"></use>
+                  </svg></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="timer">
+        <div class="timer__wrap wrapper">
+          <div class="timer__title section-title">
+            <h2>Организуем вам такой праздник и подарим<br><span class="timer__title_accent"><span class="icon-wrap timer__title_accent_icon">
+                      <svg>
+                        <use href="assets/images/icons/borders/border-fill.svg#icon"></use>
+                      </svg></span><span class="icon-wrap timer__title_accent_icon mob">
+                      <svg>
+                        <use href="assets/images/icons/borders/border-fill-mob.svg#icon"></use>
+                      </svg></span>серебряное шоу</span></h2><a class="btn timer__btn" href="#quiz"><span class="icon-wrap timer__btn_icon">
+                    <svg>
+                      <use href="assets/images/icons/stars.svg#icon"></use>
+                    </svg></span><span>Забрать подарок</span></a><span class="icon-wrap timer__arrow">
+                  <svg>
+                    <use href="assets/images/icons/arrows/arrow-timer.svg#icon"></use>
+                  </svg></span>
+          </div>
+          <div class="timer__countdown" data-id="timer-children-holiday" data-seconds="300">
+                <div class="timer__countdown_timer"><img loading="lazy" decoding="async" src="assets/images/timer/timerChild.webp" alt=""></div>
+            <div class="timer__countdown_time"></div>
+          </div>
+              <div class="timer__emoji emoji-1"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/confeti-ball.svg#icon" alt=""></div>
+              <div class="timer__emoji emoji-2"><img loading="lazy" decoding="async" src="assets/images/icons/gift.svg#icon" alt=""></div>
+              <div class="timer__emoji emoji-3 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smile-symbol2.svg" alt=""></div>
+              <div class="timer__emoji emoji-4 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smile-symbol1.svg" alt=""></div>
+        </div>
+      </section>
+      <section class="imagine imagine-orange">
+        <div class="imagine__wrap wrapper">
+          <div class="imagine__title section-title">
+            <h2>Давайте представим праздник вашей мечты!</h2>
+            <div class="section-title__subtitle">Что для вас было бы идеальным финалом праздника?<br>Выберите — и&nbsp;<br class="mob"><b>мы подскажем,<span class="icon-wrap imagine__title_underline">
+                      <svg>
+                        <use href="assets/images/icons/underline.svg#icon"></use>
+                      </svg></span></b><br class="mob">
+              как это реализовать!
+            </div>
+          </div>
+          <div class="imagine__content">
+            <div class="imagine__card">
+              <div class="imagine__preview swiper">
+                <div class="swiper-wrapper">
+                      <div class="imagine__preview_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/imagine/imagine1.webp" alt=""></div>
+                      <div class="imagine__preview_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/imagine/imagine2.webp" alt=""></div>
+                      <div class="imagine__preview_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/imagine/imagine3.webp" alt=""></div>
+                </div>
+                <div class="swiper-scrollbar"></div>
+              </div>
+              <div class="imagine__idea">
+                    <div class="imagine__idea_icon"><img loading="lazy" decoding="async" src="assets/images/shield.png" alt=""></div>
+                    <div class="imagine__idea_icon mob"><img loading="lazy" decoding="async" src="assets/images/shield-mob.png" alt=""></div>
+                <div class="imagine__idea_chips">Детские программы</div>
+                <div class="imagine__idea_text">Когда взрослые вернулись в детство с любимым шоу</div><a class="imagine__idea_btn btn big-md secondary" href="#popup:marquiz_687e4757a20d500019dbbf7c">Посмотреть идеи</a><span class="icon-wrap imagine__idea_arrow">
+                      <svg>
+                        <use href="assets/images/icons/arrows/arrow-imagine2.svg#icon"></use>
+                      </svg></span>
+              </div>
+            </div>
+            <div class="imagine__card reverse">
+              <div class="imagine__preview swiper">
+                <div class="swiper-wrapper">
+                      <div class="imagine__preview_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/imagine/imagine31.webp" alt=""></div>
+                      <div class="imagine__preview_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/imagine/imagine32.webp" alt=""></div>
+                      <div class="imagine__preview_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/imagine/imagine16.webp" alt=""></div>
+                </div>
+                <div class="swiper-scrollbar"></div>
+              </div>
+              <div class="imagine__idea long">
+                    <div class="imagine__idea_icon"><img loading="lazy" decoding="async" src="assets/images/shield.png" alt=""></div>
+                    <div class="imagine__idea_icon mob"><img loading="lazy" decoding="async" src="assets/images/shield-mob.png" alt=""></div>
+                <div class="imagine__idea_chips">Детские программы</div>
+                <div class="imagine__idea_text">Когда дети обнимаются, танцуют и становяться ближе с родителями и друзьями</div><a class="imagine__idea_btn btn big-md secondary" href="#popup:marquiz_687e4757a20d500019dbbf7c">Посмотреть идеи</a><span class="icon-wrap imagine__idea_arrow">
+                      <svg>
+                        <use href="assets/images/icons/arrows/arrow-imagine2.svg#icon"></use>
+                      </svg></span>
+              </div>
+            </div>
+            <div class="imagine__card">
+              <div class="imagine__preview swiper">
+                <div class="swiper-wrapper">
+                      <div class="imagine__preview_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/imagine/imagine13.webp" alt=""></div>
+                      <div class="imagine__preview_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/imagine/imagine14.webp" alt=""></div>
+                      <div class="imagine__preview_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/imagine/imagine15.webp" alt=""></div>
+                </div>
+                <div class="swiper-scrollbar"></div>
+              </div>
+              <div class="imagine__idea">
+                    <div class="imagine__idea_icon"><img loading="lazy" decoding="async" src="assets/images/shield.png" alt=""></div>
+                    <div class="imagine__idea_icon mob"><img loading="lazy" decoding="async" src="assets/images/shield-mob.png" alt=""></div>
+                <div class="imagine__idea_chips">Детские программы</div>
+                <div class="imagine__idea_text">Когда видишь своих близких и друзей счастливыми</div><a class="imagine__idea_btn btn big-md secondary" href="#popup:marquiz_687e4757a20d500019dbbf7c">Посмотреть идеи</a><span class="icon-wrap imagine__idea_arrow">
+                      <svg>
+                        <use href="assets/images/icons/arrows/arrow-imagine2.svg#icon"></use>
+                      </svg></span>
+              </div>
+            </div>
+                <div class="imagine__emoji emoji-5 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/bottle.svg" alt=""></div>
+                <div class="imagine__emoji emoji-6 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/tumbler.svg" alt=""></div>
+                <div class="imagine__emoji emoji-7 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/glasses.svg" alt=""></div>
+          </div>
+        </div>
+      </section>
+      <section class="example">
+        <div class="example__wrap wrapper">
+          <div class="example__title section-title">
+            <h2>Примеры наших мероприятий</h2>
+            <p class="section-title__subtitle"><span class="icon-wrap example__title_accent_icon">
+                    <svg>
+                      <use href="assets/images/icons/borders/border-fill.svg#icon"></use>
+                    </svg></span><span class="icon-wrap example__title_accent_icon mob">
+                    <svg>
+                      <use href="assets/images/icons/borders/border-fill-mob.svg#icon"></use>
+                    </svg></span>Живые фото, видео и эмоции наших героев,<br>в которых легко представить свой праздник.
+            </p>
+          </div>
+          <div class="example__content">
+            <div class="example__inst swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="example__inst_slider swiper">
+                    <div class="swiper-wrapper">
+                          <div class="example__inst_slider_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/example/example3.webp" alt=""></div>
+                          <div class="example__inst_slider_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/example/example4.webp" alt=""></div>
+                          <div class="example__inst_slider_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/example/example5.webp" alt=""></div>
+                          <div class="example__inst_slider_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/example/example4.webp" alt=""></div>
+                          <div class="example__inst_slider_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/example/example3.webp" alt=""></div>
+                          <div class="example__inst_slider_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/example/example4.webp" alt=""></div>
+                    </div>
+                    <div class="example__inst_slider_pagination"></div>
+                    <div class="example__inst_slider_name">Форт Боярд</div><span class="icon-wrap example__inst_slider_icon">
+                          <svg>
+                            <use href="assets/images/icons/examples-inst.svg#icon"></use>
+                          </svg></span>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="example__inst_slider swiper">
+                    <div class="swiper-wrapper">
+                          <div class="example__inst_slider_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/example/example4.webp" alt=""></div>
+                          <div class="example__inst_slider_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/example/example3.webp" alt=""></div>
+                          <div class="example__inst_slider_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/example/example5.webp" alt=""></div>
+                    </div>
+                    <div class="example__inst_slider_pagination"></div>
+                    <div class="example__inst_slider_name">Казино «Город Грехов»</div><span class="icon-wrap example__inst_slider_icon">
+                          <svg>
+                            <use href="assets/images/icons/examples-inst.svg#icon"></use>
+                          </svg></span>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="example__inst_slider swiper">
+                    <div class="swiper-wrapper">
+                          <div class="example__inst_slider_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/example/example5.webp" alt=""></div>
+                          <div class="example__inst_slider_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/example/example4.webp" alt=""></div>
+                          <div class="example__inst_slider_img swiper-slide"><img loading="lazy" decoding="async" src="assets/images/example/example3.webp" alt=""></div>
+                    </div>
+                    <div class="example__inst_slider_pagination"></div>
+                    <div class="example__inst_slider_name">Форт Боярд</div><span class="icon-wrap example__inst_slider_icon">
+                          <svg>
+                            <use href="assets/images/icons/examples-inst.svg#icon"></use>
+                          </svg></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="example__inst_filter"></div>
+            <div class="example__dialog">
+              <div class="example__dialog_wrap">
+                <div class="example__msg msg1">Самый эмоциональный праздник!</div>
+                <div class="example__msg msg2">Даже наш папа на фото радуется!</div>
+                <div class="example__msg msg3">Никогда не видела своих учеников такими сплоченными.</div>
+                <div class="example__msg msg4">Я даже не могла себе представить такой необычный Новый год!</div>
+                <div class="example__msg msg5">Поздравления именинника у вас – это что-то!</div>
+                    <div class="example__emoji emoji-1 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smiling-hearts.svg#icon" alt=""></div>
+                    <div class="example__emoji emoji-2 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/fire.svg#icon" alt=""></div>
+                    <div class="example__emoji emoji-3 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/cowboy.svg#icon" alt=""></div>
+                    <div class="example__emoji emoji-4 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/heart-growing.svg#icon" alt=""></div>
+              </div>
+            </div>
+            <div class="example__cta"><span class="example__cta_arrow">
+                <svg class="arrow observe" id="icon" viewBox="0 0 103 65" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M3.59898 1.93333C0.80384 12.7488 -2.25784 30.8165 19.6806 31.2962C25.8943 31.4321 35.8689 24.3859 32.2593 17.1079C27.4459 7.40274 15.2781 17.6955 13.9125 24.3638C10.315 41.9307 28.7145 57.5438 43.9717 61.7354C56.7844 65.2555 70.7379 62.0829 82.7722 57.3984C88.4174 55.201 92.2339 50.897 97.5497 48.4769C105.773 44.733 96.8398 53.7545 94.9221 58.248C91.0035 67.4294 99.5201 51.743 100.89 48.5853C103.15 43.3751 86.3258 41.922 81.1239 40.2856" stroke="currentcolor" stroke-width="2" stroke-linecap="round"></path>
+                </svg></span>
+              <button class="example__cta_btn btn big secondary arrow"><span class="icon-wrap example__cta_btn_icon arrow">
+                      <svg>
+                        <use href="assets/images/icons/arrow-long.svg#icon"></use>
+                      </svg></span><span>Следующая история</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="media">
+        <div class="section-title">
+          <h2>Яркие моменты наших праздников</h2><span class="icon-wrap section-title__subtitle_icon">
+                <svg>
+                  <use href="assets/images/icons/borders/border-lg.svg#icon"></use>
+                </svg></span><span class="icon-wrap section-title__subtitle_icon mob">
+                <svg>
+                  <use href="assets/images/icons/borders/border-mob-2.svg#icon"></use>
+                </svg></span>
+        </div>
+        <div class="media">
+          <div class="media__content">
+            <div class="media__categories wrapper">
+              <div class="media-categories__blur"></div>
+              <div class="swiper media-categories" id="media-categories">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <button class="tags__link active" data-group="children-holiday">Детские праздники</button>
+                  </div>
+                  <div class="swiper-slide">
+                    <button class="tags__link" data-group="fort-boyard">Форт Боярд</button>
+                  </div>
+                </div>
+              </div>
+              <div class="media-categories__control">
+                <button class="media-categories__prev" aria-label="Предыдущий слайд"><span class="icon-wrap">
+                        <svg>
+                          <use href="assets/images/icons/arrow.svg#icon"></use>
+                        </svg></span>
+                </button>
+                <button class="media-categories__next" aria-label="Следующий слайд"><span class="icon-wrap">
+                        <svg>
+                          <use href="assets/images/icons/arrow.svg#icon"></use>
+                        </svg></span>
+                </button>
+              </div>
+            </div>
+            <div class="media__section">
+              <div class="swiper media-slider" id="media-slider-1">
+                <div class="swiper-wrapper media-slider__wrapper">
+                  <div class="swiper-slide media-slide__item video"><a class="video__link" href="https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/">
+                          <div class="video__media"><img loading="lazy" decoding="async" src="assets/images/children/children-scenarios-media-1-0.png" alt="image"></div></a>
+                    <button class="video__button" aria-label="button play"><img src="/event-master/assets/images/icons/play.svg" alt="image"></button>
+                  </div>
+                  <div class="swiper-slide media-slide__item"><a href="assets/images/children/children-scenarios-media-1-1.png" data-fancybox="gallery" data-caption="Single image"><img src="/event-master/assets/images/children/children-scenarios-media-1-1.png" alt="image"></a></div>
+                  <div class="swiper-slide media-slide__item video"><a class="video__link" href="https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/">
+                          <div class="video__media"><img loading="lazy" decoding="async" src="assets/images/children/children-scenarios-media-1-2.png" alt="image"></div></a>
+                    <button class="video__button" aria-label="button play"><img src="/event-master/assets/images/icons/play.svg" alt="image"></button>
+                  </div>
+                  <div class="swiper-slide media-slide__item video"><a class="video__link" href="https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/">
+                          <div class="video__media"><img loading="lazy" decoding="async" src="assets/images/children/children-scenarios-media-1-3.png" alt="image"></div></a>
+                    <button class="video__button" aria-label="button play"><img src="/event-master/assets/images/icons/play.svg" alt="image"></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="media__section" data-group="children-holiday">
+              <div class="media-slider-1 swiper media-slider">
+                <div class="swiper-wrapper media-slider__wrapper">
+                  <div class="swiper-slide media-slide__item video"><a class="video__link" href="https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/">
+                          <div class="video__media"><img loading="lazy" decoding="async" src="assets/images/gallery/slider1-0.png" alt="image"></div></a>
+                    <button class="video__button" aria-label="button play"><img src="/event-master/assets/images/icons/play.svg" alt="image"></button>
+                  </div>
+                  <div class="swiper-slide media-slide__item"><a href="assets/images/gallery/slider1-1.png" data-fancybox="children-holiday" data-caption="Single image"><img src="/event-master/assets/images/gallery/slider1-1.png" alt="image"></a></div>
+                  <div class="swiper-slide media-slide__item video"><a class="video__link" href="https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/">
+                          <div class="video__media"><img loading="lazy" decoding="async" src="assets/images/gallery/slider1-2.png" alt="image"></div></a>
+                    <button class="video__button" aria-label="button play"><img src="/event-master/assets/images/icons/play.svg" alt="image"></button>
+                  </div>
+                  <div class="swiper-slide media-slide__item"><a href="assets/images/gallery/slider1-1.png" data-fancybox="children-holiday" data-caption="Single image"><img src="/event-master/assets/images/gallery/slider1-1.png" alt="image"></a></div>
+                  <div class="swiper-slide media-slide__item video"><a class="video__link" href="https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/">
+                          <div class="video__media"><img loading="lazy" decoding="async" src="assets/images/gallery/slider1-2.png" alt="image"></div></a>
+                    <button class="video__button" aria-label="button play"><img src="/event-master/assets/images/icons/play.svg" alt="image"></button>
+                  </div>
+                  <div class="swiper-slide media-slide__item video"><a class="video__link" href="https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/">
+                          <div class="video__media"><img loading="lazy" decoding="async" src="assets/images/gallery/slider1-3.png" alt="image"></div></a>
+                    <button class="video__button" aria-label="button play"><img src="/event-master/assets/images/icons/play.svg" alt="image"></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="media__section" data-group="children-holiday">
+              <div class="media-slider-2 swiper media-slider">
+                <div class="swiper-wrapper media-slider__wrapper">
+                  <div class="swiper-slide media-slide__item video" data-group="children-holiday"><a class="video__link" href="https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/">
+                          <div class="video__media"><img loading="lazy" decoding="async" src="assets/images/gallery/slider2-0.png" alt="image"></div></a>
+                    <button class="video__button" aria-label="button play"><img src="/event-master/assets/images/icons/play.svg" alt="image"></button>
+                  </div>
+                  <div class="swiper-slide media-slide__item" data-group="children-holiday"><a href="assets/images/gallery/slider2-1.png" data-fancybox="children-holiday" data-caption="Single image"><img src="/event-master/assets/images/gallery/slider2-1.png" alt="image"></a></div>
+                  <div class="swiper-slide media-slide__item" data-group="children-holiday"><a href="assets/images/gallery/slider2-2.png" data-fancybox="children-holiday" data-caption="Single image"><img src="/event-master/assets/images/gallery/slider2-2.png" alt="image"></a></div>
+                  <div class="swiper-slide media-slide__item" data-group="children-holiday"><a href="assets/images/gallery/slider2-1.png" data-fancybox="children-holiday" data-caption="Single image"><img src="/event-master/assets/images/gallery/slider2-1.png" alt="image"></a></div>
+                  <div class="swiper-slide media-slide__item" data-group="children-holiday"><a href="assets/images/gallery/slider2-2.png" data-fancybox="children-holiday" data-caption="Single image"><img src="/event-master/assets/images/gallery/slider2-2.png" alt="image"></a></div>
+                  <div class="swiper-slide media-slide__item" data-group="children-holiday"><a href="assets/images/gallery/slider2-3.png" data-fancybox="children-holiday" data-caption="Single image"><img src="/event-master/assets/images/gallery/slider2-3.png" alt="image"></a></div>
+                </div>
+              </div>
+            </div>
+            <div class="media__section" data-group="fort-boyard">
+              <div class="media-slider-1 swiper media-slider">
+                <div class="swiper-wrapper media-slider__wrapper">
+                  <div class="swiper-slide media-slide__item video"><a class="video__link" href="https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/">
+                          <div class="video__media"><img loading="lazy" decoding="async" src="assets/images/gallery/slider1-0.png" alt="image"></div></a>
+                    <button class="video__button" aria-label="button play"><img src="/event-master/assets/images/icons/play.svg" alt="image"></button>
+                  </div>
+                  <div class="swiper-slide media-slide__item"><a href="assets/images/gallery/slider1-1.png" data-fancybox="children-holiday" data-caption="Single image"><img src="/event-master/assets/images/gallery/slider1-1.png" alt="image"></a></div>
+                  <div class="swiper-slide media-slide__item video"><a class="video__link" href="https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/">
+                          <div class="video__media"><img loading="lazy" decoding="async" src="assets/images/gallery/slider1-2.png" alt="image"></div></a>
+                    <button class="video__button" aria-label="button play"><img src="/event-master/assets/images/icons/play.svg" alt="image"></button>
+                  </div>
+                  <div class="swiper-slide media-slide__item"><a href="assets/images/gallery/slider1-1.png" data-fancybox="children-holiday" data-caption="Single image"><img src="/event-master/assets/images/gallery/slider1-1.png" alt="image"></a></div>
+                  <div class="swiper-slide media-slide__item video"><a class="video__link" href="https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/">
+                          <div class="video__media"><img loading="lazy" decoding="async" src="assets/images/gallery/slider1-2.png" alt="image"></div></a>
+                    <button class="video__button" aria-label="button play"><img src="/event-master/assets/images/icons/play.svg" alt="image"></button>
+                  </div>
+                  <div class="swiper-slide media-slide__item video"><a class="video__link" href="https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/">
+                          <div class="video__media"><img loading="lazy" decoding="async" src="assets/images/gallery/slider1-3.png" alt="image"></div></a>
+                    <button class="video__button" aria-label="button play"><img src="/event-master/assets/images/icons/play.svg" alt="image"></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="media__section" data-group="fort-boyard"></div>
+            <div class="media-slider-2 swiper media-slider">
+              <div class="swiper-wrapper media-slider__wrapper">
+                <div class="swiper-slide media-slide__item video" data-group="children-holiday"><a class="video__link" href="https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/">
+                        <div class="video__media"><img loading="lazy" decoding="async" src="assets/images/gallery/slider2-0.png" alt="image"></div></a>
+                  <button class="video__button" aria-label="button play"><img src="/event-master/assets/images/icons/play.svg" alt="image"></button>
+                </div>
+                <div class="swiper-slide media-slide__item" data-group="children-holiday"><a href="assets/images/gallery/slider2-1.png" data-fancybox="children-holiday" data-caption="Single image"><img src="/event-master/assets/images/gallery/slider2-1.png" alt="image"></a></div>
+                <div class="swiper-slide media-slide__item" data-group="children-holiday"><a href="assets/images/gallery/slider2-2.png" data-fancybox="children-holiday" data-caption="Single image"><img src="/event-master/assets/images/gallery/slider2-2.png" alt="image"></a></div>
+                <div class="swiper-slide media-slide__item" data-group="children-holiday"><a href="assets/images/gallery/slider2-1.png" data-fancybox="children-holiday" data-caption="Single image"><img src="/event-master/assets/images/gallery/slider2-1.png" alt="image"></a></div>
+                <div class="swiper-slide media-slide__item" data-group="children-holiday"><a href="assets/images/gallery/slider2-2.png" data-fancybox="children-holiday" data-caption="Single image"><img src="/event-master/assets/images/gallery/slider2-2.png" alt="image"></a></div>
+                <div class="swiper-slide media-slide__item" data-group="children-holiday"><a href="assets/images/gallery/slider2-3.png" data-fancybox="children-holiday" data-caption="Single image"><img src="/event-master/assets/images/gallery/slider2-3.png" alt="image"></a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="team">
+        <div class="team__wrap wrapper">
+          <div class="team__title section-title">
+            <h2>Наша команда, за которую не стыдно</h2>
+            <div class="section-title__subtitle"><span class="icon-wrap section-title__subtitle_icon">
+                    <svg>
+                      <use href="assets/images/icons/borders/border-lg.svg#icon"></use>
+                    </svg></span><span class="icon-wrap section-title__subtitle_icon mob">
+                    <svg>
+                      <use href="assets/images/icons/borders/border-high-mob.svg#icon"></use>
+                    </svg></span>
+              <p>Мы не просто делаем праздники. Мы делаем то самое чувство,<br class="desk">
+                когда&nbsp;<b>«всё пошло по плану, но неожиданно круче».</b><br class="desk">
+                У вас один праздник — у нас сотни, но каждый — как первый.
+              </p>
+            </div>
+          </div>
+          <div class="team__content">
+            <div class="team__slider swiper">
+              <div class="team__slider_controls slider-controls">
+                <button class="team__slider_btn slider-btn prev" aria-label="Предыдущий слайд"><span class="icon-wrap team__slider_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/arrow.svg#icon"></use>
+                        </svg></span>
+                </button>
+                <div class="team__slider_pagination slider-pagination swiper-pagination"></div>
+                <button class="team__slider_btn slider-btn next" aria-label="Следующий слайд"><span class="icon-wrap team__slider_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/arrow.svg#icon"></use>
+                        </svg></span>
+                </button>
+              </div>
+              <div class="swiper-wrapper">
+                <div class="team__slider_card swiper-slide">
+                      <div class="team__slider_card_img"><img loading="lazy" decoding="async" src="assets/images/teamAbout/team1.webp" alt=""></div>
+                  <div class="team__slider_card_chips">Художественный руководитель</div>
+                  <div class="team__slider_card_text">
+                    <h3>Павел</h3>
+                    <p>Видит праздник ещё до того, как включили свет. Павел создаёт атмосферу, в которой даже стул — реквизит, а пауза — часть сценария.</p>
+                  </div>
+                </div>
+                <div class="team__slider_card swiper-slide">
+                      <div class="team__slider_card_img"><img loading="lazy" decoding="async" src="assets/images/teamAbout/team2.webp" alt=""></div>
+                  <div class="team__slider_card_chips">Актер</div>
+                  <div class="team__slider_card_text">
+                    <h3>Дима</h3>
+                    <p>Если он в образе — не отличить от оригинала. Умеет быть и добрым сумасшедшим, и строгим судьёй, и дерзким пиратом.</p>
+                  </div>
+                </div>
+                <div class="team__slider_card swiper-slide">
+                      <div class="team__slider_card_img"><img loading="lazy" decoding="async" src="assets/images/teamAbout/team3.webp" alt=""></div>
+                  <div class="team__slider_card_chips">Ведущая</div>
+                  <div class="team__slider_card_text">
+                    <h3>Элина</h3>
+                    <p>Заводит зал быстрее, чем диджей на рейве. Улыбнётся — и все расслабились. Заговорит — и взрослые включаются, как дети.</p>
+                  </div>
+                </div>
+                <div class="team__slider_card swiper-slide">
+                      <div class="team__slider_card_img"><img loading="lazy" decoding="async" src="assets/images/teamAbout/team4.webp" alt=""></div>
+                  <div class="team__slider_card_chips">Актер</div>
+                  <div class="team__slider_card_text">
+                    <h3>Дима</h3>
+                    <p>Харизма на максималках. Его энергия поднимает даже скептиков со стульев.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="team__cta"><span class="team__cta_arrow">
+                <svg class="arrow observe" id="icon" viewBox="0 0 223 61" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M221.366 9.95265C199.362 22.6448 128.379 5.12032 128.379 5.12032C115.964 0.80614 109.157 0.61971 105.038 3.32544C93.8077 10.7031 117.576 28.2532 121.542 32.7932C131.739 44.4666 131.775 55.3761 105.769 56.9108C77.7159 58.5662 42.4747 55.312 17.6755 48.8096C11.1149 47.0893 -7.1875 48.02 7.52275 44.6924C12.8044 43.4977 36.5829 36.5792 19.7397 41.9121C18.2388 42.3873 0.876117 45.9583 0.998862 46.5009C1.29597 47.8143 10.2044 51.0169 11.7836 52.5188C14.5207 55.122 17.3448 56.5035 18.1269 59.9608" stroke="url(#paint0_linear_81_1246)" stroke-width="2" stroke-linecap="round"></path>
+                  <defs>
+                    <linearGradient id="paint0_linear_81_1246" x1="226.052" y1="30.6693" x2="127.948" y2="38.3475" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#A598EA"></stop>
+                      <stop offset="1" stop-color="#7560DF"></stop>
+                    </linearGradient>
+                  </defs>
+                </svg></span><a class="team__cta_btn btn big-md secondary" href="#popup:marquiz_687e4757a20d500019dbbf7c"><span class="icon-wrap team__cta_btn_icon">
+                      <svg>
+                        <use href="assets/images/icons/prize.svg#icon"></use>
+                      </svg></span>Подобрать программу и место праздника</a></div>
+                <div class="team__emoji emoji-1 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/star.svg#icon" alt=""></div>
+                <div class="team__emoji emoji-2 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/cat-hearts.svg#icon" alt=""></div>
+                <div class="team__emoji emoji-3 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/heart-fire.svg#icon" alt=""></div>
+                <div class="team__emoji emoji-4 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/cupcake.svg#icon" alt=""></div>
+                <div class="team__emoji emoji-5 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smiling-hearts.svg#icon" alt=""></div>
+          </div>
+        </div>
+      </section>
+      <section class="homeReviews" id="homeReviews">
+        <div class="homeReviews__wrap wrapper">
+          <div class="homeReviews__title section-title">
+            <h2>Отзывы о нашей работе по организации мероприятий</h2>
+            <div class="section-title__subtitle">
+                  <div class="section-title__subtitle_icon"><img loading="lazy" decoding="async" src="assets/images/icons/borders/border-img.svg" alt=""></div><span class="icon-wrap section-title__subtitle_icon mob">
+                    <svg>
+                      <use href="assets/images/icons/borders/border-mob-2.svg#icon"></use>
+                    </svg></span>
+              <p>ОСТОРОЖНО: большие дозы&nbsp;<b>капслока и "ВАУ!!"</b></p>
+            </div>
+          </div>
+          <div class="homeReviews__content">
+            <div class="homeReviews__slider swiper">
+              <div class="homeReviews__slider_controls slider-controls">
+                <button class="homeReviews__slider_btn slider-btn prev" aria-label="Предыдущий слайд"><span class="icon-wrap homeReviews__slider_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/arrow.svg#icon"></use>
+                        </svg></span>
+                </button>
+                <div class="homeReviews__slider_pagination slider-pagination swiper-pagination"></div>
+                <button class="homeReviews__slider_btn slider-btn next" aria-label="Следующий слайд"><span class="icon-wrap homeReviews__slider_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/arrow.svg#icon"></use>
+                        </svg></span>
+                </button>
+              </div>
+              <div class="swiper-wrapper">
+                <div class="homeReviews__card swiper-slide">
+                  <div class="homeReviews__card_slider swiper">
+                    <div class="swiper-wrapper">
+                      <div class="homeReviews__card_slide swiper-slide"><img decoding="async" loading="lazy" src="assets/images/reviews/review1.webp" alt=""></div>
+                      <div class="homeReviews__card_slide swiper-slide"><img decoding="async" loading="lazy" src="assets/images/reviews/review1.webp" alt=""></div>
+                      <div class="homeReviews__card_slide swiper-slide"><img decoding="async" loading="lazy" src="assets/images/reviews/review1.webp" alt=""></div>
+                    </div>
+                    <div class="homeReviews__card_slider_controls slider-controls small">
+                      <button class="homeReviews__card_slider_btn slider-btn prev" aria-label="Предыдущий слайд"><span class="icon-wrap">
+                              <svg>
+                                <use href="assets/images/icons/arrow.svg#icon"></use>
+                              </svg></span>
+                      </button>
+                      <div class="homeReviews__card_slider_pagination slider-pagination swiper-pagination"></div>
+                      <button class="homeReviews__card_slider_btn slider-btn prev" aria-label="Следующий слайд"><span class="icon-wrap">
+                              <svg>
+                                <use href="assets/images/icons/arrow.svg#icon"></use>
+                              </svg></span>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="homeReviews__card_text">
+                    <div class="homeReviews__card_review">
+                      <p>“Я боялась, что дети устанут.<br>А они потом ещё просили повторить!”</p>
+                    </div>
+                    <div class="homeReviews__card_author">
+                          <div class="homeReviews__card_author_img"><img loading="lazy" decoding="async" src="assets/images/avatars/avatar6.webp" alt=""></div>
+                      <div class="homeReviews__card_author_text"><span class="name">Анна</span><span>Артем и его мама – Анна</span></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="homeReviews__card swiper-slide">
+                  <div class="homeReviews__card_slider swiper">
+                    <div class="swiper-wrapper">
+                      <div class="homeReviews__card_slide swiper-slide"><img decoding="async" loading="lazy" src="assets/images/reviews/review7.webp" alt=""></div>
+                      <div class="homeReviews__card_slide swiper-slide"><img decoding="async" loading="lazy" src="assets/images/reviews/review7.webp" alt=""></div>
+                      <div class="homeReviews__card_slide swiper-slide"><img decoding="async" loading="lazy" src="assets/images/reviews/review7.webp" alt=""></div>
+                    </div>
+                    <div class="homeReviews__card_slider_controls slider-controls small">
+                      <button class="homeReviews__card_slider_btn slider-btn prev" aria-label="Предыдущий слайд"><span class="icon-wrap">
+                              <svg>
+                                <use href="assets/images/icons/arrow.svg#icon"></use>
+                              </svg></span>
+                      </button>
+                      <div class="homeReviews__card_slider_pagination slider-pagination swiper-pagination"></div>
+                      <button class="homeReviews__card_slider_btn slider-btn prev" aria-label="Следующий слайд"><span class="icon-wrap">
+                              <svg>
+                                <use href="assets/images/icons/arrow.svg#icon"></use>
+                              </svg></span>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="homeReviews__card_text">
+                    <div class="homeReviews__card_review">
+                      <p>"Это был удивительный опыт для всей нашей семьи"</p>
+                    </div>
+                    <div class="homeReviews__card_author">
+                          <div class="homeReviews__card_author_img"><img loading="lazy" decoding="async" src="assets/images/avatars/avatar7.webp" alt=""></div>
+                      <div class="homeReviews__card_author_text"><span>Ирина</span><span>Ирина о дне рождения друга</span></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="homeReviews__card swiper-slide">
+                  <div class="homeReviews__card_slider swiper">
+                    <div class="swiper-wrapper">
+                      <div class="homeReviews__card_slide swiper-slide"><img decoding="async" loading="lazy" src="assets/images/reviews/wow6.webp" alt=""></div>
+                      <div class="homeReviews__card_slide swiper-slide"><img decoding="async" loading="lazy" src="assets/images/reviews/wow6.webp" alt=""></div>
+                      <div class="homeReviews__card_slide swiper-slide"><img decoding="async" loading="lazy" src="assets/images/reviews/wow6.webp" alt=""></div>
+                    </div>
+                    <div class="homeReviews__card_slider_controls slider-controls small">
+                      <button class="homeReviews__card_slider_btn slider-btn prev" aria-label="Предыдущий слайд"><span class="icon-wrap">
+                              <svg>
+                                <use href="assets/images/icons/arrow.svg#icon"></use>
+                              </svg></span>
+                      </button>
+                      <div class="homeReviews__card_slider_pagination slider-pagination swiper-pagination"></div>
+                      <button class="homeReviews__card_slider_btn slider-btn prev" aria-label="Следующий слайд"><span class="icon-wrap">
+                              <svg>
+                                <use href="assets/images/icons/arrow.svg#icon"></use>
+                              </svg></span>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="homeReviews__card_text">
+                    <div class="homeReviews__card_review">
+                      <p>«Коллега, которого все считали “роботом”, выиграл главный приз — и смеялся, как будто ему 10»</p>
+                    </div>
+                    <div class="homeReviews__card_author">
+                          <div class="homeReviews__card_author_img"><img loading="lazy" decoding="async" src="assets/images/avatars/avatar2.webp" alt=""></div>
+                      <div class="homeReviews__card_author_text"><span>Александр</span><span>Александр о своем корпоративе</span></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="homeReviews__card swiper-slide">
+                  <div class="homeReviews__card_slider swiper">
+                    <div class="swiper-wrapper">
+                      <div class="homeReviews__card_slide swiper-slide"><img decoding="async" loading="lazy" src="assets/images/reviews/review1.webp" alt=""></div>
+                      <div class="homeReviews__card_slide swiper-slide"><img decoding="async" loading="lazy" src="assets/images/reviews/review2.webp" alt=""></div>
+                      <div class="homeReviews__card_slide swiper-slide"><img decoding="async" loading="lazy" src="assets/images/reviews/review3.webp" alt=""></div>
+                    </div>
+                    <div class="homeReviews__card_slider_controls slider-controls small">
+                      <button class="homeReviews__card_slider_btn slider-btn prev" aria-label="Предыдущий слайд"><span class="icon-wrap">
+                              <svg>
+                                <use href="assets/images/icons/arrow.svg#icon"></use>
+                              </svg></span>
+                      </button>
+                      <div class="homeReviews__card_slider_pagination slider-pagination swiper-pagination"></div>
+                      <button class="homeReviews__card_slider_btn slider-btn prev" aria-label="Следующий слайд"><span class="icon-wrap">
+                              <svg>
+                                <use href="assets/images/icons/arrow.svg#icon"></use>
+                              </svg></span>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="homeReviews__card_text">
+                    <div class="homeReviews__card_review">
+                      <p>«Она обычно стороной обходит всё шумное. А тут — в команде, бегает, орёт. Я стояла и просто не узнавала её. В хорошем смысле.»</p>
+                    </div>
+                    <div class="homeReviews__card_author">
+                          <div class="homeReviews__card_author_img"><img loading="lazy" decoding="async" src="assets/images/avatars/avatar1.webp" alt=""></div>
+                      <div class="homeReviews__card_author_text"><span>Ольга</span><span>Ольга о празднике дочери</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="homeReviews__ya">
+              <div class="homeReviews__ya_title">
+                <h2>Отзывы наших клиентов</h2>
+                <p>Прочитайте реальные отзывы о наших магазинах прямо<br class="desk">
+                  на сайте или оставьте его на Яндекс.Картах
+                </p>
+              </div>
+              <div class="homeReviews__ya_reviews">
+                <iframe style="width: 100%; height: 100%; border: 1px solid #e6e6e6; border-radius: 8px; box-sizing: border-box" src="https://yandex.ru/maps-reviews-widget/64929197928?comments"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="faq" id="faq">
+        <div class="faq__wrap wrapper">
+          <div class="faq__title section-title">
+            <h2>Часто задаваемые вопросы про организацию праздников</h2>
+            <div class="section-title__subtitle"><span class="icon-wrap section-title__subtitle_icon">
+                    <svg>
+                      <use href="assets/images/icons/borders/border.svg#icon"></use>
+                    </svg></span><span class="icon-wrap section-title__subtitle_icon mob">
+                    <svg>
+                      <use href="assets/images/icons/borders/border-mob-2.svg#icon"></use>
+                    </svg></span>
+              <p><b>99% клиентов</b> приходят с этими вопросами. Ответим и вам — заранее.</p>
+            </div>
+          </div>
+          <div class="faq__content">
+            <div class="faq__slider swiper">
+              <div class="faq__slider_controls slider-controls">
+                <button class="faq__slider_btn slider-btn prev" aria-label="Предыдущий слайд"><span class="icon-wrap faq__slider_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/arrow.svg#icon"></use>
+                        </svg></span>
+                </button>
+                <div class="faq__slider_pagination slider-pagination swiper-pagination"></div>
+                <button class="faq__slider_btn slider-btn next" aria-label="Следующий слайд"><span class="icon-wrap faq__slider_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/arrow.svg#icon"></use>
+                        </svg></span>
+                </button>
+              </div>
+              <div class="swiper-wrapper">
+                <div class="faq__card swiper-slide">
+                  <div class="faq__card_question">
+                    <div class="faq__card_chips">Вопрос?</div>
+                    <div class="faq__card_title">Можно ли заказать только квест, без банкета?</div>
+                  </div>
+                  <div class="faq__card_answer">
+                    <div class="faq__card_chips light">Ответ!</div>
+                    <p>Да! Мы гибкие. Вы можете взять только программу, или наоборот — оформление и кейтеринг без ведущего. Всё под вас.</p>
+                    <p>Узнать стоимость такой программы?</p>
+                    <button class="faq__card_btn btn big-md" data-dialog-open="dialog1"><span class="icon-wrap faq__card_btn_icon">
+                            <svg>
+                              <use href="assets/images/icons/stars.svg#icon"></use>
+                            </svg></span><span>Подробнее</span>
+                    </button><span class="icon-wrap faq__card_arrow">
+                          <svg>
+                            <use href="assets/images/icons/arrows/arrow-faq.svg#icon"></use>
+                          </svg></span>
+                  </div>
+                </div>
+                <div class="faq__card swiper-slide">
+                  <div class="faq__card_question">
+                    <div class="faq__card_chips">Вопрос?</div>
+                    <div class="faq__card_title">Что входит в “праздник под ключ”?</div>
+                  </div>
+                  <div class="faq__card_answer">
+                    <div class="faq__card_chips light">Ответ!</div>
+                    <p>Сценарий, площадка, шоу, еда, декор, подарки, ведущий, координация, реквизит — весь цикл. Вы просто приходите<br>и наслаждаетесь.</p>
+                    <p>Сколько стоит праздник под ключ?</p>
+                    <button class="faq__card_btn btn big" data-dialog-open="dialog2"><span class="icon-wrap faq__card_btn_icon">
+                            <svg>
+                              <use href="assets/images/icons/stars.svg#icon"></use>
+                            </svg></span><span>Подробнее</span>
+                    </button><span class="icon-wrap faq__card_arrow">
+                          <svg>
+                            <use href="assets/images/icons/arrows/arrow-faq.svg#icon"></use>
+                          </svg></span>
+                  </div>
+                </div>
+                <div class="faq__card swiper-slide empty"></div>
+                <!-- .faq__card.empty-->
+                <div class="faq__card swiper-slide">
+                  <div class="faq__card_question">
+                    <div class="faq__card_chips">Вопрос?</div>
+                    <div class="faq__card_title">Какие сценарии подойдут для 30-летия взрослого?</div>
+                  </div>
+                  <div class="faq__card_answer">
+                    <div class="faq__card_chips light">Ответ!</div>
+                    <p>“Казино”, “Мафия Форта”, “На ножах”, “Игры мэтров” — подберём под ваш стиль и гостей. Можно добавить алкоголь, конкурсную механику и музыкальные вставки.</p>
+                    <p>Узнать стоимость такой программы?</p>
+                    <button class="faq__card_btn btn big" data-dialog-open="dialog2"><span class="icon-wrap faq__card_btn_icon">
+                            <svg>
+                              <use href="assets/images/icons/stars.svg#icon"></use>
+                            </svg></span><span>Подробнее</span>
+                    </button><span class="icon-wrap faq__card_arrow">
+                          <svg>
+                            <use href="assets/images/icons/arrows/arrow-faq.svg#icon"></use>
+                          </svg></span>
+                  </div>
+                </div>
+                <div class="faq__card swiper-slide empty"></div>
+                <!-- .faq__card.empty-->
+                <div class="faq__card swiper-slide">
+                  <div class="faq__card_question">
+                    <div class="faq__card_chips">Вопрос?</div>
+                    <div class="faq__card_title">Как рассчитывается стоимость?</div>
+                  </div>
+                  <div class="faq__card_answer">
+                    <div class="faq__card_chips light">Ответ!</div>
+                    <p>По числу гостей, формату, локации и дополнительным услугам. Смета согласовывается заранее, без сюрпризов.</p>
+                    <p>Узнайте стоимость праздника за 3 минуты</p>
+                    <button class="faq__card_btn btn big" data-dialog-open="dialog1"><span class="icon-wrap faq__card_btn_icon">
+                            <svg>
+                              <use href="assets/images/icons/stars.svg#icon"></use>
+                            </svg></span><span>Подробнее</span>
+                    </button><span class="icon-wrap faq__card_arrow">
+                          <svg>
+                            <use href="assets/images/icons/arrows/arrow-faq.svg#icon"></use>
+                          </svg></span>
+                  </div>
+                </div>
+                <div class="faq__card swiper-slide">
+                  <div class="faq__card_question">
+                    <div class="faq__card_chips">Вопрос?</div>
+                    <div class="faq__card_title">Что вы предлагаете для корпоративов на 100+ человек?</div>
+                  </div>
+                  <div class="faq__card_answer">
+                    <div class="faq__card_chips light">Ответ!</div>
+                    <p>Сценарии с командной механикой, тимбилдинг, кейтеринг, ведущий, фото/видео, интерактивы. Мы знаем, как задействовать даже самых пассивных сотрудников.</p>
+                    <p>Посмотрите на корпоративы, которые мы организовали</p>
+                    <button class="faq__card_btn btn big" data-dialog-open="dialog3"><span class="icon-wrap faq__card_btn_icon">
+                            <svg>
+                              <use href="assets/images/icons/stars.svg#icon"></use>
+                            </svg></span><span>Подробнее</span>
+                    </button><span class="icon-wrap faq__card_arrow">
+                          <svg>
+                            <use href="assets/images/icons/arrows/arrow-faq.svg#icon"></use>
+                          </svg></span>
+                  </div>
+                </div>
+                <div class="faq__card swiper-slide">
+                  <div class="faq__card_question">
+                    <div class="faq__card_chips">Вопрос?</div>
+                    <div class="faq__card_title">Мы живём за МКАД — выезд возможен?</div>
+                  </div>
+                  <div class="faq__card_answer">
+                    <div class="faq__card_chips light">Ответ!</div>
+                    <p>Конечно, все наши программы имеют реквизит для выездных мероприятий. Работаем по Москве и области</p>
+                    <p>Сколько стоит выездной праздник?</p>
+                    <button class="faq__card_btn btn big" data-dialog-open="dialog4"><span class="icon-wrap faq__card_btn_icon">
+                            <svg>
+                              <use href="assets/images/icons/stars.svg#icon"></use>
+                            </svg></span><span>Подробнее</span>
+                    </button><span class="icon-wrap faq__card_arrow">
+                          <svg>
+                            <use href="assets/images/icons/arrows/arrow-faq.svg#icon"></use>
+                          </svg></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+              <div class="faq__emoji emoji-1 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smile-symbol1.svg" alt=""></div>
+              <div class="faq__emoji emoji-2 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smile-symbol2.svg" alt=""></div>
+              <div class="faq__emoji emoji-3 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smile-symbol3.svg" alt=""></div>
+              <div class="faq__emoji emoji-4 emoji observe"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smile-symbol4.svg" alt=""></div>
+        </div>
+      </section>
+      <section class="form">
+            <div class="form__back"><img loading="lazy" decoding="async" src="assets/images/form/formChildren.webp" alt=""></div>
+        <div class="form__wrap wrapper">
+          <div class="form__title">
+            <h2>Расскажем о программах и назовем точную цену всего за 5 минут</h2>
+            <p class="subtitle">Готовы сделать кого-то счастливым на 100%? Начнём</p>
+            <p>Оставьте заявку — и мы предложим идею и цену уже через 15 минут.<br>Вы просто выберете, что подходит, а мы сделаем всё остальное.</p>
+          </div>
+          <form class="form__form">
+            <label class="input form__input">
+              <input type="text" name="name" placeholder="Ваше имя" autocomplete="given-name" inputmode="text" autocapitalize="words" enterkeyhint="далее" aria-label="Ваше имя" aria-describedby="name-hint"><span class="input__clear" role="button" tabindex="0" aria-label="Отчистить поле">
+                <svg aria-hidden="true">
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+            </label><span class="error" id="name-hint">Обязательное поле для заполнения</span>
+            <label class="input form__input">
+              <input type="tel" name="phone" placeholder="Ваш номер телефона" autocomplete="tel" inputmode="tel" enterkeyhint="отправить" aria-describedby="name-hint"><span class="input__clear" role="button" tabindex="0" aria-label="Отчистить поле">
+                <svg aria-hidden="true">
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+            </label><span class="error" id="name-hint">Обязательное поле для заполнения</span>
+            <button class="form__submit btn big-md secondary" type="submit"><span class="icon-wrap form__submit_icon">
+                    <svg>
+                      <use href="assets/images/icons/prize.svg#icon"></use>
+                    </svg></span><span>Получить предложение</span>
+            </button><span class="form__policy">Нажимая кнопку «Получить предложение», вы подтверждаете свое согласие<br>на обработку<a href="/event-master/"> Персональных данных</a></span>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer__wrap wrapper">
+        <div class="footer__contacts">
+          <div class="footer__info"><a class="footer__logo" href="/event-master/">
+                  <div class="footer__logo_img"><img loading="lazy" decoding="async" src="assets/images/logo.webp" alt=""></div></a>
+            <div class="footer__text">Москва,<br>бул. Дмитрия Донского, 16.<br>Метро Бульвар Дмитрия Донского<span class="footer__map_title_underline icon-wrap">
+                <svg viewBox="0 0 506 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M239.283 0.904676C133.662 2.53567 36.19 8.77182 8.92292 15.8714C-9.88194 20.6685 1.40098 21.3401 39.3241 17.5984C111.723 10.6906 269.997 5.41389 415.421 5.22201C465.568 5.22201 506.312 5.03013 505.998 4.83825C500.984 3.39914 336.441 -0.438496 297.264 0.0412083C291.309 0.0412083 265.296 0.424973 239.283 0.904676Z" fill="#7560DF"></path>
+                </svg></span></div>
+            <div class="footer__social"><a class="footer__whatsapp" href="https://wa.me/" target="_blank"><span class="icon-wrap footer__whatsapp_icon">
+                      <svg>
+                        <use href="assets/images/icons/socials/whatsapp.svg#icon"></use>
+                      </svg></span></a><a class="footer__telegram" href="https://t.me/eventmasterpro_info_bot?utm_source=bottom_button" target="_blank"><span class="icon-wrap footer__telegram_icon">
+                      <svg>
+                        <use href="assets/images/icons/socials/telegram.svg#icon"></use>
+                      </svg></span></a></div>
+            <div class="footer__worktime">пн-пт: 09:00-18:00</div><a class="footer__phone" href="tel:+79993454455" target="_blank">+7 999 345 44 55</a><a class="footer__btn btn big-md secondary" href="https://t.me/eventmasterpro_info_bot?utm_source=bottom_button" target="_blank"><span class="icon-wrap footer__btn_icon">
+                    <svg>
+                      <use href="assets/images/icons/prize.svg#icon"></use>
+                    </svg></span><span>Написать нам</span></a>
+          </div>
+          <div class="footer__map"><span class="footer__map_title">Проведем вам&nbsp;<br class="tab"><b>индивидуальную экскурсию<span class="footer__map_title_underline icon-wrap">
+                  <svg viewBox="0 0 506 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M239.283 0.904676C133.662 2.53567 36.19 8.77182 8.92292 15.8714C-9.88194 20.6685 1.40098 21.3401 39.3241 17.5984C111.723 10.6906 269.997 5.41389 415.421 5.22201C465.568 5.22201 506.312 5.03013 505.998 4.83825C500.984 3.39914 336.441 -0.438496 297.264 0.0412083C291.309 0.0412083 265.296 0.424973 239.283 0.904676Z" fill="#7560DF"></path>
+                  </svg></span></b><br>по нашей площадке.<br>Звоните, пишите и приезжайте!</span>
+            <iframe id="map" src="https://yandex.ru/map-widget/v1/?um=constructor%3Ad1304856343bbba876e6f9134bd05b1e10fb15459a9863898e116c093f68c4ce&amp;amp;source=constructor" width="100%" height="450" frameborder="0" allowfullscreen="true" loading="lazy"></iframe>
+          </div>
+        </div>
+        <div class="footer__nav">
+          <div class="footer__nav_item child">
+            <div class="footer__nav_title">Праздники для детей</div>
+            <ul>
+              <li><a href="/event-master/children-occasions.html">День рождения</a></li>
+              <li><a href="/event-master/children-occasions.html">Выпускной</a></li>
+              <li><a href="/event-master/children-occasions.html">Новый год</a></li>
+              <li><a href="/event-master/children-occasions.html">Квест для школьного класса</a></li>
+              <li><a href="/event-master/children-scenarios-razvod.html">Все сценарии</a></li>
+              <li><a href="/event-master/locations.html">Места для праздников</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav_item adult">
+            <div class="footer__nav_title">Праздники для взрослых</div>
+            <ul>
+              <li><a href="/event-master/adult-occasions.html">День рождения</a></li>
+              <li><a href="/event-master/adult-occasions.html">Корпоратив</a></li>
+              <li><a href="/event-master/adult-occasions.html">Тимбилдинг</a></li>
+              <li><a href="/event-master/children-scenarios-razvod.html">Все сценарии</a></li>
+              <li><a href="/event-master/locations.html">Места для праздников</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav_item footer-scenarios">
+            <div class="footer__nav_title">Сценарии и шоу</div>
+            <ul>
+              <li><a href="/event-master/children-scenarios.html">Форт Боярд</a></li>
+              <li><a href="/event-master/children-scenarios.html">Я первый</a></li>
+              <li><a href="/event-master/children-scenarios.html">Мафия Форта</a></li>
+              <li><a href="/event-master/adult-scenarios.html">Казино. Город грехов</a></li>
+              <li><a href="/event-master/adult-scenarios.html">На ножах</a></li>
+              <li><a href="/event-master/children-scenarios.html">Вид сверху</a></li>
+              <li><a href="/event-master/children-scenarios.html">Игра в кальмара</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav_item about">
+            <div class="footer__nav_title">О нас</div>
+            <ul>
+              <li><a href="/event-master/reviews.html">Отзывы</a></li>
+              <li><a href="/event-master/cooperation.html">Сотрудничество</a></li>
+              <li><a href="/event-master/contacts.html">Контакты</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav_item other"><a class="footer__nav_title" href="/event-master/locations.html">Где можно провести праздник</a><a class="footer__nav_title" href="/event-master/price.html">Цены</a></div>
+        </div>
+        <div class="footer__bottom">
+          <div class="footer__bottom_rights">
+            <p>© 2024. Все права защищены.</p><a href="/event-master/policy.html">Политика конфиденциальности</a>
+          </div>
+          <!--a(href="/") Разработка студия ЯР-->
+        </div>
+      </div>
+    </footer>
+    <dialog class="dialog dialog-form" id="dialog1" aria-labelledby="dialog1-title">
+      <div class="dialog__wrap">
+        <button class="dialog__close" data-dialog-close="dialog1"><span class="icon-wrap dialog__close_icon">
+                <svg>
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+        </button>
+        <div class="dialog__title">
+          <h2 id="dialog1-title">Подберем программу под ваши<br><b>цели и бюджет</b></h2>
+          <p>Готовы сделать кого-то счастливым на 100%? Начнём</p>
+        </div>
+        <div class="dialog__content">
+          <form class="form__form">
+            <label class="input form__input">
+              <input type="text" name="name" placeholder="Ваше имя" autocomplete="given-name" inputmode="text" autocapitalize="words" enterkeyhint="далее" aria-label="Ваше имя" aria-describedby="name-hint"><span class="input__clear" role="button" tabindex="0" aria-label="Отчистить поле">
+                <svg aria-hidden="true">
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+            </label><span class="error" id="name-hint">Обязательное поле для заполнения</span>
+            <label class="input form__input">
+              <input type="tel" name="phone" placeholder="Ваш номер телефона" autocomplete="tel" enterkeyhint="отправить" inputmode="tel" aria-describedby="name-hint"><span class="input__clear" role="button" tabindex="0" aria-label="Отчистить поле">
+                <svg aria-hidden="true">
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+            </label><span class="error" id="name-hint">Обязательное поле для заполнения</span>
+            <button class="form__submit btn big-md secondary" type="submit"><span class="icon-wrap form__submit_icon">
+                    <svg>
+                      <use href="assets/images/icons/prize.svg#icon"></use>
+                    </svg></span><span>Получить предложение</span>
+            </button><span class="form__policy">Нажимая кнопку «Получить предложение», вы подтверждаете свое согласие<br>на обработку<a href="/event-master/personal.html"> Персональных данных</a></span>
+          </form>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="dialog dialog-form" id="dialog2" aria-labelledby="dialog2-title">
+      <div class="dialog__wrap">
+        <button class="dialog__close" data-dialog-close="dialog2"><span class="icon-wrap dialog__close_icon">
+                <svg>
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+        </button>
+        <div class="dialog__title">
+          <h2 id="dialog2-title">Подберем для вас<br><b>идеальный сценарий</b></h2>
+          <p>Готовы сделать кого-то счастливым на 100%? Начнём</p>
+        </div>
+        <div class="dialog__content">
+          <form class="form__form">
+            <label class="input form__input">
+              <input type="text" name="name" placeholder="Ваше имя" autocomplete="given-name" inputmode="text" autocapitalize="words" enterkeyhint="далее" aria-label="Ваше имя" aria-describedby="name-hint"><span class="input__clear" role="button" tabindex="0" aria-label="Отчистить поле">
+                <svg aria-hidden="true">
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+            </label><span class="error" id="name-hint">Обязательное поле для заполнения</span>
+            <label class="input form__input">
+              <input type="tel" name="phone" placeholder="Ваш номер телефона" autocomplete="tel" inputmode="tel" enterkeyhint="отправить" aria-describedby="name-hint"><span class="input__clear" role="button" tabindex="0" aria-label="Отчистить поле">
+                <svg aria-hidden="true">
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+            </label><span class="error" id="name-hint">Обязательное поле для заполнения</span>
+            <button class="form__submit btn big-md secondary" type="submit"><span class="icon-wrap form__submit_icon">
+                    <svg>
+                      <use href="assets/images/icons/prize.svg#icon"></use>
+                    </svg></span><span>Получить предложение</span>
+            </button><span class="form__policy">Нажимая кнопку «Получить предложение», вы подтверждаете свое согласие<br>на обработку<a href="/event-master/personal.html"> Персональных данных</a></span>
+          </form>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="dialog dialog-form" id="dialog3" aria-labelledby="dialog3-title">
+      <div class="dialog__wrap">
+        <button class="dialog__close" data-dialog-close="dialog3"><span class="icon-wrap dialog__close_icon">
+                <svg>
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+        </button>
+        <div class="dialog__title">
+          <h2 id="dialog3-title">Подберем идеальный сценарий<br><b>корпоратива</b></h2>
+          <p>Готовы сделать кого-то счастливым на 100%? Начнём</p>
+        </div>
+        <div class="dialog__content">
+          <form class="form__form">
+            <label class="input form__input">
+              <input type="text" name="name" placeholder="Ваше имя" autocomplete="given-name" inputmode="text" autocapitalize="words" enterkeyhint="далее" aria-label="Ваше имя" aria-describedby="name-hint"><span class="input__clear" role="button" tabindex="0" aria-label="Отчистить поле">
+                <svg aria-hidden="true">
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+            </label><span class="error" id="name-hint">Обязательное поле для заполнения</span>
+            <label class="input form__input">
+              <input type="tel" name="phone" placeholder="Ваш номер телефона" autocomplete="tel" inputmode="tel" enterkeyhint="отправить" aria-describedby="name-hint"><span class="input__clear" role="button" tabindex="0" aria-label="Отчистить поле">
+                <svg aria-hidden="true">
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+            </label><span class="error" id="name-hint">Обязательное поле для заполнения</span>
+            <button class="form__submit btn big-md secondary" type="submit"><span class="icon-wrap form__submit_icon">
+                    <svg>
+                      <use href="assets/images/icons/prize.svg#icon"></use>
+                    </svg></span><span>Получить предложение</span>
+            </button><span class="form__policy">Нажимая кнопку «Получить предложение», вы подтверждаете свое согласие<br>на обработку<a href="/event-master/personal.html"> Персональных данных</a></span>
+          </form>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="dialog dialog-form" id="dialog4" aria-labelledby="dialog4-title">
+      <div class="dialog__wrap">
+        <button class="dialog__close" data-dialog-close="dialog4"><span class="icon-wrap dialog__close_icon">
+                <svg>
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+        </button>
+        <div class="dialog__title">
+          <h2 id="dialog4-title">Организуем для вас<br><b>выездной праздник</b></h2>
+          <p>Готовы сделать кого-то счастливым на 100%? Начнём</p>
+        </div>
+        <div class="dialog__content">
+          <form class="form__form">
+            <label class="input form__input">
+              <input type="text" name="name" placeholder="Ваше имя" autocomplete="given-name" inputmode="text" autocapitalize="words" enterkeyhint="далее" aria-label="Ваше имя" aria-describedby="name-hint"><span class="input__clear" role="button" tabindex="0" aria-label="Отчистить поле">
+                <svg aria-hidden="true">
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+            </label><span class="error" id="name-hint">Обязательное поле для заполнения</span>
+            <label class="input form__input">
+              <input type="tel" name="phone" placeholder="Ваш номер телефона" autocomplete="tel" inputmode="tel" enterkeyhint="отправить" aria-describedby="name-hint"><span class="input__clear" role="button" tabindex="0" aria-label="Отчистить поле">
+                <svg aria-hidden="true">
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+            </label><span class="error" id="name-hint">Обязательное поле для заполнения</span>
+            <button class="form__submit btn big-md secondary" type="submit"><span class="icon-wrap form__submit_icon">
+                    <svg>
+                      <use href="assets/images/icons/prize.svg#icon"></use>
+                    </svg></span><span>Получить предложение</span>
+            </button><span class="form__policy">Нажимая кнопку «Получить предложение», вы подтверждаете свое согласие<br>на обработку<a href="/event-master/personal.html"> Персональных данных</a></span>
+          </form>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="dialog dialog-form" id="dialog5" aria-labelledby="dialog5-title">
+      <div class="dialog__wrap">
+        <button class="dialog__close" data-dialog-close="dialog5"><span class="icon-wrap dialog__close_icon">
+                <svg>
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+        </button>
+        <div class="dialog__title">
+          <h2 id="dialog5-title">Глянем в календарь, чтобы найти<br><b>идеальное время для вас</b></h2>
+          <p>Пишем в Telegram или WhatsApp в течение 5 минут<span class="dialog__title_underline icon-wrap">
+              <svg viewBox="0 0 506 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M239.283 0.904676C133.662 2.53567 36.19 8.77182 8.92292 15.8714C-9.88194 20.6685 1.40098 21.3401 39.3241 17.5984C111.723 10.6906 269.997 5.41389 415.421 5.22201C465.568 5.22201 506.312 5.03013 505.998 4.83825C500.984 3.39914 336.441 -0.438496 297.264 0.0412083C291.309 0.0412083 265.296 0.424973 239.283 0.904676Z" fill="#7560DF"></path>
+              </svg></span></p>
+        </div>
+        <div class="dialog__content">
+          <form class="form__form">
+            <label class="input form__input">
+              <input type="text" name="social" placeholder="Ваш номер WhatsApp или Telegram" autocomplete="username" inputmode="email" aria-label="Ваше имя" enterkeyhint="Отправить" aria-describedby="name-hint"><span class="input__clear" role="button" tabindex="0" aria-label="Отчистить поле">
+                <svg aria-hidden="true">
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+            </label><span class="error" id="name-hint">Обязательное поле для заполнения</span>
+            <button class="form__submit btn big-md secondary" type="submit"><span class="icon-wrap form__submit_icon">
+                    <svg>
+                      <use href="assets/images/icons/prize.svg#icon"></use>
+                    </svg></span><span>Получить свободные даты</span>
+            </button><span class="form__policy">Нажимая кнопку «Получить свободные даты», вы подтверждаете свое согласие<br>на обработку<a href="/event-master/personal.html"> Персональных данных</a></span>
+          </form>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="dialog dialog-form dialog-thanks" id="thanks" aria-labelledby="dialog-thanks-title">
+      <div class="dialog__wrap">
+        <div class="dialog__title">
+          <h2 id="dialog-thanks-title">Спасибо!</h2>
+          <p>Мы свяжемся с вами в течение 15 минут. Если не хотите ждать - напишите нам в ответ на сообщение, которое вы уже получили, или позвоните по номеру<a href="tel:+79291231212"> +7 929 123 12 12</a></p><a class="btn big-md" href="/event-master/"><span class="icon-wrap">
+                  <svg>
+                    <use href="assets/images/icons/stars.svg#icon"></use>
+                  </svg></span><span>Вернуться на главную</span></a>
+        </div>
+        <button class="dialog__close" data-dialog-close="thanks"><span class="icon-wrap dialog__close_icon">
+                <svg>
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+        </button>
+      </div>
+    </dialog>
+    <dialog class="dialog dialog-form dialog-thanks" id="thanks2" aria-labelledby="dialog-thanks2-title">
+      <div class="dialog__wrap">
+        <div class="dialog__title">
+          <h2 id="dialog-thanks2-title">Спасибо!</h2>
+          <p>Мы свяжемся с вами в течение 15 минут. Если не хотите ждать - напишите нам в ответ на сообщение, которое вы уже получили, или позвоните по номеру<a href="tel:+79291231212">+7 929 123 12 12</a></p><a class="btn big-md" href="/event-master/"><span class="icon-wrap">
+                  <svg>
+                    <use href="assets/images/icons/stars.svg#icon"></use>
+                  </svg></span><span>Вернуться на главную</span></a>
+        </div>
+        <button class="dialog__close" data-dialog-close="thanks2"><span class="icon-wrap dialog__close_icon">
+                <svg>
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+        </button>
+      </div>
+    </dialog>
+    <dialog class="dialog dialog-form" id="dialog-before-quit" aria-labelledby="dialog-before-quit-title">
+      <button class="dialog__close" data-dialog-close="dialog-before-quit"><span class="icon-wrap dialog__close_icon">
+              <svg>
+                <use href="assets/images/icons/close.svg#icon"></use>
+              </svg></span>
+      </button>
+      <div class="dialog__content">
+        <div class="dialog-img dialog-img__left">
+              <div class="dialog-img__icon dialog-img__icon_heart"><img loading="eager" decoding="sync" src="assets/images/icons/emoji/heart-fire.svg" alt=""></div>
+              <div class="dialog__img"><img loading="eager" decoding="sync" src="assets/images/dialogs/dialogsLeft.png" alt=""></div>
+              <div class="dialog-img__icon dialog-img__icon_party"><img loading="eager" decoding="sync" src="assets/images/icons/emoji/party.svg" alt=""></div>
+        </div>
+        <div class="dialog-content">
+          <div class="dialog-content__text">
+            <h2 id="dialog-before-quit-title">Не уходите с пустыми руками!<br></h2>
+            <p>Презентация с шоу, ценами и примерами — бесплатно в Telegram.<span class="dialog-content__underline icon-wrap">
+                <svg viewBox="0 0 506 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M239.283 0.904676C133.662 2.53567 36.19 8.77182 8.92292 15.8714C-9.88194 20.6685 1.40098 21.3401 39.3241 17.5984C111.723 10.6906 269.997 5.41389 415.421 5.22201C465.568 5.22201 506.312 5.03013 505.998 4.83825C500.984 3.39914 336.441 -0.438496 297.264 0.0412083C291.309 0.0412083 265.296 0.424973 239.283 0.904676Z" fill="#7560DF"></path>
+                </svg></span></p>
+          </div>
+          <div class="dialog-content__links"><a class="wow__cta_btn btn secondary big-md" href="https://t.me/eventmasterpro_info_bot?utm_source=web&amp;utm_medium=exit_pop_up"><span class="icon-wrap wow__cta_btn_icon">
+                    <svg>
+                      <use href="assets/images/icons/prize.svg#icon"></use>
+                    </svg></span>Получить презентацию с точными ценами</a><span class="form__policy">Нажимая кнопку «Получить презентацию с точными ценами», вы подтверждаете свое согласие с условиями<br>на обработку&nbsp;<a href="/event-master/personal.html">Персональных данных</a></span><span class="dialog-img__icon_lighting">
+              <svg class="arrow" id="icon" viewBox="0 0 205 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M203.29 9.55548C183.232 21.338 118.144 5.24282 118.144 5.24282C106.752 1.27185 100.52 1.11098 96.7673 3.62181C86.5358 10.468 108.406 26.6676 112.066 30.862C121.477 41.6467 121.581 51.7419 97.7866 53.2065C72.1196 54.7863 39.8405 51.8353 17.0983 45.8606C11.0819 44.28 -5.66505 45.1724 7.77807 42.0681C12.6048 40.9535 34.325 34.5107 18.9426 39.4744C17.5719 39.9167 1.70242 43.2508 1.81832 43.7528C2.09887 44.9676 10.2741 47.9159 11.7294 49.3031C14.2518 51.7072 16.8459 52.9809 17.5844 56.1788" stroke="url(#paint0_linear_63_1692)" stroke-width="2" stroke-linecap="round"></path>
+                <defs>
+                  <linearGradient id="paint0_linear_63_1692" x1="207.715" y1="28.7179" x2="117.993" y2="36.2996" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#A598EA"></stop>
+                    <stop offset="1" stop-color="#7560DF"></stop>
+                  </linearGradient>
+                </defs>
+              </svg></span></div>
+        </div>
+        <div class="dialog-img dialog-img__right">
+              <div class="dialog-img__icon dialog-img__icon_cat"><img loading="eager" decoding="sync" src="assets/images/cat.png" alt=""></div>
+              <div class="dialog__img"><img loading="eager" decoding="sync" src="assets/images/dialogs/dialogsRight.png" alt=""></div>
+              <div class="dialog-img__icon dialog-img__icon_gift"><img loading="eager" decoding="sync" src="assets/images/icons/gift.svg" alt=""></div>
+        </div>
+      </div>
+    </dialog>
+    <!--include ../widgets/dialogs/dialog-->
+    <!--include ../widgets/dialogs/dialogThanks-->
+  </body>
+</html>

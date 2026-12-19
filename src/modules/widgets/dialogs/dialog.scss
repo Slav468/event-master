@@ -1,0 +1,404 @@
+.dialog {
+  position: fixed;
+  margin: auto;
+  max-width: 160rem;
+  width: 90%;
+  border: none;
+  background: transparent;
+  border-radius: 1.6rem;
+  box-shadow:
+    1px 1px 30px 0px rgba(74, 32, 32, 0.1),
+    1px 1px 10px 0px rgba(74, 32, 32, 0.2);
+  transition: 300ms ease-out;
+
+  @include breakpoint($sm-bp) {
+    .dialog {
+      padding: 0rem;
+    }
+  }
+
+  &[open] {
+    display: block;
+    background: var(--Back, #fff);
+    opacity: 1;
+
+    @starting-style {
+      opacity: 0;
+    }
+  }
+
+  &::backdrop {
+    background-color: rgba(34 16 128 / 0.6);
+    transition: 300ms ease-out;
+  }
+
+  &.dialog-thanks {
+    & .dialog__wrap {
+      justify-content: center;
+      align-items: center;
+    }
+
+    & .dialog__title {
+      max-width: 80%;
+      align-items: center;
+    }
+  }
+
+  &__wrap {
+    position: relative;
+    display: flex;
+    max-width: 160rem;
+    padding: 6.4rem;
+    flex-direction: column;
+    gap: 3.2rem;
+    border-radius: 1.6rem;
+    background: var(--Tertiary, #dedbee);
+    overflow: hidden;
+
+    @include breakpoint($sm-bp) {
+      max-width: 34.3rem;
+      padding: 4.8rem 1.6rem;
+    }
+  }
+
+  &__title {
+    max-width: 79.1rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.6rem;
+
+    & > h2 {
+      color: var(--onBack, #2a2a2a);
+      text-align: center;
+      @include font-h2;
+
+      & > b {
+        position: relative;
+        color: var(--onSurface, #221080);
+      }
+    }
+
+    & > p {
+      position: relative;
+      color: var(--onBack, #2a2a2a);
+      text-align: center;
+      @include font-h6;
+
+      & > a {
+        color: var(--onBack-light, #3d3d3d);
+        @include font-btn-link;
+      }
+    }
+
+    &_underline {
+      position: absolute;
+      top: -2rem;
+      left: -2rem;
+      width: 100%;
+      height: fit-content;
+    }
+  }
+
+  &__close {
+    position: absolute;
+    right: 6.4rem;
+    top: 6.4rem;
+    background: transparent;
+    border: none;
+    transition: transform 300ms ease-in-out;
+    cursor: pointer;
+    outline: none;
+
+    &:hover {
+      transform: scale(1.2);
+    }
+
+    &_icon {
+      width: 3.2rem;
+      height: 3.2rem;
+      aspect-ratio: 1/1;
+      color: var(--Primary, #b06a02);
+    }
+  }
+
+  &__content {
+    width: 100%;
+    max-width: 79.1rem;
+    display: flex;
+    gap: 1.1rem;
+    overflow-x: hidden;
+  }
+
+  & .form__form {
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+  }
+
+  & .form__policy {
+    color: var(--onSurface, #221080);
+    text-align: center;
+
+    & a {
+      color: var(--onSurface, #221080);
+    }
+  }
+}
+
+#dialog-before-quit {
+  // position: relative;
+  max-width: 160rem;
+  width: 92%;
+  flex-direction: column;
+  overflow: hidden;
+
+  & .dialog {
+    &__close {
+      z-index: 5;
+      outline: none;
+      & svg {
+        color: #ffffff;
+      }
+      @include breakpoint($md-bp) {
+        right: 3rem;
+        top: 3rem;
+        & svg {
+          color: var(--Primary, #b06a02);
+        }
+      }
+      @include breakpoint($sm-bp) {
+        right: 1.5rem;
+        top: 1.5rem;
+      }
+    }
+
+    &__content {
+      width: 100%;
+      max-width: none;
+      display: flex;
+      align-self: center;
+      flex-grow: 1;
+      background: url('../../../assets/images/dialogs/dialogBack.png') no-repeat center / cover;
+      overflow: hidden;
+    }
+
+    &-content {
+      position: relative;
+      z-index: 4;
+      padding: 6.4rem;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6.4rem;
+      @include breakpoint($md-bp) {
+        padding: 4.8rem 1.6rem 50% 1.6rem;
+      }
+      @include breakpoint($sm-bp) {
+        padding: 4.8rem 0rem 92.5% 0rem;
+        gap: 2.4rem;
+      }
+      &__text,
+      &__links {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.6rem;
+        @include breakpoint($sm-bp) {
+          text-align: center;
+        }
+      }
+
+      &__text {
+        @include breakpoint($sm-bp) {
+          padding-inline: 1.6rem;
+        }
+      }
+      &__underline {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        top: 100%;
+        z-index: 1;
+        width: 50%;
+        height: 2rem;
+      }
+    }
+
+    &__img {
+      @include breakpoint($sm-bp) {
+        width: 44rem;
+        aspect-ratio: 1 / 1;
+      }
+    }
+
+    &-img {
+      position: absolute;
+      z-index: 1;
+      border-radius: 50%;
+      border: 6px solid var(--onSurface, #221080);
+      background: lightgray 50% / cover no-repeat;
+      &__icon {
+        position: absolute;
+        z-index: 2;
+        width: 20rem;
+        height: 20rem;
+        aspect-ratio: 1/1;
+        & {
+          img {
+            object-fit: fill;
+          }
+        }
+        &_heart {
+          transform: rotate(115.01deg);
+          left: 40rem;
+          top: 1.5rem;
+          @include breakpoint($md-bp) {
+            transform: rotate(-40deg);
+            left: 35rem;
+            top: -3.5rem;
+          }
+          @include breakpoint($sm-bp) {
+            left: 28rem;
+          }
+        }
+        &_party {
+          transform: rotate(10deg);
+          right: -9.5rem;
+          bottom: 1.5rem;
+          @include breakpoint($md-bp) {
+            transform: rotate(-40deg);
+            right: 34rem;
+            left: auto;
+            top: -5.5rem;
+          }
+          @include breakpoint($sm-bp) {
+            right: 28rem;
+          }
+        }
+        &_cat {
+          top: 4rem;
+          left: -5.5rem;
+          rotate: -26deg;
+
+          & img {
+            object-fit: contain;
+          }
+          @include breakpoint($md-bp) {
+            transform: rotate(90deg);
+            right: auto;
+            left: 7rem;
+            top: -13.5rem;
+          }
+          @include breakpoint($sm-bp) {
+            width: 10rem;
+            height: 10rem;
+            top: -5.5rem;
+          }
+        }
+        &_gift {
+          transform: rotate(-5deg);
+          bottom: 2.7rem;
+          left: -5.5rem;
+          @include breakpoint($md-bp) {
+            right: auto;
+            left: -6rem;
+            top: 1.5rem;
+          }
+
+          @include breakpoint($sm-bp) {
+            width: 10rem;
+            height: 10rem;
+            transform: rotate(45deg);
+            left: -3rem;
+            top: 0.5rem;
+          }
+        }
+        &_lighting {
+          position: absolute;
+          right: -25rem;
+          bottom: 6rem;
+          z-index: 2;
+          @include breakpoint(1700px) {
+            right: -30rem;
+          }
+
+          @include breakpoint($lp-bp) {
+            right: -35rem;
+          }
+
+          @include breakpoint(1280px) {
+            right: -45rem;
+          }
+
+          @include breakpoint($md-bp) {
+            right: -14rem;
+            width: 36%;
+          }
+
+          @include breakpoint($sm-bp) {
+            transform: rotate(-55deg);
+            right: -7rem;
+            bottom: auto;
+            top: -11.5rem;
+            width: 50%;
+            & svg {
+              & path {
+                stroke-width: 4;
+              }
+            }
+          }
+        }
+      }
+
+      &__left {
+        left: -11%;
+        top: -11.3rem;
+        @include breakpoint(1800px) {
+          left: -22%;
+        }
+        @include breakpoint(1350px) {
+          left: -30%;
+        }
+        @include breakpoint(1350px) {
+          left: -40%;
+        }
+        @include breakpoint($md-bp) {
+          bottom: -16rem;
+          top: auto;
+          left: 50%;
+          transform: translateX(-50%);
+        }
+        @include breakpoint($sm-bp) {
+          bottom: -15rem;
+        }
+      }
+
+      &__right {
+        right: -11%;
+        top: -11.3rem;
+        @include breakpoint(1800px) {
+          right: -22%;
+        }
+        @include breakpoint(1350px) {
+          right: -30%;
+        }
+        @include breakpoint(1350px) {
+          right: -40%;
+        }
+        @include breakpoint($md-bp) {
+          top: 0;
+          right: auto;
+          left: 0;
+          border: none;
+          & .dialog__img {
+            display: none;
+          }
+        }
+      }
+    }
+  }
+}

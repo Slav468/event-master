@@ -1,0 +1,34 @@
+---
+permalink: personal.html
+title: Согласие на обработку персональных данных
+order: 26
+---
+extends ./modules/layouts/base
+
+block meta
+  - var seotitle = 'Согласие на обработку персональных данных';
+  - var seodescription = 'Описание';
+  - var seokeywords = '';
+
+block head
+  style.
+    .header__wrap {
+      color: #000 !important;
+    }
+block scripts
+  script(defer, src="https://api-maps.yandex.ru/2.1/?apikey=вашAPI-ключ&lang=ru_RU" type="text/javascript")
+
+
+block header
+  include ./modules/widgets/header/header
+  include ./modules/widgets/header-mobile/header-mobile
+  include ./modules/widgets/header-menu/header-menu
+
+block main
+  include ./modules/widgets/personal/personal
+
+block footer
+  include ./modules/widgets/footer/footer
+
+block modals
+  include ./modules/widgets/dialogs/dialogBeforeQuit

@@ -1,0 +1,105 @@
+section#types.types
+  .types__wrap.wrapper
+    .types__title.section-title
+      h2
+        | Какие праздники мы организуем:
+        br
+        span.types__title_accent
+          +icon('types__title_accent_icon', 'assets/images/icons/borders/border-fill.svg#icon')
+          +icon('types__title_accent_icon mob', 'assets/images/icons/borders/border-fill-mob.svg#icon')
+          | детские, взрослые, корпоративные
+      p.section-title__subtitle
+        | Мамы плачут на наших праздниках от счастья,
+        br
+        | бухгалтеры – танцуют, а скука получает бан!
+    .types__content
+      .types__card
+        .types__card_header
+          h3
+            | Детские праздники
+            +icon('types__card_header_icon', 'assets/images/icons/underline-heading.svg#icon')
+          p
+            b 5 квест-шоу программ,
+            |
+            | на нашей тематической площадке или в любом другом месте
+          a.btn(href='/children-holiday.html') Подобрать праздник
+          +icon('types__card_arrow', 'assets/images/icons/arrows/arrow-type.svg#icon')
+        .types__card_slider.swiper
+          .swiper-wrapper
+            .types__card_slide.swiper-slide
+              +img-lazy('types__card_slide_img', 'assets/images/type/type1.webp', '')
+            .types__card_slide.swiper-slide
+              +img-lazy('types__card_slide_img', 'assets/images/type/type2.webp', '')
+            .types__card_slide.swiper-slide
+              +img-lazy('types__card_slide_img', 'assets/images/type/type3.webp', '')
+            .types__card_slide.swiper-slide
+              +img-lazy('types__card_slide_img', 'assets/images/type/type1.webp', '')
+            .types__card_slide.swiper-slide
+              +img-lazy('types__card_slide_img', 'assets/images/type/type2.webp', '')
+          .types__card_slider_controls
+            button.types__card_slider_btn.prev(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
+            .types__card_slider_pagination
+            button.types__card_slider_btn.next(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
+      .types__card
+        .types__card_header
+          h3
+            | Праздники для взрослых
+            +icon('types__card_header_icon', 'assets/images/icons/underline-heading.svg#icon')
+          p
+            b 7 квест-шоу программ,
+            |
+            | на нашей тематической площадке или в любом другом месте
+          a.btn(href='/adult-holiday.html') Подобрать праздник
+          +icon('types__card_arrow', 'assets/images/icons/arrows/arrow-type.svg#icon')
+        .types__card_slider.swiper
+          .swiper-wrapper
+            .types__card_slide.swiper-slide
+              +img-lazy('types__card_slide_img', 'assets/images/type/type2.webp', '')
+            .types__card_slide.swiper-slide
+              +img-lazy('types__card_slide_img', 'assets/images/type/type3.webp', '')
+            .types__card_slide.swiper-slide
+              +img-lazy('types__card_slide_img', 'assets/images/type/type1.webp', '')
+            .types__card_slide.swiper-slide
+              +img-lazy('types__card_slide_img', 'assets/images/type/type1.webp', '')
+            .types__card_slide.swiper-slide
+              +img-lazy('types__card_slide_img', 'assets/images/type/type2.webp', '')
+          .types__card_slider_controls
+            button.types__card_slider_btn.prev(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
+            .types__card_slider_pagination
+            button.types__card_slider_btn.next(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
+      .types__card
+        .types__card_header
+          h3
+            | Корпоративы
+            br
+            |
+            | и тимбилдинги
+            +icon('types__card_header_icon', 'assets/images/icons/underline-heading.svg#icon')
+          p
+            b 7 квест-шоу программ,
+            |
+            | на нашей тематической площадке или в любом другом месте
+          a.btn(href='/adult-holiday.html') Подобрать праздник
+          +icon('types__card_arrow', 'assets/images/icons/arrows/arrow-type.svg#icon')
+        .types__card_slider.swiper
+          .swiper-wrapper
+            .types__card_slide.swiper-slide
+              +img-lazy('types__card_slide_img', 'assets/images/type/type3.webp', '')
+            .types__card_slide.swiper-slide
+              +img-lazy('types__card_slide_img', 'assets/images/type/type2.webp', '')
+            .types__card_slide.swiper-slide
+              +img-lazy('types__card_slide_img', 'assets/images/type/type1.webp', '')
+            .types__card_slide.swiper-slide
+              +img-lazy('types__card_slide_img', 'assets/images/type/type1.webp', '')
+            .types__card_slide.swiper-slide
+              +img-lazy('types__card_slide_img', 'assets/images/type/type2.webp', '')
+          .types__card_slider_controls
+            button.types__card_slider_btn.prev(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')
+            .types__card_slider_pagination
+            button.types__card_slider_btn.next(aria-label='Предыдущий слайд')
+              +icon('types__card_slider_btn_icon', 'assets/images/icons/arrow.svg#icon')

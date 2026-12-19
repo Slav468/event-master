@@ -1,0 +1,11 @@
+dialog.dialog.dialog-form.dialog-thanks(id="thanks2", aria-labelledby="dialog-thanks2-title")
+  .dialog__wrap
+    .dialog__title
+      h2(id="dialog-thanks2-title") Спасибо!
+      p Мы свяжемся с вами в течение 15 минут. Если не хотите ждать - напишите нам в ответ на сообщение, которое вы уже получили, или позвоните по номеру
+        a(href="tel:+79291231212") +7 929 123 12 12
+      a(href="/").btn.big-md
+        +icon("", "assets/images/icons/stars.svg#icon")
+        span Вернуться на главную
+    button.dialog__close(data-dialog-close="thanks2")
+      +icon('dialog__close_icon', 'assets/images/icons/close.svg#icon')

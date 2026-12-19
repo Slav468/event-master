@@ -1,0 +1,286 @@
+.services {
+  --clr-title-icon: var(--Primary, #7560df);
+  --clr-services: var(--Secondary, linear-gradient(88deg, #e8ff40 0%, #bce503 43.07%));
+  --clr-services-text: var(--onSurface, #221080);
+
+  &.services-orange {
+    --clr-title-icon: var(--Quaternary, #e2b275);
+    --clr-services: var(--gradient, linear-gradient(90deg, #e2b275 0.03%, #bf834d 99.97%));
+    --clr-services-text: var(--onBack, #2a2a2a);
+
+    & .section-title {
+      width: 83%;
+    }
+
+    @include breakpoint($sm-bp) {
+      gap: 0;
+      padding: 2rem 0 8rem 0;
+
+      & .icon-wrap.section-title__subtitle_icon.mob {
+        width: 115%;
+        height: 115%;
+      }
+
+      & .section-title {
+        padding: 5rem 0;
+        height: 120%;
+      }
+
+      & .services__love {
+        width: 12rem;
+        height: 12rem;
+        left: -5rem;
+      }
+
+      & .services__cocktail {
+        opacity: 1;
+      }
+
+      & .services__party {
+        width: 12rem;
+        height: 12rem;
+        opacity: 1 !important;
+        left: auto;
+        right: -4.5rem;
+        bottom: 107rem;
+        transform: scale(-1, 1) !important;
+      }
+    }
+  }
+
+  & .section-title {
+    position: relative;
+    @include breakpoint($sm-bp) {
+      padding: 4.5rem 0;
+    }
+
+    & .section-title__subtitle_icon {
+      color: var(--clr-title-icon, #7560df);
+      @include breakpoint($sm-bp) {
+        width: 135%;
+        height: 135%;
+      }
+    }
+  }
+
+  &:has(.media) {
+    .icon-wrap.section-title__subtitle_icon {
+      width: 170%;
+    }
+  }
+
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-bottom: 9.2rem;
+  @include breakpoint($md-bp) {
+    overflow: hidden;
+  }
+
+  &__content {
+    display: flex;
+    gap: 0.8rem;
+    flex-direction: column;
+    position: relative;
+  }
+
+  &__icons {
+    position: absolute;
+    z-index: 2;
+    width: 15rem;
+    height: 15rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  &__cocktail {
+    position: absolute;
+    width: 12rem;
+    height: 12rem;
+    right: 40%;
+    bottom: 0%;
+    @include breakpoint($md-bp) {
+      right: -7%;
+      top: -4%;
+    }
+    @include breakpoint($sm-bp) {
+      right: auto;
+      left: -5rem;
+      top: auto;
+      bottom: -5rem;
+      width: 15rem;
+      height: 15rem;
+    }
+  }
+
+  &__bottle {
+    width: 16rem;
+    height: 16rem;
+    right: -5%;
+    top: -8%;
+    z-index: -1;
+
+    & img {
+      transform: rotate(30deg);
+    }
+    @include breakpoint($md-bp) {
+      right: -7%;
+      top: -4%;
+    }
+
+    @include breakpoint($sm-bp) {
+      right: -7rem;
+      top: -4%;
+      opacity: 1 !important;
+      z-index: 1;
+    }
+  }
+
+  &__gift {
+    width: 20rem;
+    height: 20rem;
+    // transform: rotate(36.54deg);
+    aspect-ratio: 1/1;
+    right: -5%;
+    top: -8%;
+    z-index: -1;
+    @include breakpoint($md-bp) {
+      right: -10%;
+      top: -3%;
+      width: 12rem;
+      height: 12rem;
+      rotate: 35deg;
+    }
+  }
+
+  &__love {
+    left: -5%;
+    top: 24%;
+
+    @include breakpoint($md-bp) {
+      top: 14%;
+      width: 10rem;
+      height: 10rem;
+    }
+  }
+  &__party {
+    right: -5%;
+    top: 30%;
+    @include breakpoint($md-bp) {
+      bottom: -2%;
+      left: -8%;
+      right: auto;
+      top: auto;
+      width: 10rem;
+      height: 10rem;
+    }
+  }
+
+  &__smiling {
+    right: -5%;
+    bottom: -8%;
+    @include breakpoint($md-bp) {
+      right: -6%;
+      bottom: 32%;
+      width: 10rem;
+      height: 10rem;
+    }
+  }
+  &__brain {
+    left: 60%;
+    top: 55%;
+    @include breakpoint($md-bp) {
+      width: 10rem;
+      height: 10rem;
+      left: auto;
+      right: -9%;
+      top: 31%;
+    }
+  }
+
+  &-item {
+    position: relative;
+    width: 100%;
+    max-width: 66rem;
+    min-height: 30rem;
+    padding: 3.2rem;
+    border-radius: 1.6rem;
+    overflow: hidden;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.49) 30.14%, rgba(20, 20, 20, 0) 100%);
+    @include breakpoint($md-bp) {
+      max-width: fit-content;
+      min-height: 36rem;
+      padding: 1.6rem;
+      min-inline-size: 100%;
+    }
+
+    &__wrap {
+      width: 100%;
+      display: flex;
+      gap: 1.6rem;
+      @include breakpoint($md-bp) {
+        flex-direction: column;
+      }
+    }
+
+    &__img {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: -1;
+
+      & img {
+        width: 100%;
+        object-fit: cover;
+        object-position: 50% 50%;
+      }
+    }
+
+    &__content {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      max-width: 38.8rem;
+    }
+
+    &__title {
+      display: flex;
+      padding: 1.6rem;
+      align-items: center;
+      gap: 1rem;
+      color: var(--clr-services-text, #221080);
+      border-radius: 1.6rem 1.6rem 1.6rem 0;
+      background: var(--clr-services, linear-gradient(88deg, #e8ff40 0%, #bce503 43.07%));
+      box-shadow: 0px 4px 32px 0px rgba(163, 163, 163, 0.24);
+      @include font-primary-1;
+    }
+
+    &__text {
+      display: flex;
+      padding: 1.6rem;
+      justify-content: center;
+      align-items: center;
+      gap: 1rem;
+      align-self: stretch;
+      border-radius: 1.6rem 1.6rem 0;
+      background: var(--Surface, #fff);
+      box-shadow: 0px 4px 32px 0px rgba(163, 163, 163, 0.24);
+      color: var(--onBack, #2a2a2a);
+      @include font-btn-primary;
+    }
+
+    &_big {
+      flex-grow: 1;
+      max-width: none;
+      & .services-item__title {
+        color: var(--Surface, #fff);
+        background: var(--Cta, linear-gradient(88deg, #a598ea 0%, #7560df 43.07%));
+      }
+    }
+  }
+}

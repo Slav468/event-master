@@ -1,0 +1,80 @@
+header.header
+  .header__wrap
+    a.header__logo(href='/')
+      +img('header__logo_icon', 'assets/images/logo.webp')
+    nav.header__nav
+      ul.header__menu
+        li.header__menu_item
+          button.header__menu_link.link.expand-opener(
+            aria-controls='header-nav-children',
+            aria-expanded='false'
+          )
+            span Праздники для детей
+            +icon('header__menu_link_icon', 'assets/images/icons/arrow-small.svg#icon')
+        li.header__menu_item
+          button.header__menu_link.link.expand-opener(
+            aria-controls='header-nav-adults',
+            aria-expanded='false'
+          )
+            span Праздники для взрослых
+            +icon('header__menu_link_icon', 'assets/images/icons/arrow-small.svg#icon')
+        li.header__menu_item
+          button.header__menu_link.link.expand-opener(
+            aria-controls='header-nav-shows',
+            aria-expanded='false'
+          )
+            span Сценарии и шоу
+            +icon('header__menu_link_icon', 'assets/images/icons/arrow-small.svg#icon')
+        li.header__menu_item
+          a.header__menu_link.link(href='/locations.html') Где можно провести праздник
+        li.header__menu_item
+          a.header__menu_link.link(href='/price.html') Цены
+        li.header__menu_item
+          button.header__menu_link.link.expand-opener(
+            aria-controls='header-nav-about',
+            aria-expanded='false'
+          )
+            span О нас
+            +icon('header__menu_link_icon', 'assets/images/icons/arrow-small.svg#icon')
+    a.btn.header__connect(href='#popup:marquiz_687e4db4a20d500019dbc13e')
+      +icon('header__connect_icon', 'assets/images/icons/party.svg#icon')
+      span Узнать стоимость
+    a.btn.small.header__connect.mob(href='#popup:marquiz_687e4db4a20d500019dbc13e')
+      +icon('header__connect_icon', 'assets/images/icons/party.svg#icon')
+      span Узнать стоимость
+    button.burger.expand-opener(
+      aria-label='Мобильное меню',
+      aria-controls='mobile-navigation',
+      aria-expanded='false'
+    )
+      svg(viewBox='0 0 100 100')
+        line.line.line-top(
+          x1='95',
+          x2='5',
+          y1='25',
+          y2='25',
+          stroke='currentColor',
+          stroke-width='7',
+          stroke-dasharray='90',
+          stroke-dashoffset='0'
+        )
+        line.line.line-middle(
+          x1='5',
+          x2='95',
+          y1='50',
+          y2='50',
+          stroke='currentColor',
+          stroke-width='7',
+          stroke-dasharray='90',
+          stroke-dashoffset='0'
+        )
+        line.line.line-bottom(
+          x1='5',
+          x2='95',
+          y1='75',
+          y2='75',
+          stroke='currentColor',
+          stroke-width='7',
+          stroke-dasharray='90',
+          stroke-dashoffset='0'
+        )

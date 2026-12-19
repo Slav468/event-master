@@ -1,0 +1,506 @@
+section.media
+  .section-title
+    h2 Фото наших праздников
+    +icon('section-title__subtitle_icon', 'assets/images/icons/borders/border-lg.svg#icon')
+    +icon('section-title__subtitle_icon mob subtitle_below', 'assets/images/icons/borders/border-lg.svg#icon')
+  .media
+    .media__content
+      .media__categories.wrapper
+        .media-categories__blur
+        #media-categories.swiper.media-categories
+          .swiper-wrapper
+            .swiper-slide
+              button.tags__link.active(data-group='children-holiday') Детские праздники
+            .swiper-slide
+              button.tags__link(data-group='fort-boyard') Форт Боярд
+            .swiper-slide
+              button.tags__link(data-group='ya-pervyi') Я первый
+            .swiper-slide
+              button.tags__link(data-group='mafia') Мафия Форта
+            .swiper-slide
+              button.tags__link(data-group='squid-game') Игра в кальмара
+        .media-categories__control
+          button.media-categories__prev(aria-label='Предыдущий слайд')
+            +icon('', 'assets/images/icons/arrow.svg#icon')
+          button.media-categories__next(aria-label='Следующий слайд')
+            +icon('', 'assets/images/icons/arrow.svg#icon')
+      .media__section(data-group='children-holiday')
+        .media-slider-1.swiper.media-slider
+          .swiper-wrapper.media-slider__wrapper
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-0.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item
+              a(
+                href='assets/images/gallery/slider1-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider1-1.png', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-2.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item
+              a(
+                href='assets/images/gallery/slider1-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider1-1.png', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-2.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-3.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+      .media__section(data-group='children-holiday')
+        .media-slider-2.swiper.media-slider
+          .swiper-wrapper.media-slider__wrapper
+            .swiper-slide.media-slide__item.video(data-group='children-holiday')
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider2-0.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-1.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-2.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-2.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-1.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-2.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-2.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-3.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-3.png', alt='image')
+      .media__section(data-group='adult-holiday')
+        .media-slider-1.swiper.media-slider
+          .swiper-wrapper.media-slider__wrapper
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-0.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item
+              a(
+                href='assets/images/gallery/slider1-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider1-1.png', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-0.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item
+              a(
+                href='assets/images/gallery/slider1-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider1-1.png', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-2.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-3.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+      .media__section(data-group='adult-holiday')
+        .media-slider-2.swiper.media-slider
+          .swiper-wrapper.media-slider__wrapper
+            .swiper-slide.media-slide__item.video(data-group='children-holiday')
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider2-0.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-1.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-2.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-2.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-1.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-2.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-2.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-3.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-3.png', alt='image')
+      .media__section(data-group='fort-boyard')
+        .media-slider-1.swiper.media-slider
+          .swiper-wrapper.media-slider__wrapper
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-0.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item
+              a(
+                href='assets/images/gallery/slider1-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider1-1.png', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-0.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item
+              a(
+                href='assets/images/gallery/slider1-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider1-1.png', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-2.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-3.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+      .media__section(data-group='fort-boyard')
+        .media-slider-2.swiper.media-slider
+          .swiper-wrapper.media-slider__wrapper
+            .swiper-slide.media-slide__item.video(data-group='children-holiday')
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider2-0.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-1.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-2.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-2.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-1.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-2.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-2.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-3.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-3.png', alt='image')
+      .media__section(data-group='ya-pervyi')
+        .media-slider-1.swiper.media-slider
+          .swiper-wrapper.media-slider__wrapper
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-0.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item
+              a(
+                href='assets/images/gallery/slider1-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider1-1.png', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-0.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item
+              a(
+                href='assets/images/gallery/slider1-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider1-1.png', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-2.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-3.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+      .media__section(data-group='ya-pervyi')
+        .media-slider-2.swiper.media-slider
+          .swiper-wrapper.media-slider__wrapper
+            .swiper-slide.media-slide__item.video(data-group='children-holiday')
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider2-0.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-1.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-2.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-2.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-1.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-2.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-2.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-3.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-3.png', alt='image')
+      .media__section(data-group='mafia')
+        .media-slider-1.swiper.media-slider
+          .swiper-wrapper.media-slider__wrapper
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-0.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item
+              a(
+                href='assets/images/gallery/slider1-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider1-1.png', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-0.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item
+              a(
+                href='assets/images/gallery/slider1-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider1-1.png', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-2.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-3.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+      .media__section(data-group='mafia')
+        .media-slider-2.swiper.media-slider
+          .swiper-wrapper.media-slider__wrapper
+            .swiper-slide.media-slide__item.video(data-group='children-holiday')
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider2-0.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-1.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-2.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-2.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-1.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-2.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-2.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-3.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-3.png', alt='image')
+      .media__section(data-group='squid-game')
+        .media-slider-1.swiper.media-slider
+          .swiper-wrapper.media-slider__wrapper
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-0.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item
+              a(
+                href='assets/images/gallery/slider1-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider1-1.png', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-0.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item
+              a(
+                href='assets/images/gallery/slider1-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider1-1.png', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-2.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item.video
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider1-3.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+      .media__section(data-group='squid-game')
+        .media-slider-2.swiper.media-slider
+          .swiper-wrapper.media-slider__wrapper
+            .swiper-slide.media-slide__item.video(data-group='children-holiday')
+              a.video__link(href='https://rutube.ru/play/embed/6222237d7db6141439d3f68c7f72600f/')
+                +img-lazy('video__media', 'assets/images/gallery/slider2-0.png', 'image')
+              button.video__button(aria-label='button play')
+                img(src='/assets/images/icons/play.svg', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-1.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-2.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-2.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-1.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-1.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-2.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-2.png', alt='image')
+            .swiper-slide.media-slide__item(data-group='children-holiday')
+              a(
+                href='assets/images/gallery/slider2-3.png',
+                data-fancybox='children-holiday',
+                data-caption='Single image'
+              )
+                img(src='/assets/images/gallery/slider2-3.png', alt='image')

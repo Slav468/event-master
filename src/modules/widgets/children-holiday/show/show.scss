@@ -1,0 +1,308 @@
+.show {
+  --clr-show: transperent;
+  --clr-text: var(--onBack-light, #3d3d3d);
+  --clr-card-pin: var(--Surface, #fff);
+  --clr-text-underline: var(--Primary, #7560df);
+  background-image: url('../images/show/show-back.webp');
+  background-color: var(--Back, #efefef);
+  background-repeat: repeat-y;
+  background-size: contain;
+  padding-bottom: 10rem;
+  overflow: hidden;
+  border-radius: 2.4rem 2.4rem 0rem 0rem;
+  margin-top: -3rem;
+  position: relative;
+  z-index: 3;
+
+  @include breakpoint($sm-bp) {
+    position: relative;
+    z-index: 3;
+
+    & .subtitle_higher {
+      width: 165% !important;
+      height: 165% !important;
+    }
+  }
+
+  &.show-dark {
+    --clr-show: var(--onBack-light, #3d3d3d);
+    --clr-card-pin: var(--onBack-light, #3d3d3d);
+    --clr-text: var(--Surface, #fff);
+    --clr-text-underline: var(--Quaternary, #e2b275);
+    background-color: var(--clr-show, #3d3d3d);
+    background-image: url('../images/show/show-back-dark.webp');
+
+    & .section-title {
+      gap: 0;
+    }
+
+    & .section-title__subtitle {
+      margin: 3rem 0;
+    }
+
+    @include breakpoint($sm-bp) {
+      padding-bottom: 8rem;
+      border-radius: 2.4rem 2.4rem 0rem 0rem;
+      margin-top: -4.3rem;
+      position: relative;
+      z-index: 3;
+
+      & .show__card:last-of-type {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  &__wrap {
+  }
+
+  &__title {
+    &.show__title h2,
+    &.show__title .section-title__subtitle {
+      color: var(--clr-text, #3d3d3d);
+
+      & b {
+        display: inline-block;
+        position: relative;
+        color: var(--clr-text-underline, #7560df);
+        & > span {
+          display: inline-block;
+          position: absolute;
+          top: 85%;
+          left: 40%;
+          transform: translateX(-50%);
+          height: 62%;
+          width: 125%;
+        }
+      }
+
+      &_icon.mob {
+        @include breakpoint($sm-bp) {
+          width: 109%;
+        }
+      }
+    }
+
+    & .section-title__subtitle {
+      @include breakpoint($sm-bp) {
+        padding-block: 0;
+        margin-block: 8rem;
+      }
+    }
+
+    &.section-title {
+      @include breakpoint($sm-bp) {
+        padding: 0;
+        gap: 0;
+      }
+    }
+
+    &_underline {
+    }
+  }
+
+  &__list {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__thread {
+    position: absolute;
+    top: -12rem;
+    left: 17%;
+    width: 55%;
+    height: 100%;
+    @include breakpoint($md-bp) {
+      display: none;
+    }
+  }
+
+  &__card {
+    margin-top: -8rem;
+    position: relative;
+    display: flex;
+    max-width: 67.8rem;
+    width: 100%;
+    padding: 1.6rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.6rem;
+    border-radius: 1.6rem;
+    box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.25);
+    color: var(--Surface, #fff);
+    z-index: 1;
+
+    &_title {
+      width: 100%;
+    }
+
+    &_img {
+      border-radius: 0.8rem;
+      overflow: hidden;
+      width: 100%;
+      aspect-ratio: 657/338;
+    }
+
+    @include breakpoint($md-bp) {
+      margin-top: 3rem;
+    }
+
+    &:first-of-type {
+      margin-top: 0;
+    }
+
+    &:last-of-type {
+      @include breakpoint($sm-bp) {
+        margin-bottom: 10rem;
+        & .show__card_arrow.show__card_arrow {
+          display: inline-block;
+          top: auto;
+          bottom: -17rem;
+          right: auto;
+          left: 50%;
+          transform: translateX(-50%);
+        }
+      }
+    }
+
+    &.purple {
+      background: var(--Cta, linear-gradient(88deg, #a598ea 0%, #7560df 43.07%));
+    }
+
+    &.orange {
+      background: var(--gradient, linear-gradient(90deg, #e2b275 0.03%, #bf834d 99.97%));
+    }
+
+    &.green {
+      color: var(--onBack, #2a2a2a);
+      background: var(--onCta, linear-gradient(88deg, #e8ff40 0%, #bce503 43.07%));
+    }
+
+    &.blue {
+      color: var(--onBack, #2a2a2a);
+      background: var(
+        --Cta-light,
+        radial-gradient(41.6% 48.92% at 51.08% 100%, #c0d6e1 0%, rgba(193, 235, 255, 0) 100%),
+        #9ec4d6
+      );
+    }
+
+    &.left {
+      align-self: flex-start;
+
+      & .show__card_arrow {
+        top: 13rem;
+        right: -32rem;
+
+        @include breakpoint($md-bp) {
+          top: 18rem;
+          right: -20rem;
+        }
+      }
+    }
+
+    &.right {
+      align-self: flex-end;
+
+      & .show__card_arrow {
+        top: 13rem;
+        left: -32rem;
+        transform: scale(-1, 1);
+        @include breakpoint($md-bp) {
+          top: 18rem;
+          left: -20rem;
+        }
+      }
+    }
+
+    &.turn-l {
+      transform: rotate(-2deg);
+    }
+
+    &.turn-r {
+      transform: rotate(2deg);
+    }
+
+    &_hole {
+      width: 24.2rem;
+      height: 1.8rem;
+      border-radius: 0.8rem;
+      background: var(--clr-card-pin, #fff);
+
+      @include breakpoint($md-bp) {
+        width: 12rem;
+        height: 1.8rem;
+      }
+    }
+
+    &_arrow {
+      position: absolute;
+      width: 18rem;
+      height: 18rem;
+      @include breakpoint($sm-bp) {
+        display: none;
+      }
+      &.purple {
+        color: var(--Primary, #7560df);
+      }
+      &.green {
+        color: var(--onSecondary, #bce503);
+      }
+
+      &.blue {
+        color: var(--Cta-light, #9ec4d6);
+      }
+    }
+
+    &_emoji {
+      position: absolute;
+      width: 10rem;
+      height: 10rem;
+      @include breakpoint($sm-bp) {
+        display: none;
+      }
+
+      &.top {
+        top: -4rem;
+        @include breakpoint($md-bp) {
+          top: -2rem;
+        }
+      }
+
+      &.pbottom {
+        bottom: -4rem;
+        @include breakpoint($md-bp) {
+          bottom: -2rem;
+        }
+      }
+
+      &.left {
+        left: -4rem;
+        @include breakpoint($md-bp) {
+          left: -2rem;
+        }
+      }
+
+      &.right {
+        right: -4rem;
+        @include breakpoint($md-bp) {
+          right: -2rem;
+        }
+      }
+
+      &.turn-l {
+      }
+
+      &.turn-r {
+      }
+    }
+
+    &:last-child {
+      & .show__card_arrow {
+        top: 45rem;
+      }
+    }
+  }
+}

@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <title>Статья</title>
+    <meta name="description" content="Описание">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <link rel="icon" href="assets/images/icons/favicon.ico" sizes="32x32">
+    <link rel="icon" href="assets/images/icons/favicon-icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/images/icons/apple-touch-icon.png">
+    <link rel="preload" href="assets/styles/styles.css" as="style" fetchpriority="high">
+    <link rel="preload" href="assets/js/index.js" as="script" fetchpriority="high">
+    <link rel="stylesheet" href="assets/styles/styles.css">
+    <link rel="stylesheet" href="assets/styles/swiper.min.css">
+    <script defer="" src="assets/js/index.js"></script>
+    <!--script(defer, src='assets/js/gsap.js')-->
+    <!--script(defer, src='assets/js/scrollTrigger.js')-->
+    <!--script(defer, src='assets/js/scrollSmoother.js')-->
+    <style type="text/css">
+      @view-transition {
+        navigation: auto;
+      }
+    </style>
+    <script defer="" src="https://api-maps.yandex.ru/2.1/?apikey=вашAPI-ключ&amp;lang=ru_RU" type="text/javascript"></script>
+    <script defer="" src="assets/js/swiper.js"></script>
+    <script defer="" src="assets/js/sliders.js"></script>
+    <script defer="" src="assets/js/gsap.js"></script>
+    <script defer="" src="assets/js/scrollTrigger.js"></script>
+    <script defer="" src="assets/js/scrollAnimations.js"></script>
+  </head>
+  <body><a class="visually-hidden" href="#main">Перейти к контенту</a>
+    <header class="header">
+      <div class="header__wrap"><a class="header__logo" href="/event-master/">
+              <div class="header__logo_icon"><img loading="eager" decoding="sync" src="assets/images/logo.webp"></div></a>
+        <nav class="header__nav">
+          <ul class="header__menu">
+            <li class="header__menu_item">
+              <button class="header__menu_link link expand-opener" aria-controls="header-nav-children" aria-expanded="false"><span>Праздники для детей</span><span class="icon-wrap header__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span>
+              </button>
+            </li>
+            <li class="header__menu_item">
+              <button class="header__menu_link link expand-opener" aria-controls="header-nav-adults" aria-expanded="false"><span>Праздники для взрослых</span><span class="icon-wrap header__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span>
+              </button>
+            </li>
+            <li class="header__menu_item">
+              <button class="header__menu_link link expand-opener" aria-controls="header-nav-shows" aria-expanded="false"><span>Сценарии и шоу</span><span class="icon-wrap header__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span>
+              </button>
+            </li>
+            <li class="header__menu_item"><a class="header__menu_link link" href="/event-master/locations.html">Где можно провести праздник</a></li>
+            <li class="header__menu_item">
+              <button class="header__menu_link link expand-opener" aria-controls="header-nav-about" aria-expanded="false"><span>О нас</span><span class="icon-wrap header__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span>
+              </button>
+            </li>
+          </ul>
+        </nav>
+        <div class="social">
+          <div class="social__list">
+            <div class="social__item tg"><a class="social__link" href="https://t.me/+79600906584" target="_blank"><span class="social__icon">
+                      <div class="social__img"><img loading="eager" decoding="sync" src="assets/images/social/tg.png"></div></span></a></div>
+            <div class="social__item max"><a class="social__link" href="https://max.ru/u/f9LHodD0cOKahwYXIefpB_BeL5QCeTk43smjoc-tbHT91g409KAQdQUTAGk" target="_blank"><span class="social__icon">
+                      <div class="social__img"><img loading="eager" decoding="sync" src="assets/images/social/max.png"></div></span></a></div>
+          </div>
+        </div><a class="btn header__connect" href="tel:+79993454455"><span>+7 999 345 44 55</span></a><a class="btn small header__connect mob" href="tel:+79993454455"><span>+7 999 345 44 55</span></a>
+        <button class="burger expand-opener" aria-label="Мобильное меню" aria-controls="mobile-navigation" aria-expanded="false">
+          <svg viewBox="0 0 100 100">
+            <line class="line line-top" x1="95" x2="5" y1="25" y2="25" stroke="currentColor" stroke-width="7" stroke-dasharray="90" stroke-dashoffset="0"></line>
+            <line class="line line-middle" x1="5" x2="95" y1="50" y2="50" stroke="currentColor" stroke-width="7" stroke-dasharray="90" stroke-dashoffset="0"></line>
+            <line class="line line-bottom" x1="5" x2="95" y1="75" y2="75" stroke="currentColor" stroke-width="7" stroke-dasharray="90" stroke-dashoffset="0"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <div class="header-m expand" id="mobile-navigation">
+      <div class="header-m__wrap">
+        <nav class="header-m__nav">
+          <ul class="header-m__menu">
+            <li class="header-m__menu_item">
+              <div class="header-m__menu_link expand-opener" aria-controls="header-m-nav-children" aria-expanded="false">Праздники для детей<span class="icon-wrap header-m__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span>
+              </div>
+              <div class="expand-wrapper">
+                <div class="header-m__menu_item_content expand" id="header-m-nav-children">
+                  <ul>
+                    <li><a href="/event-master/children-occasions.html">День рождения</a></li>
+                    <li><a href="/event-master/children-occasions.html">Выпускной</a></li>
+                    <li><a href="/event-master/children-occasions.html">Новый год</a></li>
+                    <li><a href="/event-master/children-occasions.html">Квест для школьного класса</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="header-m__menu_item">
+              <div class="header-m__menu_link expand-opener" aria-controls="header-m-nav-adults" aria-expanded="false">Праздники для взрослых<span class="icon-wrap header-m__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span>
+              </div>
+              <div class="expand-wrapper">
+                <div class="header-m__menu_item_content expand" id="header-m-nav-adults">
+                  <ul>
+                    <li><a href="/event-master/adult-occasions.html">День рождения</a></li>
+                    <li><a href="/event-master/adult-occasions.html">Корпоротив</a></li>
+                    <li><a href="/event-master/adult-occasions.html">Тимбилдинг</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="header-m__menu_item">
+              <div class="header-m__menu_link expand-opener" aria-controls="header-m-nav-price" aria-expanded="false">Сценарии и шоу<span class="icon-wrap header-m__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span>
+              </div>
+              <div class="expand-wrapper">
+                <div class="header-m__menu_item_content expand" id="header-m-nav-price">
+                  <ul>
+                    <li><a href="/event-master/children-scenarios-razvod.html">Форт Боярд</a></li>
+                    <li><a href="/event-master/children-scenarios.html">Я первый</a></li>
+                    <li><a href="/event-master/adult-scenarios.html">Мафия Форта</a></li>
+                    <li><a href="/event-master/adult-scenarios.html">Казино. Город грехов</a></li>
+                    <li><a href="/event-master/adult-scenarios.html">На ножах</a></li>
+                    <li><a href="/event-master/children-scenarios.html">Игра в кальмара</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="header-m__menu_item"><a class="header-m__menu_link link" href="/event-master/locations.html">Где можно провести праздник<span class="icon-wrap header-m__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span></a></li>
+            <li class="header-m__menu_item"><a class="header-m__menu_link link" href="/event-master/price.html">Цены<span class="icon-wrap header-m__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span></a></li>
+            <li class="header-m__menu_item">
+              <div class="header-m__menu_link expand-opener" aria-controls="header-m-nav-about" aria-expanded="false">О нас<span class="icon-wrap header-m__menu_link_icon">
+                      <svg>
+                        <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                      </svg></span>
+              </div>
+              <div class="expand-wrapper">
+                <div class="header-m__menu_item_content expand" id="header-m-nav-about">
+                  <ul>
+                    <li><a href="/event-master/reviews.html">Отзывы</a></li>
+                    <li><a href="/event-master/cooperation.html">Сотрудничество</a></li>
+                    <li><a href="/event-master/contacts.html">Контакты</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="header-m__info">
+          <div class="header-m__social"><a class="header-m__whatsapp" href="https://whatsapp.com/"><span class="icon-wrap header-m__whatsapp_icon">
+                    <svg>
+                      <use href="assets/images/icons/socials/whatsapp.svg#icon"></use>
+                    </svg></span></a><a class="header-m__telegram" href="https://t.me/"><span class="icon-wrap header-m__telegram_icon">
+                    <svg>
+                      <use href="assets/images/icons/socials/telegram.svg#icon"></use>
+                    </svg></span></a></div>
+          <div class="header-m__worktime">пн-пт: 09:00-18:00</div><a class="header-m__phone" href="tel:+79993454455">+7 999 345 44 55</a>
+          <button class="header-m__btn btn big-md secondary"><span class="icon-wrap header-m__btn_icon">
+                  <svg>
+                    <use href="assets/images/icons/prize.svg#icon"></use>
+                  </svg></span><span>Написать нам</span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <dialog class="header-menu" id="header-nav-children">
+      <div class="header-menu__backdrop_wrap">
+        <div class="header-menu__backdrop"></div>
+      </div>
+      <button class="header-menu__close visually-hidden"></button>
+      <div class="header-menu__wrap wrapper">
+            <div class="header-menu__back"><img loading="lazy" decoding="async" src="assets/images/header-menu-back.webp" alt=""></div>
+            <div class="header-menu__face"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smile-symbol1.svg" alt=""></div>
+        <div class="header-menu__list"><a class="header-menu__card" href="/event-master/children-occasions.html">День рождения<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/children-occasions.html">Выпускной<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/children-occasions.html">Новый год<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/children-occasions.html">Квест для школьного класса<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a></div>
+      </div>
+    </dialog>
+    <dialog class="header-menu" id="header-nav-adults">
+      <div class="header-menu__backdrop_wrap">
+        <div class="header-menu__backdrop"></div>
+      </div>
+      <button class="header-menu__close visually-hidden"></button>
+      <div class="header-menu__wrap wrapper">
+            <div class="header-menu__back"><img loading="lazy" decoding="async" src="assets/images/header-menu-back.webp" alt=""></div>
+            <div class="header-menu__face"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smile-symbol1.svg" alt=""></div>
+        <div class="header-menu__list"><a class="header-menu__card" href="/event-master/adult-occasions.html">День рождения<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/adult-occasions.html">Корпоратив<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/adult-occasions.html">Тимбилдинг<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a></div>
+      </div>
+    </dialog>
+    <dialog class="header-menu" id="header-nav-shows">
+      <div class="header-menu__backdrop_wrap">
+        <div class="header-menu__backdrop"></div>
+      </div>
+      <button class="header-menu__close visually-hidden"></button>
+      <div class="header-menu__wrap wrapper">
+            <div class="header-menu__back"><img loading="lazy" decoding="async" src="assets/images/header-menu-back.webp" alt=""></div>
+            <div class="header-menu__face"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smile-symbol1.svg" alt=""></div>
+        <div class="header-menu__list"><a class="header-menu__card" href="/event-master/children-scenarios-razvod.html">Форт Боярд<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/children-scenarios.html">Я первый<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/adult-scenarios.html">Мафия Форта<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/adult-scenarios.html">Казино. Город грехов<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/adult-scenarios.html">На ножах<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/children-scenarios.html">Вид сверху<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/children-scenarios.html">Игра в кальмара<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a></div>
+      </div>
+    </dialog>
+    <dialog class="header-menu" id="header-nav-about">
+      <div class="header-menu__backdrop_wrap">
+        <div class="header-menu__backdrop"></div>
+      </div>
+      <button class="header-menu__close visually-hidden"></button>
+      <div class="header-menu__wrap wrapper">
+            <div class="header-menu__back"><img loading="lazy" decoding="async" src="assets/images/header-menu-back.webp" alt=""></div>
+            <div class="header-menu__face"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/smile-symbol1.svg" alt=""></div>
+        <div class="header-menu__list"><a class="header-menu__card" href="/event-master/price.html">Цены<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/reviews.html">Отзывы<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/cooperation.html">Сотрудничество<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/contacts.html">Контакты<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a><a class="header-menu__card" href="/event-master/gallery.html">Фото и видео<span class="icon-wrap header-menu__card_icon">
+                  <svg>
+                    <use href="assets/images/icons/arrow-small.svg#icon"></use>
+                  </svg></span></a></div>
+      </div>
+    </dialog>
+    <div class="bottom">
+      <div class="bottom__menu"><a class="bottom__item btn chip active-2" href="/event-master/#types">Поводы для праздников</a><a class="bottom__item btn chip active-2" href="/event-master/scenarios.html">Тематики праздников</a><a class="bottom__item btn chip active-2" href="/event-master/locations.html">Где проводим</a><a class="bottom__item btn chip active-2" href="/event-master/reviews.html">Наши кейсы и отзывы</a></div>
+      <div class="bottom__menu mob"><a class="bottom__item" href="/event-master/scenarios.html">Сценарии<span class="icon-wrap bottom__item_icon">
+                <svg>
+                  <use href="assets/images/icons/stars.svg#icon"></use>
+                </svg></span></a><a class="bottom__item" href="/event-master/locations.html">Места<span class="icon-wrap bottom__item_icon">
+                <svg>
+                  <use href="assets/images/icons/planet.svg#icon"></use>
+                </svg></span></a><a class="bottom__item" href="/event-master/#types">Поводы<span class="icon-wrap bottom__item_icon">
+                <svg>
+                  <use href="assets/images/icons/party.svg#icon"></use>
+                </svg></span></a><a class="bottom__item" href="#popup:marquiz_6937a5219db7ef00193e6b8b">Стоимость<span class="icon-wrap bottom__item_icon">
+                <svg>
+                  <use href="assets/images/icons/wallet.svg#icon"></use>
+                </svg></span></a></div>
+    </div>
+    <!--#smooth-wrapper-->
+    <!--  #smooth-content-->
+    <main id="main">
+      <section class="promo">
+            <div class="promo__back"><img loading="eager" decoding="sync" src="assets/images/promo/promo-back2.webp" alt=""></div>
+        <div class="promo__wrap">
+          <div class="promo__content wrapper">
+            <h1>Лучшие идеи для праздников, подарков и сценариев — из первых рук от &nbsp;<b>&nbsp;EventMaster.Pro&nbsp;</b></h1>
+            <p>Собрали всё: от сценариев на день рождения девочки до идей для выпускного и корпоративов в Москве. И всё это — с опытом тех, кто делает это каждый день</p><span class="promo__text"><span class="promo__underline">1 минута,<br class="mob">
+                5 вопросов<span class="icon-wrap promo__underline_icon">
+                      <svg>
+                        <use href="assets/images/icons/underline2.svg#icon"></use>
+                      </svg></span></span>
+              <p>&nbsp;и у вас идея, которая ломает шаблоны.</p></span>
+            <div class="promo__cta"><span class="icon-wrap promo__cta_icon">
+                    <svg>
+                      <use href="assets/images/icons/arrows/arrow-promo.svg#icon"></use>
+                    </svg></span><a class="promo__cta_btn btn big" href="#popup:marquiz_687e37b06333ad00192871a0"><span class="icon-wrap promo__cta_btn_icon">
+                      <svg>
+                        <use href="assets/images/icons/stars.svg#icon"></use>
+                      </svg></span>Подобрать праздник</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="price">
+        <div class="section-title">
+              <div class="price__party"><img loading="lazy" decoding="async" src="assets/images/icons/emoji/party.svg#icon" alt=""></div>
+          <h2>Детские дни рождения</h2>
+              <div class="section-title__subtitle_icon"><img loading="lazy" decoding="async" src="assets/images/icons/borders/border-img.svg" alt=""></div><span class="icon-wrap section-title__subtitle_icon mob subtitle_higher">
+                <svg>
+                  <use href="assets/images/icons/borders/border-mob-2.svg#icon"></use>
+                </svg></span>
+        </div>
+        <div class="article__content wrapper">
+          <article class="article__item">
+            <div class="article__head">
+              <div class="tags"><a class="tags__link active" href="/event-master/">Все статьи</a><a class="tags__link" href="/event-master/">Детские праздники</a><a class="tags__link" href="/event-master/">Детские праздники</a></div>
+              <h3 class="article__title">Высокий уровень вовлечения представителей целевой</h3>
+            </div>
+            <div class="article__promo">
+                  <div class="article__img"><img loading="lazy" decoding="async" src="assets/images/articlePromo/articlePromo.webp" alt="price image"></div>
+              <div class="aside">
+                <div class="aside__title">В этой статье:</div>
+                <ul class="aside__list">
+                  <li class="aside__item">Высокий уровень вовлечения представителей целевой</li>
+                  <li class="aside__item">Высокий уровень вовлечения представителей целевой</li>
+                  <li class="aside__item">Высокий уровень вовлечения представителей целевой</li>
+                </ul>
+              </div>
+            </div>
+            <div class="article__description">
+              <h5>Высокий уровень вовлечения представителей целевой</h5>
+              <p>Высокий уровень вовлечения представителей целевой аудитории является четким доказательством простого факта: укрепление и развитие внутренней структуры предоставляет широкие возможности для глубокомысленных рассуждений. Равным образом, постоянный количественный рост и сфера нашей активности создаёт предпосылки для своевременного выполнения сверхзадачи. Есть над чем задуматься: реплицированные с зарубежных источников, современные исследования, вне зависимости от их уровня, должны быть объявлены нарушающими общечеловеческие нормы этики и морали. Являясь всего лишь частью общей картины, сторонники тоталитаризма в науке будут превращены в посмешище, хотя само их существование приносит несомненную пользу обществу. Также как синтетическое тестирование обеспечивает широкому кругу (специалистов) участие в формировании глубокомысленных рассуждений. Таким образом, сложившаяся структура организации представляет собой интересный эксперимент проверки системы обучения кадров, соответствующей насущным потребностям.</p>
+              <h5>Высокий уровень вовлечения представителей целевой</h5>
+              <p>Высокий уровень вовлечения представителей целевой аудитории является четким доказательством простого факта: укрепление и развитие внутренней структуры предоставляет широкие возможности для глубокомысленных рассуждений. Равным образом, постоянный количественный рост и сфера нашей активности создаёт предпосылки для своевременного выполнения сверхзадачи. Есть над чем задуматься: реплицированные с зарубежных источников, современные исследования, вне зависимости от их уровня, должны быть объявлены нарушающими общечеловеческие нормы этики и морали. Являясь всего лишь частью общей картины, сторонники тоталитаризма в науке будут превращены в посмешище, хотя само их существование приносит несомненную пользу обществу. Также как синтетическое тестирование обеспечивает широкому кругу (специалистов) участие в формировании глубокомысленных рассуждений. Таким образом, сложившаяся структура организации представляет собой интересный эксперимент проверки системы обучения кадров, соответствующей насущным потребностям.</p>
+              <h5>Высокий уровень вовлечения представителей целевой</h5>
+              <p>Высокий уровень вовлечения представителей целевой аудитории является четким доказательством простого факта: укрепление и развитие внутренней структуры предоставляет широкие возможности для глубокомысленных рассуждений. Равным образом, постоянный количественный рост и сфера нашей активности создаёт предпосылки для своевременного выполнения сверхзадачи. Есть над чем задуматься: реплицированные с зарубежных источников, современные исследования, вне зависимости от их уровня, должны быть объявлены нарушающими общечеловеческие нормы этики и морали. Являясь всего лишь частью общей картины, сторонники тоталитаризма в науке будут превращены в посмешище, хотя само их существование приносит несомненную пользу обществу. Также как синтетическое тестирование обеспечивает широкому кругу (специалистов) участие в формировании глубокомысленных рассуждений. Таким образом, сложившаяся структура организации представляет собой интересный эксперимент проверки системы обучения кадров, соответствующей насущным потребностям.</p>
+            </div>
+            <div class="price__content">
+              <article class="price__item">
+                <h4 class="price__title price__title_colored">Детские дни рождения</h4>
+                    <div class="price__img"><img loading="lazy" decoding="async" src="assets/images/blogNews/blogNews1.webp" alt="price image"></div><a class="btn big-md" href="/event-master/article"><span class="icon-wrap faq__card_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/stars.svg#icon"></use>
+                        </svg></span><span>Читать статьи</span></a>
+              </article>
+              <article class="price__item">
+                <h4 class="price__title price__title_colored">Выпускной</h4>
+                    <div class="price__img"><img loading="lazy" decoding="async" src="assets/images/blogNews/blogNews2.webp" alt="price image"></div><a class="btn big-md" href="/event-master/article"><span class="icon-wrap faq__card_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/stars.svg#icon"></use>
+                        </svg></span><span>Читать статьи</span></a>
+              </article>
+              <article class="price__item">
+                <h4 class="price__title price__title_colored">Квесты для детей</h4>
+                    <div class="price__img"><img loading="lazy" decoding="async" src="assets/images/blogNews/blogNews3.webp" alt="price image"></div><a class="btn big-md" href="/event-master/article"><span class="icon-wrap faq__card_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/stars.svg#icon"></use>
+                        </svg></span><span>Читать статьи</span></a>
+              </article>
+              <article class="price__item">
+                <h4 class="price__title price__title_colored">Корпоратив</h4>
+                    <div class="price__img"><img loading="lazy" decoding="async" src="assets/images/blogNews/blogNews4.webp" alt="price image"></div><a class="btn big-md" href="/event-master/article"><span class="icon-wrap faq__card_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/stars.svg#icon"></use>
+                        </svg></span><span>Читать статьи</span></a>
+              </article>
+              <article class="price__item">
+                <h4 class="price__title price__title_colored">Тимбилдинг</h4>
+                    <div class="price__img"><img loading="lazy" decoding="async" src="assets/images/blogNews/blogNews5.webp" alt="price image"></div><a class="btn big-md" href="/event-master/article"><span class="icon-wrap faq__card_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/stars.svg#icon"></use>
+                        </svg></span><span>Читать статьи</span></a>
+              </article>
+              <article class="price__item">
+                <h4 class="price__title price__title_colored">Новый год для детей</h4>
+                    <div class="price__img"><img loading="lazy" decoding="async" src="assets/images/blogNews/blogNews6.webp" alt="price image"></div><a class="btn big-md" href="/event-master/article"><span class="icon-wrap faq__card_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/stars.svg#icon"></use>
+                        </svg></span><span>Читать статьи</span></a>
+              </article>
+            </div>
+          </article>
+          <article class="article__item">
+            <div class="article__head">
+              <div class="tags"><a class="tags__link active" href="/event-master/">Все статьи</a><a class="tags__link" href="/event-master/">Детские праздники</a><a class="tags__link" href="/event-master/">Детские праздники</a></div>
+              <h3 class="article__title">Высокий уровень вовлечения представителей целевой</h3>
+            </div>
+            <div class="article__promo">
+                  <div class="article__img"><img loading="lazy" decoding="async" src="assets/images/articlePromo/articlePromo.webp" alt="price image"></div>
+              <div class="aside">
+                <div class="aside__title">В этой статье:</div>
+                <ul class="aside__list">
+                  <li class="aside__item">Высокий уровень вовлечения представителей целевой</li>
+                  <li class="aside__item">Высокий уровень вовлечения представителей целевой</li>
+                  <li class="aside__item">Высокий уровень вовлечения представителей целевой</li>
+                </ul>
+              </div>
+            </div>
+            <div class="article__description">
+              <h5>Высокий уровень вовлечения представителей целевой</h5>
+              <p>Высокий уровень вовлечения представителей целевой аудитории является четким доказательством простого факта: укрепление и развитие внутренней структуры предоставляет широкие возможности для глубокомысленных рассуждений. Равным образом, постоянный количественный рост и сфера нашей активности создаёт предпосылки для своевременного выполнения сверхзадачи. Есть над чем задуматься: реплицированные с зарубежных источников, современные исследования, вне зависимости от их уровня, должны быть объявлены нарушающими общечеловеческие нормы этики и морали. Являясь всего лишь частью общей картины, сторонники тоталитаризма в науке будут превращены в посмешище, хотя само их существование приносит несомненную пользу обществу. Также как синтетическое тестирование обеспечивает широкому кругу (специалистов) участие в формировании глубокомысленных рассуждений. Таким образом, сложившаяся структура организации представляет собой интересный эксперимент проверки системы обучения кадров, соответствующей насущным потребностям.</p>
+              <h5>Высокий уровень вовлечения представителей целевой</h5>
+              <p>Высокий уровень вовлечения представителей целевой аудитории является четким доказательством простого факта: укрепление и развитие внутренней структуры предоставляет широкие возможности для глубокомысленных рассуждений. Равным образом, постоянный количественный рост и сфера нашей активности создаёт предпосылки для своевременного выполнения сверхзадачи. Есть над чем задуматься: реплицированные с зарубежных источников, современные исследования, вне зависимости от их уровня, должны быть объявлены нарушающими общечеловеческие нормы этики и морали. Являясь всего лишь частью общей картины, сторонники тоталитаризма в науке будут превращены в посмешище, хотя само их существование приносит несомненную пользу обществу. Также как синтетическое тестирование обеспечивает широкому кругу (специалистов) участие в формировании глубокомысленных рассуждений. Таким образом, сложившаяся структура организации представляет собой интересный эксперимент проверки системы обучения кадров, соответствующей насущным потребностям.</p>
+              <h5>Высокий уровень вовлечения представителей целевой</h5>
+              <p>Высокий уровень вовлечения представителей целевой аудитории является четким доказательством простого факта: укрепление и развитие внутренней структуры предоставляет широкие возможности для глубокомысленных рассуждений. Равным образом, постоянный количественный рост и сфера нашей активности создаёт предпосылки для своевременного выполнения сверхзадачи. Есть над чем задуматься: реплицированные с зарубежных источников, современные исследования, вне зависимости от их уровня, должны быть объявлены нарушающими общечеловеческие нормы этики и морали. Являясь всего лишь частью общей картины, сторонники тоталитаризма в науке будут превращены в посмешище, хотя само их существование приносит несомненную пользу обществу. Также как синтетическое тестирование обеспечивает широкому кругу (специалистов) участие в формировании глубокомысленных рассуждений. Таким образом, сложившаяся структура организации представляет собой интересный эксперимент проверки системы обучения кадров, соответствующей насущным потребностям.</p>
+            </div>
+            <div class="price__content">
+              <article class="price__item">
+                <h4 class="price__title price__title_colored">Детские дни рождения</h4>
+                    <div class="price__img"><img loading="lazy" decoding="async" src="assets/images/blogNews/blogNews1.webp" alt="price image"></div><a class="btn big-md" href="/event-master/article"><span class="icon-wrap faq__card_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/stars.svg#icon"></use>
+                        </svg></span><span>Читать статьи</span></a>
+              </article>
+              <article class="price__item">
+                <h4 class="price__title price__title_colored">Выпускной</h4>
+                    <div class="price__img"><img loading="lazy" decoding="async" src="assets/images/blogNews/blogNews2.webp" alt="price image"></div><a class="btn big-md" href="/event-master/article"><span class="icon-wrap faq__card_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/stars.svg#icon"></use>
+                        </svg></span><span>Читать статьи</span></a>
+              </article>
+              <article class="price__item">
+                <h4 class="price__title price__title_colored">Квесты для детей</h4>
+                    <div class="price__img"><img loading="lazy" decoding="async" src="assets/images/blogNews/blogNews3.webp" alt="price image"></div><a class="btn big-md" href="/event-master/article"><span class="icon-wrap faq__card_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/stars.svg#icon"></use>
+                        </svg></span><span>Читать статьи</span></a>
+              </article>
+              <article class="price__item">
+                <h4 class="price__title price__title_colored">Корпоратив</h4>
+                    <div class="price__img"><img loading="lazy" decoding="async" src="assets/images/blogNews/blogNews4.webp" alt="price image"></div><a class="btn big-md" href="/event-master/article"><span class="icon-wrap faq__card_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/stars.svg#icon"></use>
+                        </svg></span><span>Читать статьи</span></a>
+              </article>
+              <article class="price__item">
+                <h4 class="price__title price__title_colored">Тимбилдинг</h4>
+                    <div class="price__img"><img loading="lazy" decoding="async" src="assets/images/blogNews/blogNews5.webp" alt="price image"></div><a class="btn big-md" href="/event-master/article"><span class="icon-wrap faq__card_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/stars.svg#icon"></use>
+                        </svg></span><span>Читать статьи</span></a>
+              </article>
+              <article class="price__item">
+                <h4 class="price__title price__title_colored">Новый год для детей</h4>
+                    <div class="price__img"><img loading="lazy" decoding="async" src="assets/images/blogNews/blogNews6.webp" alt="price image"></div><a class="btn big-md" href="/event-master/article"><span class="icon-wrap faq__card_btn_icon">
+                        <svg>
+                          <use href="assets/images/icons/stars.svg#icon"></use>
+                        </svg></span><span>Читать статьи</span></a>
+              </article>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="form">
+            <div class="form__back"><img loading="lazy" decoding="async" src="assets/images/form/form_back.webp" alt=""></div>
+        <div class="form__wrap wrapper">
+          <div class="form__title">
+            <h2>Закажите организацию праздника под ключ — просто оставьте заявку</h2>
+            <p class="subtitle">Готовы сделать кого-то счастливым на 100%? Начнём</p>
+            <p>Оставьте заявку — и мы предложим идею и цену уже через 15 минут.<br>Вы просто выберете, что подходит, а мы сделаем всё остальное.</p>
+          </div>
+          <form class="form__form">
+            <label class="input form__input">
+              <input type="text" name="name" placeholder="Ваше имя" autocomplete="given-name" inputmode="text" autocapitalize="words" enterkeyhint="далее" aria-label="Ваше имя" aria-describedby="name-hint"><span class="input__clear" role="button" tabindex="0" aria-label="Отчистить поле">
+                <svg aria-hidden="true">
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+            </label><span class="error" id="name-hint">Обязательное поле для заполнения</span>
+            <label class="input form__input">
+              <input type="tel" name="phone" placeholder="Ваш номер телефона" autocomplete="tel" inputmode="tel" enterkeyhint="отправить" aria-describedby="name-hint"><span class="input__clear" role="button" tabindex="0" aria-label="Отчистить поле">
+                <svg aria-hidden="true">
+                  <use href="assets/images/icons/close.svg#icon"></use>
+                </svg></span>
+            </label><span class="error" id="name-hint">Обязательное поле для заполнения</span>
+            <button class="form__submit btn big-md secondary" type="submit"><span class="icon-wrap form__submit_icon">
+                    <svg>
+                      <use href="assets/images/icons/prize.svg#icon"></use>
+                    </svg></span><span>Получить предложение</span>
+            </button><span class="form__policy">Нажимая кнопку «Получить предложение», вы подтверждаете свое согласие<br>на обработку<a href="/event-master/"> Персональных данных</a></span>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer__wrap wrapper">
+        <div class="footer__contacts">
+          <div class="footer__info"><a class="footer__logo" href="/event-master/">
+                  <div class="footer__logo_img"><img loading="lazy" decoding="async" src="assets/images/logo.webp" alt=""></div></a>
+            <div class="footer__text">Москва,<br>бул. Дмитрия Донского, 16.<br>Метро Бульвар Дмитрия Донского<span class="footer__map_title_underline icon-wrap">
+                <svg viewBox="0 0 506 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M239.283 0.904676C133.662 2.53567 36.19 8.77182 8.92292 15.8714C-9.88194 20.6685 1.40098 21.3401 39.3241 17.5984C111.723 10.6906 269.997 5.41389 415.421 5.22201C465.568 5.22201 506.312 5.03013 505.998 4.83825C500.984 3.39914 336.441 -0.438496 297.264 0.0412083C291.309 0.0412083 265.296 0.424973 239.283 0.904676Z" fill="#7560DF"></path>
+                </svg></span></div>
+            <div class="footer__social"><a class="footer__whatsapp" href="https://wa.me/" target="_blank"><span class="icon-wrap footer__whatsapp_icon">
+                      <svg>
+                        <use href="assets/images/icons/socials/whatsapp.svg#icon"></use>
+                      </svg></span></a><a class="footer__telegram" href="https://t.me/eventmasterpro_info_bot?utm_source=bottom_button" target="_blank"><span class="icon-wrap footer__telegram_icon">
+                      <svg>
+                        <use href="assets/images/icons/socials/telegram.svg#icon"></use>
+                      </svg></span></a></div>
+            <div class="footer__worktime">пн-пт: 09:00-18:00</div><a class="footer__phone" href="tel:+79993454455" target="_blank">+7 999 345 44 55</a><a class="footer__btn btn big-md secondary" href="https://t.me/eventmasterpro_info_bot?utm_source=bottom_button" target="_blank"><span class="icon-wrap footer__btn_icon">
+                    <svg>
+                      <use href="assets/images/icons/prize.svg#icon"></use>
+                    </svg></span><span>Написать нам</span></a>
+          </div>
+          <div class="footer__map"><span class="footer__map_title">Проведем вам&nbsp;<br class="tab"><b>индивидуальную экскурсию<span class="footer__map_title_underline icon-wrap">
+                  <svg viewBox="0 0 506 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M239.283 0.904676C133.662 2.53567 36.19 8.77182 8.92292 15.8714C-9.88194 20.6685 1.40098 21.3401 39.3241 17.5984C111.723 10.6906 269.997 5.41389 415.421 5.22201C465.568 5.22201 506.312 5.03013 505.998 4.83825C500.984 3.39914 336.441 -0.438496 297.264 0.0412083C291.309 0.0412083 265.296 0.424973 239.283 0.904676Z" fill="#7560DF"></path>
+                  </svg></span></b><br>по нашей площадке.<br>Звоните, пишите и приезжайте!</span>
+            <iframe id="map" src="https://yandex.ru/map-widget/v1/?um=constructor%3Ad1304856343bbba876e6f9134bd05b1e10fb15459a9863898e116c093f68c4ce&amp;amp;source=constructor" width="100%" height="450" frameborder="0" allowfullscreen="true" loading="lazy"></iframe>
+          </div>
+        </div>
+        <div class="footer__nav">
+          <div class="footer__nav_item child">
+            <div class="footer__nav_title">Праздники для детей</div>
+            <ul>
+              <li><a href="/event-master/children-occasions.html">День рождения</a></li>
+              <li><a href="/event-master/children-occasions.html">Выпускной</a></li>
+              <li><a href="/event-master/children-occasions.html">Новый год</a></li>
+              <li><a href="/event-master/children-occasions.html">Квест для школьного класса</a></li>
+              <li><a href="/event-master/children-scenarios-razvod.html">Все сценарии</a></li>
+              <li><a href="/event-master/locations.html">Места для праздников</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav_item adult">
+            <div class="footer__nav_title">Праздники для взрослых</div>
+            <ul>
+              <li><a href="/event-master/adult-occasions.html">День рождения</a></li>
+              <li><a href="/event-master/adult-occasions.html">Корпоратив</a></li>
+              <li><a href="/event-master/adult-occasions.html">Тимбилдинг</a></li>
+              <li><a href="/event-master/children-scenarios-razvod.html">Все сценарии</a></li>
+              <li><a href="/event-master/locations.html">Места для праздников</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav_item footer-scenarios">
+            <div class="footer__nav_title">Сценарии и шоу</div>
+            <ul>
+              <li><a href="/event-master/children-scenarios.html">Форт Боярд</a></li>
+              <li><a href="/event-master/children-scenarios.html">Я первый</a></li>
+              <li><a href="/event-master/children-scenarios.html">Мафия Форта</a></li>
+              <li><a href="/event-master/adult-scenarios.html">Казино. Город грехов</a></li>
+              <li><a href="/event-master/adult-scenarios.html">На ножах</a></li>
+              <li><a href="/event-master/children-scenarios.html">Вид сверху</a></li>
+              <li><a href="/event-master/children-scenarios.html">Игра в кальмара</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav_item about">
+            <div class="footer__nav_title">О нас</div>
+            <ul>
+              <li><a href="/event-master/reviews.html">Отзывы</a></li>
+              <li><a href="/event-master/cooperation.html">Сотрудничество</a></li>
+              <li><a href="/event-master/contacts.html">Контакты</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav_item other"><a class="footer__nav_title" href="/event-master/locations.html">Где можно провести праздник</a><a class="footer__nav_title" href="/event-master/price.html">Цены</a></div>
+        </div>
+        <div class="footer__bottom">
+          <div class="footer__bottom_rights">
+            <p>© 2024. Все права защищены.</p><a href="/event-master/policy.html">Политика конфиденциальности</a>
+          </div>
+          <!--a(href="/") Разработка студия ЯР-->
+        </div>
+      </div>
+    </footer>
+    <dialog class="dialog dialog-form" id="dialog-before-quit" aria-labelledby="dialog-before-quit-title">
+      <button class="dialog__close" data-dialog-close="dialog-before-quit"><span class="icon-wrap dialog__close_icon">
+              <svg>
+                <use href="assets/images/icons/close.svg#icon"></use>
+              </svg></span>
+      </button>
+      <div class="dialog__content">
+        <div class="dialog-img dialog-img__left">
+              <div class="dialog-img__icon dialog-img__icon_heart"><img loading="eager" decoding="sync" src="assets/images/icons/emoji/heart-fire.svg" alt=""></div>
+              <div class="dialog__img"><img loading="eager" decoding="sync" src="assets/images/dialogs/dialogsLeft.png" alt=""></div>
+              <div class="dialog-img__icon dialog-img__icon_party"><img loading="eager" decoding="sync" src="assets/images/icons/emoji/party.svg" alt=""></div>
+        </div>
+        <div class="dialog-content">
+          <div class="dialog-content__text">
+            <h2 id="dialog-before-quit-title">Не уходите с пустыми руками!<br></h2>
+            <p>Презентация с шоу, ценами и примерами — бесплатно в Telegram.<span class="dialog-content__underline icon-wrap">
+                <svg viewBox="0 0 506 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M239.283 0.904676C133.662 2.53567 36.19 8.77182 8.92292 15.8714C-9.88194 20.6685 1.40098 21.3401 39.3241 17.5984C111.723 10.6906 269.997 5.41389 415.421 5.22201C465.568 5.22201 506.312 5.03013 505.998 4.83825C500.984 3.39914 336.441 -0.438496 297.264 0.0412083C291.309 0.0412083 265.296 0.424973 239.283 0.904676Z" fill="#7560DF"></path>
+                </svg></span></p>
+          </div>
+          <div class="dialog-content__links"><a class="wow__cta_btn btn secondary big-md" href="https://t.me/eventmasterpro_info_bot?utm_source=web&amp;utm_medium=exit_pop_up"><span class="icon-wrap wow__cta_btn_icon">
+                    <svg>
+                      <use href="assets/images/icons/prize.svg#icon"></use>
+                    </svg></span>Получить презентацию с точными ценами</a><span class="form__policy">Нажимая кнопку «Получить презентацию с точными ценами», вы подтверждаете свое согласие с условиями<br>на обработку&nbsp;<a href="/event-master/personal.html">Персональных данных</a></span><span class="dialog-img__icon_lighting">
+              <svg class="arrow" id="icon" viewBox="0 0 205 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M203.29 9.55548C183.232 21.338 118.144 5.24282 118.144 5.24282C106.752 1.27185 100.52 1.11098 96.7673 3.62181C86.5358 10.468 108.406 26.6676 112.066 30.862C121.477 41.6467 121.581 51.7419 97.7866 53.2065C72.1196 54.7863 39.8405 51.8353 17.0983 45.8606C11.0819 44.28 -5.66505 45.1724 7.77807 42.0681C12.6048 40.9535 34.325 34.5107 18.9426 39.4744C17.5719 39.9167 1.70242 43.2508 1.81832 43.7528C2.09887 44.9676 10.2741 47.9159 11.7294 49.3031C14.2518 51.7072 16.8459 52.9809 17.5844 56.1788" stroke="url(#paint0_linear_63_1692)" stroke-width="2" stroke-linecap="round"></path>
+                <defs>
+                  <linearGradient id="paint0_linear_63_1692" x1="207.715" y1="28.7179" x2="117.993" y2="36.2996" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#A598EA"></stop>
+                    <stop offset="1" stop-color="#7560DF"></stop>
+                  </linearGradient>
+                </defs>
+              </svg></span></div>
+        </div>
+        <div class="dialog-img dialog-img__right">
+              <div class="dialog-img__icon dialog-img__icon_cat"><img loading="eager" decoding="sync" src="assets/images/cat.png" alt=""></div>
+              <div class="dialog__img"><img loading="eager" decoding="sync" src="assets/images/dialogs/dialogsRight.png" alt=""></div>
+              <div class="dialog-img__icon dialog-img__icon_gift"><img loading="eager" decoding="sync" src="assets/images/icons/gift.svg" alt=""></div>
+        </div>
+      </div>
+    </dialog>
+    <!--include ../widgets/dialogs/dialog-->
+    <!--include ../widgets/dialogs/dialogThanks-->
+  </body>
+</html>

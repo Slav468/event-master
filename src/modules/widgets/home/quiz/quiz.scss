@@ -1,0 +1,81 @@
+.quiz {
+  --clr-quiz: var(--onSurface, #221080);
+  border-radius: 2.4rem 2.4rem 2.4rem 2.4rem;
+  background: var(--Surface, #fff);
+  padding-bottom: 8rem;
+
+  &.quiz-orange {
+    --clr-quiz: var(--Quaternary, #e2b275);
+
+    background: var(--Back, #efefef);
+
+    & .quiz__underline {
+      & svg {
+        color: var(--Quaternary, #e2b275);
+      }
+    }
+  }
+
+  &__wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  &__title {
+    display: flex;
+    flex-direction: column;
+    padding: 9.2rem 0 4.8rem 0;
+    color: var(--onBack-light, #3d3d3d);
+    text-align: center;
+
+    @include breakpoint($sm-bp) {
+      padding: 0;
+    }
+
+    & h2 {
+      margin-bottom: 3.2rem;
+      @include breakpoint($sm-bp) {
+        margin-bottom: 2.4rem;
+      }
+    }
+
+    & p {
+      @include font-h5;
+      & b {
+        position: relative;
+        z-index: 1;
+        display: inline-block;
+        color: var(--clr-quiz, #221080);
+        @include font-h4;
+      }
+    }
+  }
+
+  &__underline {
+    position: absolute;
+    bottom: -3rem;
+    left: -2rem;
+    width: 128%;
+    height: 2.8rem;
+    @include breakpoint($sm-bp) {
+      height: 1.3rem;
+      bottom: -0.5rem;
+      width: 100%;
+      left: 0;
+      z-index: 0;
+
+      & svg {
+        color: var(--Primary);
+      }
+    }
+  }
+
+  &__content {
+    /* height: 84rem; */
+    @include breakpoint($sm-bp) {
+      /* height: 63.5rem; */
+      /* height: 75.8rem; */
+    }
+  }
+}
